@@ -1,0 +1,22 @@
+# Core
+pandas
+numpy
+pyarrow
+jupyter
+python-dotenv
+
+# Data collection
+requests
+beautifulsoup4
+pdfplumber
+pymupdf
+
+# Text analysis / retrieval
+scikit-learn
+nltk
+
+# Evaluation and charts
+statsmodels
+matplotlib
+
+# LLM SDK: add once the model is chosen (e.g. openai or anthropic)

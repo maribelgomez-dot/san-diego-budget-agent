@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Budget PDFs are large; notebook 01 re-downloads them
+data/raw/budgets/*.pdf
