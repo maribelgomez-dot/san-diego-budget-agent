@@ -222,5 +222,9 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Budget PDFs are large; notebook 01 re-downloads them
-data/raw/budgets/*.pdf
+# Source PDFs/HTML are large; notebook 01 re-downloads them (see data/raw/city_report_links.csv)
+data/raw/**/*.pdf
+data/raw/**/*.html
+
+# macOS
+.DS_Store

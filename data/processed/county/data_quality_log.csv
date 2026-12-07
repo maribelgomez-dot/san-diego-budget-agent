@@ -1,0 +1,10 @@
+file,status,issue,action
+Revenues_20261201_3.csv,EXCLUDED,"Byte-identical duplicate of Expenditures_2028.csv; contains expenditure groups, not revenue sources",Re-download true revenue tables (by source) for all 4 years
+Revenues_20261201_2.csv,EXCLUDED,"Byte-identical duplicate of Expenditures_2025.csv; contains expenditure groups, not revenue sources",Re-download true revenue tables (by source) for all 4 years
+Revenues_20261201_1.csv,EXCLUDED,"Byte-identical duplicate of Expenditures_2026.csv; contains expenditure groups, not revenue sources",Re-download true revenue tables (by source) for all 4 years
+Revenues_20261201.csv,EXCLUDED,"Byte-identical duplicate of Expenditures_2027.csv; contains expenditure groups, not revenue sources",Re-download true revenue tables (by source) for all 4 years
+Expenditures_2025.csv,OK,"6 groups, total $8,530,428,846; % column reconciles",Included
+Expenditures_2026.csv,OK,"6 groups, total $8,634,508,957; % column reconciles",Included
+Expenditures_2027.csv,OK,"7 groups, total $9,157,051,405; % column reconciles",Included
+Expenditures_2028.csv,OK,"7 groups, total $8,647,939,457; % column reconciles",Included
+Expenditures_2027/2028,NOTE,Behavioral Health Services appears as its own group from 2027; HHSA drops ~$1.3B,Use comparable_group_id=HHSA_INCL_BHS for 4-year trends

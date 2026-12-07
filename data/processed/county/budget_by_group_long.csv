@@ -1,0 +1,27 @@
+budget_year,measure,group_name,group_id,comparable_group_id,amount_usd,pct_of_total_reported,pct_of_total_calc,year_total_usd,source_file,source_row,citation_id
+2025,adopted_budget_expenditure,Health and Human Services Agency,HHSA,HHSA_INCL_BHS,3446702578,40.4,40.4,8530428846,Expenditures_2025.csv,2,EXP2025-R2
+2025,adopted_budget_expenditure,Public Safety Group,PSG,PSG,2761833543,32.38,32.38,8530428846,Expenditures_2025.csv,3,EXP2025-R3
+2025,adopted_budget_expenditure,Finance and General Government Group,FGG,FGG,937418936,10.99,10.99,8530428846,Expenditures_2025.csv,4,EXP2025-R4
+2025,adopted_budget_expenditure,Land Use and Environment Group,LUEG,LUEG,797332481,9.35,9.35,8530428846,Expenditures_2025.csv,5,EXP2025-R5
+2025,adopted_budget_expenditure,Finance Other,FIN_OTHER,FIN_OTHER,450994343,5.29,5.29,8530428846,Expenditures_2025.csv,6,EXP2025-R6
+2025,adopted_budget_expenditure,Capital Program,CAPITAL,CAPITAL,136146965,1.6,1.6,8530428846,Expenditures_2025.csv,7,EXP2025-R7
+2026,adopted_budget_expenditure,Health and Human Services Agency,HHSA,HHSA_INCL_BHS,3513016715,40.69,40.69,8634508957,Expenditures_2026.csv,2,EXP2026-R2
+2026,adopted_budget_expenditure,Public Safety Group,PSG,PSG,2924168923,33.87,33.87,8634508957,Expenditures_2026.csv,3,EXP2026-R3
+2026,adopted_budget_expenditure,Finance and General Government Group,FGG,FGG,987327618,11.43,11.43,8634508957,Expenditures_2026.csv,4,EXP2026-R4
+2026,adopted_budget_expenditure,Land Use and Environment Group,LUEG,LUEG,782180191,9.06,9.06,8634508957,Expenditures_2026.csv,5,EXP2026-R5
+2026,adopted_budget_expenditure,Finance Other,FIN_OTHER,FIN_OTHER,381976005,4.42,4.42,8634508957,Expenditures_2026.csv,6,EXP2026-R6
+2026,adopted_budget_expenditure,Capital Program,CAPITAL,CAPITAL,45839505,0.53,0.53,8634508957,Expenditures_2026.csv,7,EXP2026-R7
+2027,adopted_budget_expenditure,Public Safety Group,PSG,PSG,3022134350,33.0,33.0,9157051405,Expenditures_2027.csv,2,EXP2027-R2
+2027,adopted_budget_expenditure,Health and Human Services Agency,HHSA,HHSA_INCL_BHS,2223476081,24.28,24.28,9157051405,Expenditures_2027.csv,3,EXP2027-R3
+2027,adopted_budget_expenditure,Behavioral Health Services,BHS,HHSA_INCL_BHS,1413233273,15.43,15.43,9157051405,Expenditures_2027.csv,4,EXP2027-R4
+2027,adopted_budget_expenditure,Finance and General Government Group,FGG,FGG,1037143338,11.33,11.33,9157051405,Expenditures_2027.csv,5,EXP2027-R5
+2027,adopted_budget_expenditure,Land Use and Environment Group,LUEG,LUEG,825734139,9.02,9.02,9157051405,Expenditures_2027.csv,6,EXP2027-R6
+2027,adopted_budget_expenditure,Finance Other,FIN_OTHER,FIN_OTHER,515095025,5.63,5.63,9157051405,Expenditures_2027.csv,7,EXP2027-R7
+2027,adopted_budget_expenditure,Capital Program,CAPITAL,CAPITAL,120235199,1.31,1.31,9157051405,Expenditures_2027.csv,8,EXP2027-R8
+2028,adopted_budget_expenditure,Public Safety Group,PSG,PSG,2975686248,34.41,34.41,8647939457,Expenditures_2028.csv,2,EXP2028-R2
+2028,adopted_budget_expenditure,Health and Human Services Agency,HHSA,HHSA_INCL_BHS,2187270586,25.29,25.29,8647939457,Expenditures_2028.csv,3,EXP2028-R3
+2028,adopted_budget_expenditure,Behavioral Health Services,BHS,HHSA_INCL_BHS,1434278721,16.59,16.59,8647939457,Expenditures_2028.csv,4,EXP2028-R4
+2028,adopted_budget_expenditure,Finance and General Government Group,FGG,FGG,1022163676,11.82,11.82,8647939457,Expenditures_2028.csv,5,EXP2028-R5
+2028,adopted_budget_expenditure,Land Use and Environment Group,LUEG,LUEG,746545928,8.63,8.63,8647939457,Expenditures_2028.csv,6,EXP2028-R6
+2028,adopted_budget_expenditure,Finance Other,FIN_OTHER,FIN_OTHER,274700538,3.18,3.18,8647939457,Expenditures_2028.csv,7,EXP2028-R7
+2028,adopted_budget_expenditure,Capital Program,CAPITAL,CAPITAL,7293760,0.08,0.08,8647939457,Expenditures_2028.csv,8,EXP2028-R8

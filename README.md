@@ -18,7 +18,13 @@ MSBA 503 Final Project · Maribel Gomez & Andrew Massa · University of San Dieg
 | `notebooks/08_attention_gap.ipynb` | Public/news attention vs. budget dollars |
 | `eval/questions.csv` | ~100 hand-written test questions with answers and sources |
 | `src/` | Shared helper code |
-| `data/raw/`, `data/processed/` | Downloaded and cleaned data |
+| `src/clean_county_budget.py` | Cleans County of San Diego expenditures by group (reference data, not the City budget) |
+| `data/raw/budgets/` | City adopted budget books (not in git; re-downloaded) |
+| `data/raw/city_reports/` | City quarterly, mid-year and year-end monitoring reports, FY2024–FY2027 (not in git) |
+| `data/raw/city_report_links.csv` | 720 City financial report PDF links scraped from sandiego.gov |
+| `data/raw/county/` | County adopted expenditures by group, budget years 2025–2028 |
+| `data/processed/` | Cleaned data and retrieval chunks |
+| `docs/` | Project draft |
 
 ## Setup
 
