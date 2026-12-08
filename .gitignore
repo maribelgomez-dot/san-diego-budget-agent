@@ -228,3 +228,7 @@ data/raw/**/*.html
 
 # macOS
 .DS_Store
+
+# Embeddings are rebuilt by notebook 04 (about 3 minutes)
+data/processed/page_vectors.npy
+data/processed/page_vector_index.npy

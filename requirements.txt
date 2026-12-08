@@ -8,7 +8,6 @@ python-dotenv
 # Data collection
 requests
 beautifulsoup4
-pdfplumber
 pymupdf
 
 # Text analysis / retrieval
@@ -19,4 +18,8 @@ nltk
 statsmodels
 matplotlib
 
-# LLM SDK: add once the model is chosen (e.g. openai or anthropic)
+# Claude API (both chatbots, notebook 05)
+anthropic
+
+# Embedding model for hybrid search
+sentence-transformers

@@ -36,6 +36,10 @@ for f in REV:
         y, ef = exp_hash[h]
         log.append(dict(file=strip_name(f), status="EXCLUDED", issue=f"Byte-identical duplicate of {strip_name(ef)}; contains expenditure groups, not revenue sources",
                         action="Re-download true revenue tables (by source) for all 4 years"))
+if not REV:  # Edited by Andrew: keep the record of the removed files when the script is rerun
+    log.append(dict(file="Revenues_2025-2028.csv", status="EXCLUDED",
+                    issue="Removed from the repo: each was a byte-identical copy of an Expenditures file",
+                    action="Re-download true revenue tables (by source) if revenue analysis is needed"))
 
 rows = []
 for year, f in EXP.items():
