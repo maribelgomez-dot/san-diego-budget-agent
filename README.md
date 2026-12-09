@@ -18,7 +18,9 @@ MSBA 503 Final Project · Maribel Gomez & Andrew Massa · University of San Dieg
 | `notebooks/08_attention_gap.ipynb` | Public/news attention vs. budget dollars |
 | `eval/questions.csv` | 50 hand-written test questions (10 per type) with answers and source pages |
 | `eval/answers.csv`, `eval/tool_calls.csv` | Each chatbot's answers, and every search and calculation the agent made |
-| `src/retrieval.py` | Search code Chatbot B uses |
+| `src/retrieval.py` | Hybrid search over the budget pages (Chatbot B's `search_budget` tool) |
+| `src/chatbots.py` | Chatbot A (Haiku 5.5 alone) and Chatbot B (Haiku 5.5 + search and calculator tools) |
+| `src/scoring.py` | Auto-scoring helpers for notebook 06 |
 | `src/` | Shared helper code |
 | `src/clean_county_budget.py` | Cleans County of San Diego expenditures by group (reference data, not the City budget) |
 | `data/raw/budgets/` | City adopted budget books (not in git; re-downloaded) |
@@ -38,3 +40,5 @@ Notebook 05 calls the Claude API. Put your key in a `.env` file in the repo root
 ```
 ANTHROPIC_API_KEY=sk-ant-...
 ```
+
+Or sign in once with `ant auth login` (Claude Console account) and skip the key.

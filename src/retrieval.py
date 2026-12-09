@@ -167,3 +167,16 @@ class HybridSearch:
         hits["score"] = scores[picked].round(4)
         hits["citation"] = hits.apply(citation, axis=1)
         return hits
+
+
+def load_search(processed=PROCESSED):
+    """The ready-to-use search, from the embeddings notebook 04 saved."""
+    from sentence_transformers import SentenceTransformer
+    vec_path, idx_path = processed / "page_vectors.npy", processed / "page_vector_index.npy"
+    if not (vec_path.exists() and idx_path.exists()):
+        raise FileNotFoundError("Embeddings not found: run notebook 04 first (about 3 minutes).")
+    pages = load_pages(processed)
+    vectors, page_index = np.load(vec_path), np.load(idx_path)
+    if page_index.max() != len(pages) - 1:
+        raise ValueError("Pages changed since embedding: delete the .npy files and rerun notebook 04.")
+    return HybridSearch(pages, vectors, page_index, SentenceTransformer(EMBED_MODEL))

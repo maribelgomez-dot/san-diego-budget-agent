@@ -4,7 +4,8 @@ Author: Maribel Gomez (drafted with Claude's help). Uses Andrew's HybridSearch
 from src/retrieval.py as Chatbot B's search tool.
 
 Both chatbots get the same model, the same rules and the same settings
-(temperature 0). The only difference is that Chatbot B can call two tools:
+(the model's default sampling: Haiku 5.5 and Opus 5.5 reject temperature=0).
+The only difference is that Chatbot B can call two tools:
 
 - search_budget(query): returns the 8 most relevant City budget pages, each
   labeled with its citation. Chatbot B can search more than once, which is what
@@ -97,21 +98,29 @@ def _text(response):
     return "".join(b.text for b in response.content if b.type == "text").strip()
 
 
+# Edited by Andrew: Haiku 5.5 thinks before it answers, and thinking counts toward
+# max_tokens, so a small limit can cut an answer off. 16,000 leaves room; answers
+# stay short because the rules ask for under 150 words.
+MAX_TOKENS = 16000
+
+
 def _usage(response):
     u = response.usage
     return u.input_tokens, u.output_tokens
 
 
-def ask_baseline(client, model, question, max_tokens=600):
+def ask_baseline(client, model, question, max_tokens=MAX_TOKENS):
     """Chatbot A: the model alone, no documents, no tools."""
-    r = client.messages.create(model=model, max_tokens=max_tokens, temperature=0,
+    # Edited by Andrew: removed temperature=0 (Haiku 5.5 returns an error for it)
+    r = client.messages.create(model=model, max_tokens=max_tokens,
                                system=RULES, messages=[{"role": "user", "content": question}])
     tin, tout = _usage(r)
-    return {"answer": _text(r), "input_tokens": tin, "output_tokens": tout,
+    return {"answer": _text(r), "stop_reason": r.stop_reason,
+            "input_tokens": tin, "output_tokens": tout,
             "tool_rounds": 0, "pages_seen": "[]"}, []
 
 
-def ask_agent(client, model, question, search, max_rounds=6, max_tokens=800):
+def ask_agent(client, model, question, search, max_rounds=6, max_tokens=MAX_TOKENS):
     """Chatbot B: the model with search_budget and calculator, looping until it answers.
 
     Returns (result, tool_log). tool_log has one row per tool call so the
@@ -124,7 +133,7 @@ def ask_agent(client, model, question, search, max_rounds=6, max_tokens=800):
         # tools stay defined (the history contains tool calls), but on the last round
         # tool_choice "none" makes the model answer with what it has
         kwargs = {"tools": TOOLS, "tool_choice": {"type": "none"} if last else {"type": "auto"}}
-        r = client.messages.create(model=model, max_tokens=max_tokens, temperature=0,
+        r = client.messages.create(model=model, max_tokens=max_tokens,  # temperature=0 removed (Andrew)
                                    system=RULES + AGENT_NOTE, messages=messages, **kwargs)
         a, b = _usage(r)
         tin, tout = tin + a, tout + b
@@ -150,7 +159,9 @@ def ask_agent(client, model, question, search, max_rounds=6, max_tokens=800):
                              "input": json.dumps(block.input), "result": detail})
             results.append({"type": "tool_result", "tool_use_id": block.id, "content": output})
         messages.append({"role": "user", "content": results})
-    return {"answer": _text(r), "input_tokens": tin, "output_tokens": tout,
+    # stop_reason (added by Andrew): "end_turn" is a normal answer; "max_tokens" = cut off
+    return {"answer": _text(r), "stop_reason": r.stop_reason,
+            "input_tokens": tin, "output_tokens": tout,
             "tool_rounds": len({t["round"] for t in tool_log}),
             "pages_seen": json.dumps([f"{d}:{p}" for d, p in pages_seen])}, tool_log
 
