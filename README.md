@@ -30,7 +30,7 @@ MSBA 503 Final Project · Maribel Gomez & Andrew Massa · University of San Dieg
 | `data/raw/city_report_links.csv` | 720 City financial report PDF links scraped from sandiego.gov |
 | `data/raw/county/` | County adopted expenditures by group, budget years 2025–2028 |
 | `data/processed/` | Cleaned data and retrieval chunks |
-| `docs/` | Project draft |
+| `docs/` | Project draft, final presentation (`BudgetBot_SD_presentation.pdf`), and figures |
 
 ## Setup
 
