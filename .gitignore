@@ -232,3 +232,6 @@ data/raw/**/*.html
 # Embeddings are rebuilt by notebook 04 (about 3 minutes)
 data/processed/page_vectors.npy
 data/processed/page_vector_index.npy
+
+# News article text is the outlets' copyrighted work; notebook 03 re-downloads it
+data/raw/news/
