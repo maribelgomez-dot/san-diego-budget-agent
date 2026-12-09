@@ -1,0 +1,711 @@
+question_id,question_type,system,model,answer,stop_reason,input_tokens,output_tokens,tool_rounds,pages_seen,seconds
+Q01,lookup,A_haiku,claude-haiku-5-5,"I can't give you a verified figure for this. I don't have the FY2027 adopted budget document, and I'd be guessing if I stated an FTE count for the San Diego Police Department.
+
+To find it, check the department detail section for the Police Department in the City of San Diego's FY2027 Adopted Budget. The budget's personnel or positions summary should list budgeted FTEs for the department. The City publishes these documents on its Department of Finance website (sandiego.gov/finance). If you can share the relevant page or excerpt, I can help you interpret the figure and its context, such as changes from FY2026.",end_turn,156,395,0,[],2.7
+Q01,lookup,B_haiku_agent,claude-haiku-5-5,"The San Diego Police Department has 2,697.46 budgeted FTE positions in the FY2027 Adopted Budget (Vol. 2, Police department summary, p. 447, PDF p. 651). This is up 17.00 from 2,680.46 in FY2026.",end_turn,9038,165,1,"[""fy27ab_full:569"", ""fy27ab_full:651"", ""fy27ab_full:662"", ""fy2027-first-quarter-budget-monitoring-report:14"", ""fy27ab_full:227"", ""fy27ab_full:578"", ""fy27ab_full:236"", ""fy27ab_full:571""]",2.9
+Q06,lookup,A_haiku,claude-haiku-5-5,"I can't give you that figure. I don't have the FY2027 adopted budget document, and I won't estimate a number I can't source.
+
+To find it, check the Fire-Rescue Department section of the FY2027 Adopted Budget volume on the City of San Diego's Department of Finance website (sandiego.gov/finance). Department budget pages usually include a personnel expenditures table with an overtime line. Look in the Fire-Rescue Department's ""Expenditures"" or ""Personnel Expenditures"" subsection, and note the page number for your citation.
+
+If you can share the relevant page or excerpt, I can help you read the table and pull out the overtime amount.",end_turn,148,374,0,[],2.2
+Q06,lookup,B_haiku_agent,claude-haiku-5-5,"The FY2027 adopted budget for Fire-Rescue overtime is **$57.7 million** ($57,694,973).
+
+- **Fiscal Year 2027 Adopted Budget, Vol. 2, p. 281 (PDF p. 485):** The Fire-Rescue personnel detail lists ""Overtime Budgeted 57,694,973.""
+- **FY2027 First Quarter Budget Monitoring Report, PDF p. 14:** States the Adopted Budget ""includes $57.7 million to support overtime expenditures"" and projects year-end spending of $56.1 million.
+
+The Vol. 2 p. 275 budget adjustments also show a $6.3 million overtime addition and a $1.04 million vegetation-management overtime addition, which are changes from the prior-year base rather than the total.",end_turn,27274,892,2,"[""fy2027-first-quarter-budget-monitoring-report:14"", ""fy27ab_full:489"", ""fy27ab_full:894"", ""fy2027-first-quarter-budget-monitoring-report:15"", ""fy2027-first-quarter-budget-monitoring-report:27"", ""fy27ab_full:93"", ""fy2027-first-quarter-budget-monitoring-report:10"", ""fy27ab_full:823"", ""fy27ab_full:485"", ""fy27ab_full:479"", ""fy27ab_full:470"", ""fy27ab_full:17""]",5.5
+Q07,lookup,A_haiku,claude-haiku-5-5,"I can't give you that figure reliably. I don't have the City of San Diego budget documents in front of me, so I can't cite a specific number or page.
+
+To find it, check these sources:
+
+- **FY2026 Adopted Budget** (or Proposed Budget), General Fund revenue summary tables.
+- **Year-end or unaudited revenue reports** from the City's Department of Finance, which often report actuals against budget.
+- **Quarterly Budget Monitoring Reports** for FY2026, which may include unaudited year-end actuals.
+- **FY2025 Annual Comprehensive Financial Report (ACFR)**, if you need audited prior-year comparisons.
+
+The City's website (sandiego.gov) hosts these documents. If you share the relevant excerpt, I can help you read the table and cite the page.",end_turn,139,464,0,[],2.6
+Q07,lookup,B_haiku_agent,claude-haiku-5-5,"The City's unaudited FY2026 General Fund revenues were **$2,164.7 million**, per the FY2026 Year-End Financial Performance Report, page 3 (Table 1) and Attachment 1 on page 34.
+
+This total has two parts:
+- Major General Fund revenues: $1,619.1 million (page 3, Table 1)
+- Departmental revenues: $545.6 million (page 3, Table 1)
+
+The figure is $4.1 million (0.2%) above the Third Quarter projection of $2,160.6 million.
+
+The report also gives an alternative presentation that removes an offsetting Solid Waste Management Fund asset transfer. On that basis, revenues are $2,145.2 million (page 5, Table 1A). The report presents the $2,164.7 million figure as the official result.",end_turn,17271,577,1,"[""fy2026-year-end-financial-performance-report:3"", ""fy2026-year-end-financial-performance-report:34"", ""fy2026-cip-year-end-budget-monitoring-report:8"", ""fy2026-year-end-financial-performance-report:22"", ""fy2026-year-end-financial-performance-report:6"", ""fy2026-year-end-financial-performance-report:5"", ""fy2026-year-end-financial-performance-report:33"", ""fy2026-cip-year-end-budget-monitoring-report:7"", ""fy2026-first-quarter-budget-monitoring-report:27"", ""fy2026-first-quarter-budget-monitoring-report:33"", ""fy2026-mid-year-budget-monitoring-report:51"", ""fy2026-mid-year-budget-monitoring-report:65"", ""fy2026-third-quarter-budget-monitoring-report:56"", ""fy2026-mid-year-budget-monitoring-report:3"", ""fy2026-mid-year-budget-monitoring-report:5""]",3.9
+Q08,lookup,A_haiku,claude-haiku-5-5,"I can't answer this from the documents available to me. I don't have the City's FY2027 first quarter report or any source giving a median home price for September 2026, so I can't give a figure or a page citation without guessing.
+
+To find it, you could check:
+- The City of San Diego's Office of the Independent Budget Analyst or Department of Finance websites for quarterly reports.
+- The FY2027 budget and quarterly monitoring documents, which may cite housing market data but often rely on outside sources such as the California Association of Realtors or Zillow.
+
+If you share the report or the relevant pages, I can pull out the figure and cite it.",end_turn,149,308,0,[],2.4
+Q08,lookup,B_haiku_agent,claude-haiku-5-5,"The median home price in the City of San Diego as of September 2026 was **$950,000**, up 2.7% from $925,000 in September 2025.
+
+Source: FY2027 First Quarter Budget Monitoring Report, PDF p. 4 (Table 2 and the narrative above it). PDF p. 6 of the same report repeats the $950,000 figure.",end_turn,8057,375,1,"[""fy2027-first-quarter-budget-monitoring-report:4"", ""fy2027-first-quarter-budget-monitoring-report:6"", ""fy27ab_full:73"", ""fy27ab_full:69"", ""fy2027-first-quarter-budget-monitoring-report:7"", ""fy2027-first-quarter-budget-monitoring-report:29"", ""fy2027-first-quarter-budget-monitoring-report:36"", ""fy2027-first-quarter-budget-monitoring-report:28""]",3.7
+Q09,lookup,A_haiku,claude-haiku-5-5,"I can't give a reliable figure for FY2026 General Fund sales tax revenue. No budget document is available to me in this conversation, and I don't have a verified number for that line item.
+
+To find it, check the City of San Diego's FY2026 Adopted Budget (or the Annual Comprehensive Financial Report, if you need unaudited actuals). Look for the General Fund revenue summary, usually in the ""Revenue"" or ""Major General Fund Revenues"" section, under ""Sales Tax."" If you share the relevant excerpt, I can pull out the figure and cite its title and page.",end_turn,146,273,0,[],1.9
+Q09,lookup,B_haiku_agent,claude-haiku-5-5,"General Fund sales tax revenue in FY2026 was **$384.9 million** on an unaudited basis, $5.7 million (1.5%) above the Third Quarter projection of $379.2 million.
+
+Sources:
+- FY2026 Year-End Financial Performance Report, PDF p. 6, Table 3 (Sales Tax: $384.9M unaudited actual)
+- FY2026 Year-End Financial Performance Report, PDF p. 33, Attachment 1 (Sales Tax: $384,868,764 unaudited actual)",end_turn,10722,347,1,"[""fy2026-year-end-financial-performance-report:3"", ""fy2026-year-end-financial-performance-report:33"", ""fy2026-final-proposed-budget-report:6"", ""fy2026-year-end-financial-performance-report:6"", ""fy2026-first-quarter-budget-monitoring-report:3"", ""fy2026-cip-year-end-budget-monitoring-report:7"", ""fy2026-mid-year-budget-monitoring-report:5"", ""fy2026-third-quarter-budget-monitoring-report:6""]",2.9
+Q10,lookup,A_haiku,claude-haiku-5-5,"I can't give you that figure reliably. I don't have access to the City of San Diego's FY2027 budget documents or any first-quarter FY2027 monitoring report in this conversation, so any number I gave would be a guess, and I won't provide one.
+
+To find it:
+
+- **FY2027 Adopted Budget** (or Proposed Budget, if adoption hasn't occurred): check the Library Department's section for its General Fund expenditure total.
+- **Quarterly Budget Monitoring Reports**: the City publishes these, and the first-quarter report would show year-to-date and projected General Fund figures for the Library.
+- **City of San Diego Department of Finance website** (sandiego.gov/finance): this hosts the budget books and monitoring reports.
+
+If you share the relevant excerpt, I can help you read it and identify the figure. I'd cite it by document title and page number.",end_turn,143,442,0,[],2.7
+Q10,lookup,B_haiku_agent,claude-haiku-5-5,"The first quarter report doesn't give a library-specific figure, so the best available number is the FY2027 Adopted Budget amount.
+
+**FY2027 Adopted General Fund budget for the Public Library: $74,310,138** (total department expenditures)
+
+Source: *Fiscal Year 2027 Adopted Budget, Vol. 2*, p. 342 (PDF p. 546), General Fund Department Summary.
+
+I could not find a Library line in the *FY2027 First Quarter Budget Monitoring Report*. I retrieved no current-budget or year-end projection for the Library, so I can't confirm whether the first quarter changed this amount. The report notes that libraries had higher electricity use during first-quarter heat waves, which was a General Fund energy variance (*First Quarter Report*, p. 21), but it doesn't quantify a Library-specific change.",end_turn,27227,751,2,"[""fy27ab_full:546"", ""fy2027-first-quarter-budget-monitoring-report:27"", ""fy2027-first-quarter-budget-monitoring-report:22"", ""fy2027-first-quarter-budget-monitoring-report:21"", ""fy2027-first-quarter-budget-monitoring-report:23"", ""fy2027-first-quarter-budget-monitoring-report:25"", ""fy2027-first-quarter-budget-monitoring-report:3"", ""fy2027-first-quarter-budget-monitoring-report:2"", ""fy2027-first-quarter-budget-monitoring-report:35"", ""fy2027-first-quarter-budget-monitoring-report:33"", ""fy2027-first-quarter-budget-monitoring-report:20"", ""fy2027-first-quarter-budget-monitoring-report:12"", ""fy2027-first-quarter-budget-monitoring-report:44""]",5.4
+Q11,yoy_change,A_haiku,claude-haiku-5-5,"I can't answer this reliably. I don't have the City of San Diego budget documents in front of me, so I can't verify the FY2026 or FY2027 adopted SDPD expenditure figures or the change between them, and I won't estimate or guess at them.
+
+To find the answer:
+
+- **Source document:** The City of San Diego's FY2027 Adopted Budget, specifically the Police Department section in the operating budget volumes.
+- **What to compare:** The department's total expenditures line in the FY2026 Adopted Budget and the FY2027 Adopted Budget. Make sure you use adopted figures for both years so the comparison is consistent.
+- **Calculation:** FY2027 total minus FY2026 total. Also check whether the budget book reports a percentage change.
+
+If you share the relevant table or page excerpts, I can calculate the change and cite the page numbers.",end_turn,154,385,0,[],2.6
+Q11,yoy_change,B_haiku_agent,claude-haiku-5-5,"The Police Department's total expenditures rose by **$13,684,720**, from $711,915,546 in the FY2026 budget to $725,600,266 in the FY2027 adopted budget.
+
+Source: Fiscal Year 2027 Adopted Budget, Vol. 2, p. 447 (PDF p. 651), Police Department Summary, ""Total Department Expenditures"" row. The FY2026 figure matches the FY2026 Adopted Budget, Vol. 2, p. 444 (PDF p. 713).
+
+The General Fund portion of the Police budget rose by $14,784,070, from $703,515,478 to $718,299,548 (same FY2027 source, p. 447).",end_turn,9029,753,1,"[""fy27ab_full:569"", ""fy27ab_full:651"", ""fy27ab_full:662"", ""fy26ab_full:713"", ""fy26ab_full:646"", ""fy27ab_full:570"", ""fy27ab_full:366"", ""fy27ab_full:317""]",4.5
+Q16,yoy_change,A_haiku,claude-haiku-5-5,"I can't give you a verified figure for this. I don't have the San Diego budget documents in front of me, so I can't confirm the FY2025 or FY2026 Fire-Rescue General Fund amounts, and I don't want to guess.
+
+There's also a timing issue. FY2026 actuals may not be published yet, depending on when you're asking. The budget documents usually show FY2026 as an adopted or revised budget, not actual spending.
+
+To find the answer:
+- **FY2025 actuals:** the Annual Comprehensive Financial Report (ACFR) for FY2025, or the FY2027 Proposed Budget, which typically reports prior-year actuals.
+- **FY2026 actuals:** the FY2026 ACFR, once it's released, or the year-end budget monitoring reports from the City's Department of Finance.
+
+Check the department-level expenditure tables in those documents for the Fire-Rescue General Fund line, and confirm the page numbers when you cite them.",end_turn,154,578,0,[],3.2
+Q16,yoy_change,B_haiku_agent,claude-haiku-5-5,"Fire-Rescue General Fund spending rose by about $15.3 million, or 4.2%, from FY2025 actual to FY2026 actual.
+
+- **FY2025 actual:** $368,351,105. Source: FY2027 Adopted Budget, Vol. 2, p. 274 (Fire-Rescue General Fund Department Summary).
+- **FY2026 actual:** $383,678,818 (unaudited). Source: FY2026 Year-End Financial Performance Report, Attachment 2, p. 35 (General Fund Expenditures Comparison).
+
+Caveats:
+- The FY2026 figure is unaudited.
+- The FY2025 figure in the FY2027 book is the department total, and the two sources may use different department groupings, since the FY2026 adopted budget included reorganizations.",end_turn,75547,1065,3,"[""fy27ab_full:478"", ""fy26ab_full:543"", ""fy27ab_full:490"", ""fy27ab_full:470"", ""fy26ab_full:549"", ""fy26ab_full:537"", ""fy2026-first-quarter-budget-monitoring-report:44"", ""fy26ab_full:574"", ""fy2026-year-end-financial-performance-report:4"", ""fy2026-year-end-financial-performance-report:9"", ""fy2025-year-end-financial-performance-report:23"", ""fy2026-first-quarter-budget-monitoring-report:12"", ""fy24ab_full:585"", ""fy2025-year-end-financial-performance-report:3"", ""fy2025-year-end-financial-performance-report:8"", ""fy2024-third-quarter-budget-monitoring-report:20"", ""fy2026-year-end-financial-performance-report:34"", ""fy2026-year-end-financial-performance-report:35"", ""fy2026-mid-year-budget-monitoring-report:51"", ""fy2026-year-end-financial-performance-report:36"", ""fy2026-third-quarter-budget-monitoring-report:56"", ""fy2026-year-end-financial-performance-report:37""]",7.6
+Q17,yoy_change,A_haiku,claude-haiku-5-5,"I can't give you a reliable figure for this. I don't have the City of San Diego budget documents in this conversation, and I can't verify FY2024 or FY2025 Parks & Recreation General Fund actuals from memory without risking an error.
+
+To find the answer:
+
+- **Source to check:** The City's Adopted Budget or Annual Comparison of Revenues and Expenditures for FY2025 (or the FY2026 budget, which shows prior-year actuals). The Parks & Recreation department section should list General Fund expenditures for each year.
+- **What to compare:** The FY2024 and FY2025 ""Actual"" expenditure columns for the Parks & Recreation department within the General Fund. Subtract FY2024 from FY2025 to get the change.
+- **Citation:** Note the document title and page number for both figures.
+
+If you paste the relevant table or page here, I can calculate the change and cite the page for you.",end_turn,149,432,0,[],2.5
+Q17,yoy_change,B_haiku_agent,claude-haiku-5-5,"Parks & Recreation General Fund spending rose by about **$10.03 million (+5.6%)** from FY2024 to FY2025 actuals.
+
+- **FY2024 actual:** $180,557,561. Source: Fiscal Year 2026 Adopted Budget, Vol. 2, p. 402 (PDF p. 671), Department Summary, General Fund table.
+- **FY2025 actual:** $190,584,886 (unaudited). Source: FY2025 Year-End Financial Performance Report, Attachment 2, p. 37 (PDF p. 37).
+
+Caveat: the FY2024 figure comes from the FY2026 budget book, which reflects later departmental restructuring. The FY2025 figure comes from the year-end report's department table, so the two may not be perfectly like-for-like.",end_turn,165268,1519,4,"[""fy25ab_full:803"", ""fy25ab_full:143"", ""fy27ab_full:608"", ""fy2025-first-quarter-budget-monitoring-report:47"", ""fy25ab_full:801"", ""fy27ab_full:606"", ""fy26ab_full:680"", ""fy26ab_full:681"", ""fy2025-year-end-financial-performance-report:56"", ""fy2025-year-end-financial-performance-report:14"", ""fy2026-year-end-financial-performance-report:60"", ""fy2025-mid-year-budget-monitoring-report:50"", ""fy2026-year-end-financial-performance-report:61"", ""fy26ab_full:683"", ""fy2026-first-quarter-budget-monitoring-report:45"", ""fy27ab_full:607"", ""fy2024-third-quarter-budget-monitoring-report:4"", ""fy26ab_full:671"", ""fy2026-year-end-financial-performance-report:9"", ""fy2026-mid-year-budget-monitoring-report:43"", ""fy2026-year-end-financial-performance-report:36"", ""fy2025-mid-year-budget-monitoring-report:48"", ""fy2025-year-end-financial-performance-report:37"", ""fy2025-year-end-financial-performance-report:35""]",11.2
+Q18,yoy_change,A_haiku,claude-haiku-5-5,"I can't give you a reliable figure for this. I don't have the City's budget documents in front of me, so I can't confirm the FY2025 or FY2026 General Fund expenditure amounts or cite a page for either.
+
+FY2026 actuals may also not be finalized yet. The City typically publishes actuals in the Annual Comprehensive Financial Report (ACFR) after the fiscal year closes, so the figure may be unavailable or provisional.
+
+To find the answer, check:
+- **The FY2025 ACFR** (or Year-End Budget Monitoring Report) for FY2025 actual General Fund expenditures.
+- **The most recent Budget Monitoring or Year-End report** for FY2026 actuals, if released.
+- **The FY2026 Adopted Budget** for the budgeted (not actual) FY2025 and FY2026 General Fund expenditure totals.
+
+If you share the relevant document or pages, I can calculate the change and cite the specific pages.",end_turn,142,511,0,[],2.7
+Q18,yoy_change,B_haiku_agent,claude-haiku-5-5,"Total General Fund expenditures fell by about $7.1 million (-0.3%), from roughly $2,176.5 million in FY2025 to $2,169.4 million in FY2026.
+
+- **FY2025:** $2,176,546,413 (unaudited actuals). Source: FY2025 Year-End Financial Performance Report, Attachment 2, PDF p. 37.
+- **FY2026:** $2,169.4 million (unaudited actuals). Source: FY2026 Year-End Financial Performance Report, PDF p. 3, Table 1.
+
+Caveats: both figures are unaudited. The FY2026 figure is in millions, so the change is approximate. I did not find audited FY2025 or FY2026 totals in the retrieved pages.",end_turn,35542,868,2,"[""fy27ab_full:208"", ""fy27ab_full:563"", ""fy27ab_full:581"", ""fy2025-year-end-financial-performance-report:37"", ""fy26ab_full:574"", ""fy2026-mid-year-budget-monitoring-report:3"", ""fy26ab_full:828"", ""fy2025-mid-year-budget-monitoring-report:3"", ""fy2026-mid-year-budget-monitoring-report:51"", ""fy2026-third-quarter-budget-monitoring-report:56"", ""fy2026-third-quarter-budget-monitoring-report:20"", ""fy2026-third-quarter-budget-monitoring-report:23"", ""fy2026-mid-year-budget-monitoring-report:20"", ""fy2026-mid-year-budget-monitoring-report:24"", ""fy2026-year-end-financial-performance-report:3"", ""fy2026-first-quarter-budget-monitoring-report:27""]",5.3
+Q19,yoy_change,A_haiku,claude-haiku-5-5,"I can't give you that figure reliably. I don't have the City of San Diego's FY2026 or FY2027 budget documents in this conversation, and I don't want to guess at overtime amounts or cite page numbers I can't verify.
+
+To find the answer, check:
+
+- **The FY2027 Adopted Budget** (Volume I or the Police Department section). It should show the FY2026 adopted and FY2027 adopted overtime figures side by side.
+- **The Budget Summary or Changes section** for the Police Department, which usually explains major changes in personnel expenditures, including overtime.
+- **The City's Budget Division website** or the City Clerk's records, which post the adopted budget documents.
+
+If you can share the relevant pages, I can calculate the change and cite the specific pages.",end_turn,142,385,0,[],2.4
+Q19,yoy_change,B_haiku_agent,claude-haiku-5-5,"The Police Department's adopted overtime budget rose by about $2.5 million, or 5.5%, from FY2026 to FY2027 ($45.3M to $47.8M).
+
+- **FY2026:** $45.3M. Source: FY2026 First Quarter Budget Monitoring Report, PDF p. 14.
+- **FY2027:** $47.8M. Source: FY2027 First Quarter Budget Monitoring Report, PDF p. 14 (Table 9).
+- **Cross-check:** FY2027 Adopted Budget, Vol. 1, p. 84 (PDF p. 93) describes a $2.6M increase in Police overtime. That is close to the $2.5M difference, with rounding.
+
+Caveats: the $47.8M figure comes from a quarterly monitoring report, not the adopted budget volume itself. Table 9 in that report is also titled ""FY 2026 Public Safety Overtime Projections,"" which conflicts with its FY2027 framing, so I'd verify the $47.8M against the FY2027 Adopted Budget before relying on it.",end_turn,59615,1617,3,"[""fy2026-first-quarter-budget-monitoring-report:14"", ""fy2027-first-quarter-budget-monitoring-report:14"", ""fy2026-third-quarter-budget-monitoring-report:84"", ""fy2026-mid-year-budget-monitoring-report:19"", ""fy26ab_full:713"", ""fy2026-first-quarter-budget-monitoring-report:11"", ""fy27ab_full:569"", ""fy27ab_full:662"", ""fy27ab_full:93"", ""fy27ab_full:651"", ""fy27ab_full:97"", ""fy27ab_full:18"", ""fy27ab_full:772"", ""fy27ab_full:570"", ""fy26ab_full:714"", ""fy26ab_full:21"", ""fy26ab_full:646"", ""fy26ab_full:470""]",8.8
+Q20,yoy_change,A_haiku,claude-haiku-5-5,"I can't give you a reliable figure for this. I don't have the City of San Diego budget documents in front of me, so I can't verify the Environmental Services Department's General Fund spending for either year, and I don't have a page reference to cite.
+
+Also, FY2026 actuals may not be available yet. The FY2026 figures in budget documents are typically adopted or proposed budget amounts, not actual expenditures.
+
+To find the numbers:
+- **FY2025 actuals:** the City's Annual Comprehensive Financial Report (ACFR) or the FY2026 Budget Volume's prior-year actuals column for the Environmental Services Department.
+- **FY2026:** the Adopted Budget for FY2026, or the most recent year-end financial report if one exists.
+
+If you share the relevant budget pages, I can calculate the change and cite the pages.",end_turn,148,484,0,[],2.6
+Q20,yoy_change,B_haiku_agent,claude-haiku-5-5,"I could not find FY2026 actual expenditures for the Environmental Services General Fund. The FY2026 year-end report is not in the indexed documents. The latest FY2026 document I found is the Third Quarter Budget Monitoring Report, which does not show a department-level projection for Environmental Services.
+
+The closest comparison is FY2025 actual to the FY2026 adopted budget:
+
+- **FY2025 actual:** $102,172,885 (FY2027 Adopted Budget, Vol. 2, Environmental Services, p. 230)
+- **FY2026 adopted:** $32,339,470 (FY2026 Adopted Budget, Vol. 2, Environmental Services, p. 233, and FY2027 Adopted Budget, p. 230)
+- **Change:** -$69,833,415 (about -68.3%)
+
+The drop is mostly a restructuring effect, not a spending cut. The FY2026 adopted budget moved Collection Services out of the General Fund: its General Fund line fell from $70,678,700 in FY2025 budget to $742,143 in FY2026. Collection Services now appears under the Solid Waste Management Fund ($121,981,426 in FY2026 adopted; FY2026 Adopted Budget, p. 233 area of the Refuse/Solid Waste tables).",end_turn,34005,1545,2,"[""fy26ab_full:574"", ""fy27ab_full:440"", ""fy27ab_full:434"", ""fy26ab_full:828"", ""fy26ab_full:518"", ""fy26ab_full:502"", ""fy26ab_full:577"", ""fy2025-first-quarter-budget-monitoring-report:44"", ""fy2026-first-quarter-budget-monitoring-report:54"", ""fy2026-third-quarter-budget-monitoring-report:56"", ""fy2026-first-quarter-budget-monitoring-report:24"", ""fy2026-first-quarter-budget-monitoring-report:33"", ""fy2026-first-quarter-budget-monitoring-report:43"", ""fy2026-mid-year-budget-monitoring-report:51"", ""fy2026-third-quarter-budget-monitoring-report:33"", ""fy2026-mid-year-budget-monitoring-report:55""]",8.2
+Q21,plan_vs_actual,A_haiku,claude-haiku-5-5,"I can't answer this reliably. I don't have access to the City's FY2025 year-end actuals or the adopted budget document in this conversation, so I can't say whether SDPD spent more or less than its adopted FY2025 budget, or by how much.
+
+To find the answer, check these City sources:
+- **Adopted Budget, FY2025**: SDPD's adopted appropriation (the Police Department section).
+- **Year-End Budget Monitoring Report or Annual Comprehensive Financial Report (ACFR) for FY2025**: actual expenditures by department.
+
+Compare the adopted appropriation with actual expenditures in those documents. Note that the year-end reports may include mid-year budget amendments, so compare against the amended budget if you want a like-for-like variance.",end_turn,146,396,0,[],2.2
+Q21,plan_vs_actual,B_haiku_agent,claude-haiku-5-5,"The Police Department spent **more** than its FY2025 adopted budget.
+
+- **General Fund:** Actual $691,169,483 vs. adopted $673,002,146, over by **$18.2 million (about 2.7%)**. Sources: FY2027 Adopted Budget, Vol. 2, p. 447 (FY2025 Actual); FY2025 Adopted Budget, Vol. 2, p. 539 (FY2025 Adopted).
+- **All funds:** Actual $697,445,081 vs. adopted $679,999,361, over by **$17.4 million (about 2.6%)**. Sources: FY2027 Adopted Budget, Vol. 2, p. 447; FY2025 Adopted Budget, Vol. 2, p. 539.
+
+Overtime was the main driver. The FY2025 First Quarter report projected a $9.5 million public safety overtime overage for Police, and the Mid-Year report projected personnel costs $15.2 million over budget. Source: FY2025 First Quarter Budget Monitoring Report, p. 27; FY2025 Mid-Year Budget Monitoring Report, p. 19. These are projections, not final actuals.
+
+I did not retrieve the FY2025 year-end report, so the actual figures rely on the FY2027 book's ""FY2025 Actual"" column.",end_turn,68633,1699,3,"[""fy2025-mid-year-budget-monitoring-report:19"", ""fy2025-mid-year-budget-monitoring-report:2"", ""fy2026-mid-year-budget-monitoring-report:19"", ""fy2025-first-quarter-budget-monitoring-report:15"", ""fy2025-first-quarter-budget-monitoring-report:27"", ""fy2026-mid-year-budget-monitoring-report:2"", ""fy2027-first-quarter-budget-monitoring-report:14"", ""fy2026-first-quarter-budget-monitoring-report:14"", ""fy26ab_full:713"", ""fy27ab_full:662"", ""fy25ab_full:852"", ""fy26ab_full:646"", ""fy25ab_full:767"", ""fy27ab_full:569"", ""fy25ab_full:851"", ""fy27ab_full:651"", ""fy25ab_full:127"", ""fy25ab_full:843"", ""fy25ab_full:122"", ""fy25ab_full:185"", ""fy26ab_full:113"", ""fy25ab_full:24"", ""fy27ab_full:92""]",9.8
+Q26,plan_vs_actual,A_haiku,claude-haiku-5-5,"I can't answer this reliably. I don't have access to the City of San Diego's FY2026 quarterly budget monitoring reports, so I can't confirm SDPD's actual spending or its third-quarter projection, and I won't estimate a figure.
+
+To find the answer, check the City's quarterly budget monitoring reports for FY2026, published by the Department of Finance, and compare the Police Department's third-quarter projected expenditures with its year-end actuals. The year-end or Annual Comprehensive Financial Report will show the actual figure. If you share the relevant report or excerpt, I can pull out the two numbers and calculate the difference, citing the document and page.",end_turn,147,375,0,[],2.3
+Q26,plan_vs_actual,B_haiku_agent,claude-haiku-5-5,"In FY2026, the Police Department spent **less** than its Third Quarter projection, by **$7,684,074** (1.1%).
+
+- Third Quarter projection: $707,253,203
+- Unaudited actuals: $699,569,129
+- Variance: $7,684,074 under projection (1.1%)
+
+Source: FY2026 Year-End Financial Performance Report, Attachment 2, General Fund Expenditures Comparison, PDF p. 36. The Third Quarter projection figure matches the FY2026 Third Quarter Budget Monitoring Report, Attachment 2, PDF p. 56.",end_turn,19226,725,1,"[""fy2026-year-end-financial-performance-report:36"", ""fy2026-third-quarter-budget-monitoring-report:3"", ""fy2026-third-quarter-budget-monitoring-report:56"", ""fy2026-year-end-financial-performance-report:15"", ""fy2026-third-quarter-budget-monitoring-report:38"", ""fy2026-year-end-financial-performance-report:13"", ""fy2026-first-quarter-budget-monitoring-report:12"", ""fy2026-third-quarter-budget-monitoring-report:39"", ""fy2026-first-quarter-budget-monitoring-report:11"", ""fy2027-first-quarter-budget-monitoring-report:14"", ""fy26ab_full:713"", ""fy2026-mid-year-budget-monitoring-report:18"", ""fy27ab_full:651""]",4.5
+Q27,plan_vs_actual,A_haiku,claude-haiku-5-5,"I can't answer this reliably. I don't have the City of San Diego's FY2026 quarterly monitoring reports or year-end expenditure data in front of me, so I can't confirm the Parks and Recreation third-quarter projection or its actual FY2026 spending. Giving you a figure would be a guess.
+
+To find the answer, check:
+- **FY2026 Third Quarter Budget Monitoring Report** (City Budget Division): the projected Parks and Recreation expenditures, with the page number.
+- **FY2026 Year-End Budget Monitoring Report** or the Annual Comprehensive Financial Report (ACFR): actual expenditures for the department, with the page number.
+
+Subtract the projection from the actual figure to get the variance. Both documents are on the City of San Diego's budget website (sandiego.gov). If you share the relevant pages, I can help you find and compare the figures.",end_turn,146,447,0,[],2.5
+Q27,plan_vs_actual,B_haiku_agent,claude-haiku-5-5,"In FY2026, Parks and Recreation (General Fund) spent **more** than its Third Quarter projection: actual unaudited expenditures were $202,753,308 against a projection of $197,043,009, an overage of **$5,710,299 (2.9%)**.
+
+Source: FY2026 Year-End Financial Performance Report, PDF p. 36 (Attachment 2, General Fund Expenditures Comparison).
+
+For context, the Year-End report (PDF p. 15) attributes $1.8 million of the department's increase to energy and utilities, mainly higher water use. The report does not break down the full $5.7 million overage in the pages I retrieved.",end_turn,36765,576,2,"[""fy2026-year-end-financial-performance-report:9"", ""fy2026-year-end-financial-performance-report:36"", ""fy2026-third-quarter-budget-monitoring-report:54"", ""fy2026-year-end-financial-performance-report:15"", ""fy2026-third-quarter-budget-monitoring-report:61"", ""fy2026-first-quarter-budget-monitoring-report:21"", ""fy2026-mid-year-budget-monitoring-report:24"", ""fy2026-third-quarter-budget-monitoring-report:3"", ""fy27ab_full:608"", ""fy27ab_full:607"", ""fy26ab_full:690"", ""fy2026-mid-year-budget-monitoring-report:43"", ""fy26ab_full:681""]",4.0
+Q28,plan_vs_actual,A_haiku,claude-haiku-5-5,"I can't give you a reliable figure for this. I don't have access to San Diego's FY2026 adopted budget or its year-end actuals, so I can't cite a document or page number for either number.
+
+To compare them, you'd need:
+
+- **FY2026 Adopted Budget** (City of San Diego, Office of the Independent Budget Analyst or Department of Finance): the General Fund expenditure appropriation.
+- **FY2026 Annual Comprehensive Financial Report (ACFR)**, or the year-end budget-to-actual report: actual General Fund expenditures. This is usually published several months after the June 30 fiscal year-end, so it may not be out yet.
+
+If you share those documents, I can calculate the variance in dollars and percent and cite the pages.",end_turn,149,487,0,[],2.8
+Q28,plan_vs_actual,B_haiku_agent,claude-haiku-5-5,"FY2026 General Fund expenditures came in slightly above the adopted budget.
+
+- **Unaudited actual:** $2,169.4 million (FY2026 Year-End Financial Performance Report, PDF p. 3 and p. 11).
+- **Adopted budget:** $2,167.4 million (FY2026 Third Quarter Budget Monitoring Report, PDF p. 20, Table 12, ""Adopted Budget"" column).
+- **Variance:** about $2.0 million over budget, or roughly 0.1%.
+
+The year-end report measures against the Third Quarter projection ($2,158.9 million), not the adopted budget. Against that projection, actuals were $10.5 million (0.5%) higher, driven by a $18.7 million increase in other non-personnel expenditures, partly offset by lower personnel and fringe costs (PDF p. 11). Personnel spending was $976.4 million in actuals versus $961.5 million adopted.
+
+These are unaudited figures, and I took the adopted total from the Third Quarter report rather than a year-end table.",end_turn,36283,924,2,"[""fy2026-year-end-financial-performance-report:3"", ""fy2026-year-end-financial-performance-report:55"", ""fy2026-third-quarter-budget-monitoring-report:20"", ""fy2026-third-quarter-budget-monitoring-report:4"", ""fy2026-third-quarter-budget-monitoring-report:40"", ""fy2026-year-end-financial-performance-report:11"", ""fy2026-third-quarter-budget-monitoring-report:42"", ""fy2026-mid-year-budget-monitoring-report:20"", ""fy27ab_full:208"", ""fy27ab_full:563"", ""fy27ab_full:754"", ""fy27ab_full:514"", ""fy27ab_full:317"", ""fy27ab_full:496"", ""fy27ab_full:667"", ""fy27ab_full:506""]",7.0
+Q29,plan_vs_actual,A_haiku,claude-haiku-5-5,"I can't answer this reliably. No budget document or quarterly monitoring report is included in our conversation, and I don't have access to San Diego's FY2025 Fire-Rescue figures or its third-quarter projection, so any dollar amount I gave would be a guess.
+
+To answer, I'd need one of these:
+- The FY2025 year-end budget monitoring report or annual comprehensive financial report, which should show actual Fire-Rescue expenditures.
+- The third-quarter FY2025 budget monitoring report, which should show the projected expenditures for the department.
+
+If you share the relevant pages, I can compare the actual and projected figures, state the difference, and cite the document title and page number for each figure.",end_turn,149,319,0,[],2.1
+Q29,plan_vs_actual,B_haiku_agent,claude-haiku-5-5,"Fire-Rescue spent less than its third quarter projection in FY2025.
+
+- **Third Quarter projection:** $367,740,329
+- **Unaudited actual:** $364,300,193
+- **Difference:** $3,440,136 under projection (about 0.9%)
+
+Source: FY2025 Year-End Financial Performance Report, Attachment 2 (General Fund Expenditures Comparison), PDF p. 36. These are unaudited figures.",end_turn,120085,946,4,"[""fy2025-year-end-financial-performance-report:3"", ""fy2025-year-end-financial-performance-report:8"", ""fy2025-year-end-financial-performance-report:23"", ""fy2025-mid-year-budget-monitoring-report:18"", ""fy2026-year-end-financial-performance-report:9"", ""fy2025-third-quarter-budget-monitoring-report:42"", ""fy2025-third-quarter-budget-monitoring-report:87"", ""fy2025-first-quarter-budget-monitoring-report:13"", ""fy2026-mid-year-budget-monitoring-report:18"", ""fy2025-third-quarter-budget-monitoring-report:22"", ""fy2025-mid-year-budget-monitoring-report:15"", ""fy2025-first-quarter-budget-monitoring-report:27"", ""fy2027-first-quarter-budget-monitoring-report:14"", ""fy2025-third-quarter-budget-monitoring-report:38"", ""fy2026-mid-year-budget-monitoring-report:24"", ""fy2025-year-end-financial-performance-report:37"", ""fy2025-third-quarter-budget-monitoring-report:60"", ""fy2026-first-quarter-budget-monitoring-report:12"", ""fy2025-year-end-financial-performance-report:11"", ""fy2026-year-end-financial-performance-report:4"", ""fy2025-year-end-financial-performance-report:36"", ""fy2026-year-end-financial-performance-report:34"", ""fy2025-year-end-financial-performance-report:35"", ""fy2025-year-end-financial-performance-report:55""]",8.9
+Q30,plan_vs_actual,A_haiku,claude-haiku-5-5,"I can't give you that comparison reliably. I don't have the City of San Diego budget documents for this question, so I'd be guessing at both the FY2025 General Fund expenditure actual and the third-quarter projection, and I won't estimate figures.
+
+To find the answer, check these sources:
+
+- **Quarterly budget monitoring reports** (FY2025 Q3): these contain the year-end projections for General Fund expenditures.
+- **Annual Comprehensive Financial Report (ACFR) for FY2025**: this reports actual General Fund expenditures.
+- **Adopted and Proposed Budget documents** from the City's Department of Finance: these provide budget-to-actual context.
+
+If you share the relevant excerpts, I can pull out the two figures, compare them, and cite the document and page for each.",end_turn,143,429,0,[],2.6
+Q30,plan_vs_actual,B_haiku_agent,claude-haiku-5-5,"FY2025 General Fund expenditures came in slightly below the Third Quarter projection.
+
+- **Third Quarter projection:** $2,180,443,209
+- **Unaudited actuals:** $2,176,546,413
+- **Difference:** $3,896,796 lower than projected, or about 0.2% (0.18%)
+
+Source: FY2025 Year-End Financial Performance Report, PDF p. 37 (Attachment 2, General Fund Expenditures Comparison).
+
+The Third Quarter Budget Monitoring Report projected $2,180.4 million in total expenditures, which is the same figure, and a $12.8 million overage against the $2,160.9 million adopted budget (FY2025 Third Quarter Budget Monitoring Report, PDF p. 20, Table 12, and PDF p. 60). The year-end actuals were therefore about $16.7 million, or 0.8%, below the adopted budget. That is my own calculation from these figures, not a number the report states.",end_turn,36265,847,2,"[""fy2025-year-end-financial-performance-report:23"", ""fy2025-year-end-financial-performance-report:22"", ""fy2025-year-end-financial-performance-report:37"", ""fy2025-third-quarter-budget-monitoring-report:20"", ""fy2025-third-quarter-budget-monitoring-report:5"", ""fy2026-year-end-financial-performance-report:22"", ""fy2025-third-quarter-budget-monitoring-report:60"", ""fy2025-year-end-financial-performance-report:17"", ""fy2025-third-quarter-budget-monitoring-report:3"", ""fy2025-third-quarter-budget-monitoring-report:25"", ""fy2025-third-quarter-budget-monitoring-report:39"", ""fy2025-third-quarter-budget-monitoring-report:6"", ""fy2025-third-quarter-budget-monitoring-report:87""]",5.7
+Q31,math,A_haiku,claude-haiku-5-5,"I can't give you a reliable figure for this. I don't have the FY2027 adopted budget document in front of me, and I'm not confident enough in my own knowledge of it to state a percentage without a source. Any number I gave would be a guess, and you couldn't verify it against a page.
+
+To find the answer:
+
+- **Check the FY2027 Adopted Budget** (City of San Diego, Department of Finance). Look for the General Fund expenditures summary by department. Police's adopted amount divided by total General Fund expenditures gives the percentage.
+- **Use the same document for both totals.** Adopted figures can differ from proposed or amended ones, so confirm you're using the adopted version.
+
+If you share the relevant table or page, I can calculate the percentage and cite the page for you.",end_turn,147,479,0,[],2.8
+Q31,math,B_haiku_agent,claude-haiku-5-5,"About 32.2% of FY2027 adopted General Fund expenditures go to the Police Department.
+
+- Police total department expenditures (General Fund department summary): $725,600,266 (Fiscal Year 2027 Adopted Budget, Vol. 2, p. 447).
+- Total General Fund budget: $2,256,647,832 (Fiscal Year 2027 Adopted Budget, Vol. 1, p. 82, Table 1).
+- $725.6M ÷ $2,256.6M ≈ 32.2%.
+
+Caveat: the same Vol. 2, p. 447 also shows a Police line of $718,299,548 in its ""Department Expenditures"" table, which would give about 31.8%. I could not reconcile the $7.3M difference from the pages I retrieved, so the 32.2% figure uses the headline department total.",end_turn,84350,1247,3,"[""fy27ab_full:651"", ""fy27ab_full:660"", ""fy27ab_full:569"", ""fy2027-first-quarter-budget-monitoring-report:27"", ""fy27ab_full:93"", ""fy27ab_full:97"", ""fy2027-first-quarter-budget-monitoring-report:45"", ""fy27ab_full:317"", ""fy27ab_full:514"", ""fy27ab_full:208"", ""fy27ab_full:563"", ""fy27ab_full:506"", ""fy27ab_full:754"", ""fy27ab_full:556"", ""fy27ab_full:538"", ""fy27ab_full:91"", ""fy27ab_full:14"", ""fy27ab_full:87"", ""fy27ab_full:13"", ""fy27ab_full:65"", ""fy27ab_full:45"", ""fy27ab_full:33"", ""fy27ab_full:92"", ""fy27ab_full:71"", ""fy27ab_full:67"", ""fy27ab_full:139""]",7.7
+Q36,math,A_haiku,claude-haiku-5-5,"I can't give you a reliable figure for this. I don't have the FY2027 budget documents or any first-quarter report in front of me, so I can't confirm the Fire-Rescue share of the General Fund, and I won't estimate one or cite a page.
+
+To find it, check:
+- **The FY2027 Proposed or Adopted Budget (Volume I)**, in the General Fund expenditures-by-department summary, which lists Fire-Rescue's appropriation alongside the total General Fund.
+- **The Quarterly Budget Monitoring Report** for the first quarter of FY2027, if you need the mid-year view rather than the adopted amounts.
+
+Divide Fire-Rescue's appropriation by the total General Fund expenditures in the same table. Make sure you use the same version (proposed, adopted, or revised) for both numbers. The City's Department of Finance website publishes these documents.",end_turn,155,514,0,[],2.9
+Q36,math,B_haiku_agent,claude-haiku-5-5,"I could not find Fire-Rescue's first-quarter FY2027 General Fund budget, so this is an approximation, not a Q1 figure.
+
+**Approximate share: about 24.6%**
+
+- **Numerator (Fire-Rescue, FY2027 Adopted):** $556,202,006 total General Fund department expenditures. Source: FY2027 Adopted Budget, Vol. 2, p. 274 (PDF p. 478).
+- **Denominator (General Fund, Q1 current budget):** $2,258,456,832. Source: FY2027 First Quarter Budget Monitoring Report, Attachment 1 (Financial Performance Report), PDF p. 35.
+
+The mismatch matters: the numerator is the adopted budget and the denominator is the Q1 current budget. The Q1 report's Schedule 2 row for Fire-Rescue (likely on or near PDF p. 34) did not come up in my searches, so I could not confirm its current budget. The Q1 report also states that detailed departmental projections come in later reports.",end_turn,201062,2060,5,"[""fy2027-first-quarter-budget-monitoring-report:43"", ""fy2027-first-quarter-budget-monitoring-report:27"", ""fy2027-first-quarter-budget-monitoring-report:10"", ""fy2027-first-quarter-budget-monitoring-report:21"", ""fy2027-first-quarter-budget-monitoring-report:14"", ""fy2027-first-quarter-budget-monitoring-report:44"", ""fy27ab_full:890"", ""fy27ab_full:893"", ""fy2027-first-quarter-budget-monitoring-report:2"", ""fy2027-first-quarter-budget-monitoring-report:15"", ""fy2027-first-quarter-budget-monitoring-report:35"", ""fy2027-first-quarter-budget-monitoring-report:32"", ""fy2027-first-quarter-budget-monitoring-report:3"", ""fy2027-first-quarter-budget-monitoring-report:48"", ""fy2027-first-quarter-budget-monitoring-report:19"", ""fy2027-first-quarter-budget-monitoring-report:51"", ""fy2027-first-quarter-budget-monitoring-report:20"", ""fy27ab_full:478"", ""fy27ab_full:93"", ""fy27ab_full:92"", ""fy27ab_full:470"", ""fy27ab_full:506"", ""fy2026-year-end-financial-performance-report:46"", ""fy2026-year-end-financial-performance-report:41"", ""fy2027-first-quarter-budget-monitoring-report:30"", ""fy2025-year-end-financial-performance-report:46"", ""fy2026-mid-year-budget-monitoring-report:64"", ""fy2024-first-quarter-budget-monitoring-report:30"", ""fy2026-first-quarter-budget-monitoring-report:30"", ""fy2027-first-quarter-budget-monitoring-report:22"", ""fy2027-first-quarter-budget-monitoring-report:9""]",14.5
+Q37,math,A_haiku,claude-haiku-5-5,"I can't answer this reliably. I don't have the City of San Diego budget documents in this conversation, so I can't verify FY2026 actual General Fund expenditures for the Police Department or Fire-Rescue, and I won't estimate a ratio.
+
+To get the figure, check:
+- **The Annual Comprehensive Financial Report (ACFR)** or the **Year-End Budget Monitoring Report** for FY2026, which report actual expenditures by department.
+- **The FY2027 Proposed or Adopted Budget**, which typically shows prior-year actuals by department in its department summaries.
+
+If you share the relevant tables or excerpts, I can calculate the ratio (Police ÷ Fire-Rescue) and cite the document title and page for each figure. I'd also note that FY2026 actuals may not be final yet, so confirm which report is the most current.",end_turn,151,451,0,[],2.5
+Q37,math,B_haiku_agent,claude-haiku-5-5,"Police General Fund spending was about **1.82 times** Fire-Rescue's in FY2026 (unaudited year-end actuals).
+
+- **Police:** $699,569,129 (FY2026 Year-End Financial Performance Report, Attachment 2, ""General Fund Expenditures Comparison,"" PDF p. 36)
+- **Fire-Rescue:** $383,678,818 (FY2026 Year-End Financial Performance Report, Attachment 2, ""General Fund Expenditures Comparison,"" PDF p. 35)
+
+Calculation: 699,569,129 ÷ 383,678,818 ≈ 1.823.
+
+These are unaudited figures from the year-end report, and the Police figure reflects the Police department's reported line in that table.",end_turn,76775,839,3,"[""fy2026-third-quarter-budget-monitoring-report:51"", ""fy2026-third-quarter-budget-monitoring-report:3"", ""fy2026-year-end-financial-performance-report:36"", ""fy2026-first-quarter-budget-monitoring-report:27"", ""fy2026-year-end-financial-performance-report:61"", ""fy2026-mid-year-budget-monitoring-report:19"", ""fy2026-mid-year-budget-monitoring-report:43"", ""fy2026-year-end-financial-performance-report:15"", ""fy2026-mid-year-budget-monitoring-report:18"", ""fy2026-year-end-financial-performance-report:4"", ""fy2026-year-end-financial-performance-report:14"", ""fy2026-year-end-financial-performance-report:60"", ""fy2026-year-end-financial-performance-report:9"", ""fy2026-mid-year-budget-monitoring-report:24"", ""fy2026-year-end-financial-performance-report:34"", ""fy2026-year-end-financial-performance-report:3"", ""fy2026-year-end-financial-performance-report:37"", ""fy2026-year-end-financial-performance-report:38"", ""fy2026-year-end-financial-performance-report:35""]",7.6
+Q38,math,A_haiku,claude-haiku-5-5,"I can't give you that percentage with confidence. I don't have the FY2026 unaudited General Fund revenue figures or the major-revenue breakdown in front of me, and I'd be guessing if I computed one.
+
+To find it, check the City's FY2027 Proposed Budget, which typically reports FY2026 unaudited actuals in its General Fund revenue summary. The percentage is major General Fund revenues divided by total General Fund revenues, so you'd need both totals from the same table. The City's Budget Office website (sandiego.gov) hosts these documents. If you share the relevant table or page, I can calculate the percentage and cite the page for you.",end_turn,175,430,0,[],2.4
+Q38,math,B_haiku_agent,claude-haiku-5-5,"About 74.8% of FY2026 unaudited General Fund revenue came from major General Fund revenues.
+
+- Major General Fund revenues (unaudited actuals): $1,619.1 million
+- Total General Fund revenues (unaudited actuals, major plus departmental): $2,164.7 million
+- $1,619.1M ÷ $2,164.7M = 74.8%
+
+Sources: FY2026 Year-End Financial Performance Report, PDF p. 6 (Table 2) and PDF p. 33 (Attachment 1).
+
+For context, the FY2026 Adopted Budget projected major revenues at 69.0% of General Fund revenue. That is a budget figure, not the unaudited actual.",end_turn,21805,486,2,"[""fy27ab_full:65"", ""fy27ab_full:14"", ""fy26ab_full:73"", ""fy2026-final-proposed-budget-report:6"", ""fy2026-year-end-financial-performance-report:6"", ""fy2026-mid-year-budget-monitoring-report:12"", ""fy2026-year-end-financial-performance-report:33"", ""fy2026-third-quarter-budget-monitoring-report:6""]",3.5
+Q39,math,A_haiku,claude-haiku-5-5,"I can't give you a reliable figure for this. I don't have the City's budget documents in front of me, so I can't verify General Fund expenditure amounts or cite page numbers.
+
+There's also a timing issue: FY2026 would normally appear in the adopted budget as a planned figure, not as actuals. Actual FY2026 expenditures would come from the Annual Comprehensive Financial Report (ACFR) after the fiscal year closes, so confirm which year's actuals are available.
+
+To calculate the rate yourself, use the General Fund expenditure totals for FY2023 and FY2026 from the same source, then compute:
+
+CAGR = (Expenditures FY2026 ÷ Expenditures FY2023)^(1/3) − 1
+
+Three years separate FY2023 and FY2026, so the exponent is 1/3. The City's Adopted Budget and ACFR both include General Fund summary tables where you can find these totals.",end_turn,155,555,0,[],3.1
+Q39,math,B_haiku_agent,claude-haiku-5-5,"I can't give a verified FY2023–FY2026 average annual growth rate, because I couldn't confirm a FY2023 actual for total General Fund expenditures.
+
+**What I could verify:**
+- **FY2026 (unaudited actual):** $2,169,405,357. Source: FY2026 Year-End Financial Performance Report, Attachment 2, p. 36 (also p. 11, $2,169.4M).
+- **FY2024 (actual):** $2,054,683,680. Source: FY2025 Year-End Financial Performance Report, Attachment 4, p. 42.
+- **FY2024→FY2026 CAGR:** about 2.75% a year (my calculation from those two figures).
+
+**FY2023 is unconfirmed.** The FY2024 Adopted Budget, Vol. 1, p. 3 lists $1,955.0M for FY 2023, but the table does not say whether that is actual or budget. If it is actual, the FY2023→FY2026 CAGR would be about 3.5% a year. Please treat that as provisional until you check the FY2023 actual in the year-end report or ACFR.",end_turn,177682,2093,5,"[""fy24ab_full:601"", ""fy24ab_full:306"", ""fy24ab_full:748"", ""fy25ab_full:641"", ""fy24ab_full:693"", ""fy2024-third-quarter-budget-monitoring-report:56"", ""fy2024-mid-year-budget-monitoring-report:46"", ""fy2025-year-end-financial-performance-report:37"", ""fy27ab_full:208"", ""fy27ab_full:563"", ""fy27ab_full:581"", ""fy27ab_full:514"", ""fy26ab_full:574"", ""fy2026-mid-year-budget-monitoring-report:3"", ""fy2026-third-quarter-budget-monitoring-report:56"", ""fy26ab_full:828"", ""fy25ab_full:426"", ""fy24ab_full:402"", ""fy25ab_full:181"", ""fy25ab_full:135"", ""fy2024-year-end-financial-performance-report:37"", ""fy24ab_full:426"", ""fy24ab_full:953"", ""fy24ab_full:23"", ""fy2026-year-end-financial-performance-report:3"", ""fy2025-year-end-financial-performance-report:3"", ""fy2025-year-end-financial-performance-report:11"", ""fy2025-year-end-financial-performance-report:13"", ""fy2026-year-end-financial-performance-report:36"", ""fy2026-year-end-financial-performance-report:11"", ""fy2025-year-end-financial-performance-report:42"", ""fy25ab_full:714"", ""fy2025-mid-year-budget-monitoring-report:3"", ""fy24ab_full:568"", ""fy24ab_full:472"", ""fy2025-mid-year-budget-monitoring-report:47""]",14.6
+Q40,math,A_haiku,claude-haiku-5-5,"I can't answer this reliably. I don't have the City of San Diego FY2024-2027 budget documents or the first-quarter FY2027 revenue monitoring report in front of me, so I can't verify the property tax figure or the total major General Fund revenue projection, and I won't estimate either.
+
+To find it, check the City's Adopted or Proposed Budget volumes for the General Fund revenue summary, or the quarterly budget monitoring report for the first quarter of FY2027. The revenue tables there list each major category, including Property Tax, with dollar amounts and a total. Dividing the property tax line by the total gives the share. Include the document title and page number from the table you use.",end_turn,144,383,0,[],2.3
+Q40,math,B_haiku_agent,claude-haiku-5-5,"Property tax makes up about **56.7%** of the FY2027 major General Fund revenue projection in the First Quarter report.
+
+- Property tax year-end projection: $880.4 million
+- Total major General Fund revenue projection: $1,553.1 million
+- $880.4M ÷ $1,553.1M = 56.7%
+
+Source: FY2027 First Quarter Budget Monitoring Report, PDF p. 3 (Table 1, FY 2027 Major General Fund Revenue Projections).",end_turn,21023,346,2,"[""fy2027-first-quarter-budget-monitoring-report:3"", ""fy2027-first-quarter-budget-monitoring-report:5"", ""fy2027-first-quarter-budget-monitoring-report:27"", ""fy2027-first-quarter-budget-monitoring-report:6"", ""fy2027-first-quarter-budget-monitoring-report:9"", ""fy27ab_full:14"", ""fy2027-first-quarter-budget-monitoring-report:2"", ""fy27ab_full:65""]",2.7
+Q41,why,A_haiku,claude-haiku-5-5,"I can't verify this from a source document, so I can't give you a cited page number. My recollection is that the City's Five-Year Financial Outlook (released late 2024) projected a General Fund shortfall of roughly **$258 million** for FY2026, but please confirm the exact figure against the document.
+
+The main drivers, as I understand them, were:
+- Expenditure growth outpacing revenue growth, especially personnel and pension costs.
+- Slower growth in major revenues such as sales and transient occupancy taxes.
+- The end of one-time federal pandemic-relief funds that had supported the budget.
+
+To confirm the figure and its causes, check the FY2025–2029 Five-Year Financial Outlook and the FY2026 Proposed Budget's General Fund revenue and expenditure summaries on the City of San Diego's Department of Finance website.",end_turn,140,666,0,[],3.5
+Q41,why,B_haiku_agent,claude-haiku-5-5,"San Diego's mid-year FY2026 projection showed a **$16.8 million** net General Fund shortfall. It combined a **$13.6 million** revenue shortfall with a **$3.2 million** expenditure overage (FY2026 Mid-Year Budget Monitoring Report, PDF p. 3; PDF p. 28).
+
+**Causes:**
+- **Revenues:** Transient Occupancy Tax fell due to reduced international travel and tempered leisure and business travel. Interest earnings also declined. Balboa Park parking revenue was lower because of changes to the implementation timeline and fee structure (PDF p. 3).
+- **Expenditures:** Personnel costs were projected $14.8 million over budget, mainly from overtime ($12.9 million) and salaries ($3.4 million). Public safety accounted for about 79.1% of the personnel overage (PDF p. 3).
+
+**Later updates:** The Third Quarter Report projected a $1.7 million positive balance (FY2026 Third Quarter Report, PDF p. 51). By year-end, the projected shortfall was $4.7 million, which the City covered with a draw from the General Fund Stability Reserve (FY2026 Year-End Financial Performance Report, PDF p. 17 and p. 21).",end_turn,10200,897,1,"[""fy2026-mid-year-budget-monitoring-report:28"", ""fy2026-year-end-financial-performance-report:31"", ""fy26ab_full:16"", ""fy2026-third-quarter-budget-monitoring-report:51"", ""fy2026-first-quarter-budget-monitoring-report:17"", ""fy2026-mid-year-budget-monitoring-report:3"", ""fy2026-year-end-financial-performance-report:17"", ""fy2026-year-end-financial-performance-report:21""]",4.9
+Q46,why,A_haiku,claude-haiku-5-5,"I can't answer this reliably. I don't have the City of San Diego's FY2024-2027 budget documents available here, so I can't confirm that SDPD is projected to exceed its FY2027 overtime budget, or identify the reasons or the figures behind any projection.
+
+To find the answer, I'd check:
+
+- **The FY2027 Proposed and Adopted Budget volumes**, in the Police Department section, for overtime budget and projected expenditure figures.
+- **The Five-Year Financial Outlook**, which often discusses overtime pressures and their drivers.
+- **Independent Budget Analyst (IBA) reports** on the budget, which often examine police overtime in detail.
+
+If you share the relevant excerpt, I can summarize the stated reasons and cite the page numbers for you.",end_turn,142,492,0,[],2.9
+Q46,why,B_haiku_agent,claude-haiku-5-5,"The Police Department is projected to exceed its FY2027 overtime budget mainly because of targeted enforcement and system-transition training, plus expanded parking enforcement.
+
+- **Budget vs. projection:** The Adopted Budget includes $47.8 million for overtime. The department projects $50.9 million at year-end, a $3.1 million (6.5%) overage. (FY2027 First Quarter Budget Monitoring Report, PDF p. 14; FY2027 Adopted Budget Vol. 2, p. 454, PDF p. 658)
+- **Operation Last Call:** $2.1 million for enhanced enforcement in the Gaslamp Quarter and training for the new Computer Aided Dispatch (CAD) system. (FY2027 First Quarter Budget Monitoring Report, PDF p. 14)
+- **Parking enforcement:** $998,000 for expanded meter enforcement hours around Petco Park and business districts. The City expects citation revenue to offset this. (FY2027 First Quarter Budget Monitoring Report, PDF p. 14)
+
+The report's text refers to ""FY 2026"" in its overtime section, but its table is titled ""FY 2027 Public Safety Overtime Projections,"" and the $47.8 million matches the FY2027 Adopted Budget, so I read it as FY2027.",end_turn,9531,1252,1,"[""fy2027-first-quarter-budget-monitoring-report:27"", ""fy2027-first-quarter-budget-monitoring-report:14"", ""fy2027-first-quarter-budget-monitoring-report:16"", ""fy27ab_full:651"", ""fy27ab_full:658"", ""fy27ab_full:569"", ""fy27ab_full:311"", ""fy2027-first-quarter-budget-monitoring-report:15""]",5.7
+Q47,why,A_haiku,claude-haiku-5-5,"I can't answer this reliably. I don't have the City of San Diego budget documents for FY2024-2027 in front of me, so I can't confirm that a General Fund Stability Reserve draw occurred at the end of FY2026 or identify its cause, and I won't guess at a figure or reason.
+
+To find the answer, you could check:
+- The FY2026 Adopted Budget and any FY2026 year-end or Annual Comprehensive Financial Report (ACFR), particularly the sections on fund balance and reserves.
+- The Five-Year Financial Outlook, which often explains reserve use.
+- City Council agenda items or staff reports on reserve appropriations.
+- The City Comptroller's or Independent Budget Analyst's publications.
+
+If you share the relevant document or excerpt, I can summarize the explanation and cite the page.",end_turn,145,362,0,[],2.2
+Q47,why,B_haiku_agent,claude-haiku-5-5,"The City drew $4.7 million from the General Fund Stability Reserve to close FY2026 with a balanced budget because the General Fund's projected year-end result turned negative.
+
+- **Change from the Third Quarter projection:** The Third Quarter Report projected a $1.7 million positive available balance. Actuals then showed net activity of −$4.7 million, a $6.4 million swing. Expenditures rose $10.5 million and revenues rose $4.1 million (FY2026 Year-End Report, p. 20).
+- **Underlying cause:** Excluding the Solid Waste Management Fund asset-transfer accounting, the shortfall was mainly from lower-than-anticipated revenues. Mitigation and favorable developments offset part of it, reducing the draw (Year-End Report, pp. 4, 21).
+- **Mitigation limits:** The report notes that opportunities for further significant mitigation are ""increasingly limited"" (Year-End Report, p. 21).
+- **Updated amount:** The FY2027 First Quarter Report puts the draw at $4.8 million, reflecting updated unaudited actuals (FY2027 First Quarter Report, p. 19).
+
+Background from the Mid-Year Report (p. 46): international travel declines and lower interest earnings cut revenue, and public-safety overtime drove personnel costs up.",end_turn,17715,832,1,"[""fy2026-year-end-financial-performance-report:21"", ""fy2027-first-quarter-budget-monitoring-report:19"", ""fy2026-year-end-financial-performance-report:31"", ""fy2026-mid-year-budget-monitoring-report:46"", ""fy2026-year-end-financial-performance-report:20"", ""fy2026-year-end-financial-performance-report:8"", ""fy2026-year-end-financial-performance-report:4"", ""fy2026-mid-year-budget-monitoring-report:26"", ""fy2026-first-quarter-budget-monitoring-report:17"", ""fy2026-third-quarter-budget-monitoring-report:48""]",4.5
+Q48,why,A_haiku,claude-haiku-5-5,"I can't verify these figures or the explanation for them. I don't have a source document in this conversation, and I don't want to guess at a reason or cite a page I haven't seen.
+
+To find the answer, I'd check:
+
+- **The FY2024 Year-End Budget Monitoring Report** or **Quarterly Budget Monitoring Reports**, which typically explain variances between budgeted and actual fund balance use.
+- **The FY2024 Annual Comprehensive Financial Report (ACFR)**, which reports actual fund balances and reserves.
+- **The FY2025 Adopted Budget**, which often includes prior-year actuals and explanatory notes.
+- **Independent Budget Analysis (IBA) reports** on the FY2024 year-end or the FY2025 budget, which often explain why assumed fund balance went unused.
+
+If you share the relevant excerpt, I can help you interpret it and point to the specific page.",end_turn,152,561,0,[],3.2
+Q48,why,B_haiku_agent,claude-haiku-5-5,"The City used less excess equity mainly because mid-year mitigation actions and better-than-projected year-end results reduced the General Fund shortfall. The FY 2024 budget was balanced assuming $72.2 million of excess equity, but the net shortfall improved from a projected negative $46.4 million at the Third Quarter to negative $23.8 million at year-end. That left $48.3 million preserved for future years (FY 2024 Year-End Financial Performance Report, p. 4).
+
+The main drivers were:
+- **Non-personnel savings:** About $26.0 million below Third Quarter projections, largely from suspending non-essential spending (FY 2024 Year-End Report, p. 4).
+- **Hiring delays:** Filling vacant positions required executive approval, which slowed salary costs (FY 2024 Year-End Report, p. 4).
+- **Lower transfers out:** A $14.2 million decrease from shifting debt service to the Infrastructure Fund, which was a deliberate step to increase excess equity (FY 2024 Third Quarter Report, p. 28).
+- **Suspended reserve contribution:** This preserved excess equity for FY 2025 (FY 2024 Year-End Report, p. 30).
+
+Note that the Mid-Year Report had projected only $14.9 million of excess equity would remain at year-end (FY 2024 Mid-Year Report, p. 26).",end_turn,15899,954,1,"[""fy2024-year-end-financial-performance-report:30"", ""fy2024-year-end-financial-performance-report:4"", ""fy2024-mid-year-budget-monitoring-report:26"", ""fy2024-third-quarter-budget-monitoring-report:28"", ""fy2025-year-end-financial-performance-report:4"", ""fy2024-third-quarter-budget-monitoring-report:33"", ""fy2026-year-end-financial-performance-report:21"", ""fy2025-year-end-financial-performance-report:19"", ""fy2024-first-quarter-budget-monitoring-report:19"", ""fy2025-first-quarter-budget-monitoring-report:19"", ""fy2026-third-quarter-budget-monitoring-report:31""]",5.6
+Q49,why,A_haiku,claude-haiku-5-5,"I can't answer this reliably. I don't have the FY2026 first quarter budget monitoring report in front of me, so I can't confirm the reasons the Police Department was projected to exceed its overtime budget, and I won't guess at them or at any figures.
+
+To find the answer, check the City of San Diego's FY2026 Q1 budget monitoring report (usually published by the Finance Department or the IBA). Look for the Police Department section and its overtime variance discussion, which should state the drivers and the projected amount over budget. If you share the relevant excerpt, I can summarize it and cite the page numbers.",end_turn,144,301,0,[],2.0
+Q49,why,B_haiku_agent,claude-haiku-5-5,"In the FY2026 First Quarter Budget Monitoring Report, the Police Department was projected to spend **$48.3 million** on overtime against a **$45.3 million** adopted budget, a **$3.0 million (6.7%)** overage. (FY2026 First Quarter Report, PDF p. 14)
+
+The report attributes the overage mainly to reimbursable work:
+- **$1.6 million** for special event activity requiring police presence and traffic control, based on actuals and updated activity trends.
+- **$844,000** for Parking Enforcement enhancements, including extended meter hours and Sunday enforcement around Petco Park and business districts.
+- **$467,000** for grants, task forces, and other reimbursable operations, due to broader participation in cost-recoverable opportunities.
+
+(FY2026 First Quarter Report, PDF p. 14; summarized on PDF p. 27)
+
+The department expected an estimated $1.8 million in reimbursement revenue to partly offset the increase. (FY2026 First Quarter Report, PDF p. 14)",end_turn,10471,1019,1,"[""fy2027-first-quarter-budget-monitoring-report:14"", ""fy2026-third-quarter-budget-monitoring-report:3"", ""fy2026-first-quarter-budget-monitoring-report:27"", ""fy2026-first-quarter-budget-monitoring-report:12"", ""fy2027-first-quarter-budget-monitoring-report:27"", ""fy2026-mid-year-budget-monitoring-report:19"", ""fy2026-first-quarter-budget-monitoring-report:14"", ""fy2026-third-quarter-budget-monitoring-report:84""]",5.7
+Q50,why,A_haiku,claude-haiku-5-5,"I can't answer this reliably. I don't have access to the San Diego budget documents or the FY2025 year-end financial reports in this conversation, so I can't confirm the actual revenue figures or the reasons for any variance from the third-quarter projection.
+
+To find the answer, check:
+- **The FY2025 year-end financial status report or close-out report**, which typically compares actual General Fund revenues to the mid-year or third-quarter projections and explains the variances by revenue source (for example, property tax, sales tax, or transient occupancy tax).
+- **The FY2025 Annual Comprehensive Financial Report (ACFR)**, which includes the final revenue results.
+- **The City Council or Independent Budget Analyst materials** that discuss FY2025 year-end results.
+
+If you share the relevant document, I can summarize the stated drivers and cite the pages.",end_turn,143,440,0,[],2.8
+Q50,why,B_haiku_agent,claude-haiku-5-5,"General Fund revenues finished FY2025 at $2,071.5 million, $6.2 million (0.3%) above the Third Quarter projection of $2,065.3 million. The increase came from departmental revenues, not major taxes.
+
+- **Departmental revenues (+$10.0 million):** Reimbursements for Emergency Medical Services (EMS) Program expenditures, higher lease and concession revenue from City-owned properties, and increased revenue from services provided.
+- **Major General Fund revenues (-$3.8 million):** Reduced interest earnings, lower transient occupancy tax from softer leisure and business travel, and lower-than-anticipated property tax collections.
+
+Source: FY2025 Year-End Financial Performance Report, PDF p. 3.",end_turn,18799,653,1,"[""fy2025-year-end-financial-performance-report:23"", ""fy2026-third-quarter-budget-monitoring-report:6"", ""fy2025-year-end-financial-performance-report:3"", ""fy2025-year-end-financial-performance-report:21"", ""fy2026-year-end-financial-performance-report:22"", ""fy2025-third-quarter-budget-monitoring-report:5"", ""fy2025-third-quarter-budget-monitoring-report:3"", ""fy2027-first-quarter-budget-monitoring-report:3"", ""fy2025-third-quarter-budget-monitoring-report:6"", ""fy2025-first-quarter-budget-monitoring-report:3"", ""fy2025-third-quarter-budget-monitoring-report:39"", ""fy2025-third-quarter-budget-monitoring-report:45""]",3.8
+Q02,lookup,A_haiku,claude-haiku-5-5,"I can't give you a reliable figure for the FY2027 adopted budget across all funds. I don't have the City's FY2027 budget document in front of me, and I don't want to guess at a number.
+
+To find it, check the City of San Diego's official FY2027 Adopted Budget, usually published on the City's Department of Finance website (sandiego.gov/finance). The total across all funds is typically in the executive summary or the citywide summary schedules, which show total expenditures by fund type. Confirm you're using the *adopted* version, since the proposed and adopted figures often differ.
+
+If you share the relevant pages, I can help you locate and interpret the figure, and I'll cite the document title and page for it.",end_turn,138,407,0,[],2.8
+Q02,lookup,B_haiku_agent,claude-haiku-5-5,"The City's FY2027 Adopted Budget totals **$6,486,921,021 (about $6.49 billion)** across all operating fund types and the Capital Improvements Program (CIP).
+
+Sources:
+- Fiscal Year 2027 Adopted Budget, Vol. 1, p. 4 (PDF p. 13), Executive Summary
+- Fiscal Year 2027 Adopted Budget, Vol. 1, p. 22 (PDF p. 31), Table 1
+- Fiscal Year 2027 Adopted Budget, Vol. 1, p. 129 (PDF p. 138), Schedule II, ""Combined Operating and Capital Budget Expenditures Total""
+
+This figure includes CIP spending of $858,083,119. Operating expenditures alone total $5,628,837,902 (Vol. 1, p. 125, PDF p. 134).",end_turn,33001,764,2,"[""fy27ab_full:754"", ""fy27ab_full:201"", ""fy2027-first-quarter-budget-monitoring-report:51"", ""fy27ab_full:667"", ""fy27ab_full:322"", ""fy27ab_full:402"", ""fy27ab_full:208"", ""fy27ab_full:511"", ""fy27ab_full:13"", ""fy27ab_full:301"", ""fy27ab_full:127"", ""fy27ab_full:32"", ""fy27ab_full:31"", ""fy27ab_full:101"", ""fy27ab_full:300"", ""fy27ab_full:14"", ""fy27ab_full:138"", ""fy27ab_full:134"", ""fy27ab_full:91"", ""fy27ab_full:88"", ""fy27ab_full:35""]",5.4
+Q03,lookup,A_haiku,claude-haiku-5-5,"I don't have the FY2024 Adopted Budget document in front of me, so I can't confirm the all-funds total or cite a page. My recollection is that it was roughly $5 billion, but I'm not certain of the exact figure, so please don't rely on that number.
+
+To get the verified figure, check the City of San Diego's FY2024 Adopted Budget, Volume I, in the summary tables of the budget overview or executive summary, which report total appropriations across all funds. The City's Financial Management Department publishes these documents on its website.
+
+If you can share the relevant pages, I can pull the exact figure and cite the page.",end_turn,138,459,0,[],2.7
+Q03,lookup,B_haiku_agent,claude-haiku-5-5,"The City's FY2024 adopted budget totaled **$5,172,504,768** (about $5.17 billion) across all fund types and the Capital Improvements Program.
+
+Source: Fiscal Year 2024 Adopted Budget, Vol. 1, p. 31 (PDF p. 51), Table 1. The FY2025 Adopted Budget, Vol. 1, p. 33 (PDF p. 51), shows the same FY2024 adopted total.
+
+By category, the FY2024 adopted figures were:
+- General Fund: $2,081,833,190
+- Special Revenue Funds: $848,854,715
+- Capital Project Funds: $23,655,473
+- Enterprise Funds: $1,336,082,705
+- Internal Service Funds: $177,963,364
+- Capital Improvements Program: $704,115,321",end_turn,9225,465,1,"[""fy24ab_full:51"", ""fy26ab_full:37"", ""fy25ab_full:51"", ""fy25ab_full:426"", ""fy26ab_full:64"", ""fy2024-first-quarter-budget-monitoring-report:36"", ""fy25ab_full:52"", ""fy24ab_full:402""]",3.1
+Q04,lookup,A_haiku,claude-haiku-5-5,"I can't give you a reliable figure for the Homelessness Strategies and Solutions Department in the FY2027 adopted budget. I don't have that document, and I don't want to guess a dollar amount.
+
+To find it, check the City of San Diego's FY2027 Adopted Budget, specifically:
+- The departmental section for Homelessness Strategies and Solutions, which usually lists the department's total expenditures.
+- The citywide expenditure summary by department, which should show the same total.
+
+Note whether the figure you need is the department's total expenditures or only its General Fund portion, since budget documents often report both. Once you have the document, I can help you interpret the table or compare the figure with FY2026 or FY2025.",end_turn,150,454,0,[],2.6
+Q04,lookup,B_haiku_agent,claude-haiku-5-5,"The FY2027 Adopted Budget for the Homelessness Strategies and Solutions Department is **$61,988,102** in total expenditures. This is the General Fund figure: $3,431,198 personnel and $58,556,904 non-personnel, with 15.00 FTE positions.
+
+Sources:
+- Fiscal Year 2027 Adopted Budget, Vol. 2, p. 324 (PDF p. 528), General Fund Department Summary.
+- Fiscal Year 2027 Adopted Budget, Vol. 1, p. 41 (PDF p. 50), Table 16, which shows the same $61,988,102 department total within the General Fund.",end_turn,9306,428,1,"[""fy27ab_full:912"", ""fy27ab_full:528"", ""fy2027-first-quarter-budget-monitoring-report:50"", ""fy27ab_full:50"", ""fy27ab_full:51"", ""fy2027-first-quarter-budget-monitoring-report:52"", ""fy2027-first-quarter-budget-monitoring-report:10"", ""fy2027-first-quarter-budget-monitoring-report:12""]",3.3
+Q05,lookup,A_haiku,claude-haiku-5-5,"I don't have a reliable figure for that. The San Diego budget documents I'm working from don't include the cumulative TransNet Extension receipts since FY2008 or the spending-to-date percentage as of March 31, 2026, so I can't give a number without guessing.
+
+To find it, check:
+- **The City's quarterly budget monitoring or capital project reports** for the period ending March 2026, which often track TransNet fund balances and expenditures.
+- **The Capital Improvements Program budget** for TransNet-funded project allocations.
+- **SANDAG's TransNet reporting**, since SANDAG administers the Extension and reports City allocations and expenditures.
+
+If you share the relevant document, I can pull the figure and cite its title and page.",end_turn,154,425,0,[],2.6
+Q05,lookup,B_haiku_agent,claude-haiku-5-5,"As of March 31, 2026, the City had spent approximately **94.8%** of cumulative TransNet Extension funds received from FY2008 through the third quarter of FY2026.
+
+Source: FY2026 CIP Year-End Budget Monitoring Report, PDF p. 5 (Table 2 and accompanying text).
+
+The same page's Table 2 shows expenditures and encumbrances of $52.8M (Congestion Relief), $10.3M (Maintenance) and $0.4M (Admin) as of 03/31/2026, with figures unaudited. I did not separately verify the 94.8% against the underlying cumulative receipts, so I'm relying on the City's stated percentage.",end_turn,11340,583,2,"[""fy2026-third-quarter-budget-monitoring-report:33"", ""fy2026-cip-year-end-budget-monitoring-report:5"", ""fy2026-third-quarter-budget-monitoring-report:2"", ""fy2026-cip-mid-year-budget-monitoring-report:5"", ""fy2026-third-quarter-budget-monitoring-report:78"", ""fy2026-third-quarter-budget-monitoring-report:76"", ""fy2027-cip-mid-year-budget-monitoring-report:5"", ""fy2026-third-quarter-budget-monitoring-report:4""]",3.7
+Q12,yoy_change,A_haiku,claude-haiku-5-5,"I can't give you a reliable figure for this. I don't have the City of San Diego adopted budget documents in front of me, so I can't verify the FY2026 or FY2027 all-funds totals or cite a page for either.
+
+To get the answer:
+- Check the **Adopted Budget** volumes for FY2026 and FY2027 on the City of San Diego's Department of Finance website. Each volume's ""Budget Summary"" or ""Citywide Summary of Expenditures"" table should list the total across all funds.
+- Subtract the FY2026 total from the FY2027 total, and cite the document title and page for each.
+
+If you share the relevant table excerpts, I can calculate the change and cite them.",end_turn,143,378,0,[],2.3
+Q12,yoy_change,B_haiku_agent,claude-haiku-5-5,"The City's total adopted budget (all funds, including CIP) rose by about **$383.2 million, or 6.3%**, from FY2026 to FY2027.
+
+- FY2026 Adopted: $6,103,707,375 (Fiscal Year 2027 Adopted Budget, Vol. 1, p. 22, Table 1; also FY2026 Adopted Budget, Vol. 1, p. 27)
+- FY2027 Adopted: $6,486,921,021 (Fiscal Year 2027 Adopted Budget, Vol. 1, p. 22, Table 1)
+- Change: $383,213,646 (6.3%, computed from the above)
+
+The Executive Summary (Fiscal Year 2027 Adopted Budget, Vol. 1, p. 4) reports the same change, rounded to $6.10 billion and $6.49 billion.",end_turn,78582,832,3,"[""fy27ab_full:754"", ""fy27ab_full:201"", ""fy2027-first-quarter-budget-monitoring-report:51"", ""fy27ab_full:667"", ""fy27ab_full:322"", ""fy27ab_full:402"", ""fy27ab_full:208"", ""fy27ab_full:511"", ""fy2026-final-proposed-budget-report:11"", ""fy26ab_full:272"", ""fy2026-final-proposed-budget-report:4"", ""fy27ab_full:865"", ""fy27ab_full:13"", ""fy27ab_full:31"", ""fy27ab_full:32"", ""fy27ab_full:301"", ""fy27ab_full:496"", ""fy27ab_full:303"", ""fy26ab_full:37"", ""fy26ab_full:39"", ""fy26ab_full:14"", ""fy27ab_full:300""]",5.0
+Q13,yoy_change,A_haiku,claude-haiku-5-5,"I can't give you that figure reliably. No budget documents are available to me in this conversation, so I'd be guessing at the Library Department's FY2026 and FY2027 General Fund amounts, and I won't do that.
+
+To answer, I'd need one of these:
+- The FY2027 Adopted Budget volume that includes the Library Department's operating budget summary. It usually shows the prior-year budget, current-year adopted budget, and dollar and percent change.
+- The Library Department's budget section, which should list General Fund expenditures by fiscal year.
+- The Budget Summary or Schedule of Changes, which lists changes by department.
+
+If you share the relevant pages, I can pull out the FY2026 and FY2027 General Fund figures, calculate the dollar and percentage change, and cite the document title and page for each number. You should also confirm whether the comparison is against the FY2026 adopted or FY2026 modified budget, since the two can differ.",end_turn,146,413,0,[],2.6
+Q13,yoy_change,B_haiku_agent,claude-haiku-5-5,"The Library Department's General Fund budget decreased by about $2.35 million (‑3.1%) from the FY2026 Adopted Budget to the FY2027 Adopted Budget.
+
+- **FY2026 Adopted:** $76,655,568 (Fiscal Year 2026 Adopted Budget, Vol. 2, p. 340)
+- **FY2027 Adopted:** $74,310,138 (Fiscal Year 2027 Adopted Budget, Vol. 2, p. 342)
+- **Change:** ($2,345,430)
+
+By category, personnel fell by $1,093,110 and non-personnel by $1,252,320. Budgeted FTEs dropped from 434.50 to 408.00 (‑26.50). The FY2027 Volume 1 summary (p. 84) attributes the position reduction mainly to reduced branch operating hours and branch closures for renovations and expansions.",end_turn,40332,616,2,"[""fy27ab_full:918"", ""fy27ab_full:546"", ""fy27ab_full:317"", ""fy27ab_full:1204"", ""fy2027-first-quarter-budget-monitoring-report:44"", ""fy27ab_full:754"", ""fy27ab_full:673"", ""fy27ab_full:93"", ""fy26ab_full:609"", ""fy26ab_full:1013"", ""fy26ab_full:884"", ""fy2026-mid-year-budget-monitoring-report:56"", ""fy2026-final-proposed-budget-report:28"", ""fy2026-first-quarter-budget-monitoring-report:45""]",4.8
+Q14,yoy_change,A_haiku,claude-haiku-5-5,"I can't give you a reliable figure for this. I don't have the City of San Diego budget documents available, and I won't estimate a number without a source.
+
+To find it, check the department summary in the FY2025 Adopted Budget, typically in the Volume 2 department detail for Homelessness Strategies and Solutions. The summary table there usually compares the FY2024 budget with the FY2025 adopted amount, and the difference is the change. Also check whether the FY2024 column shows the adopted or the actual figure, since the answer depends on which you use.
+
+If you share the relevant table or page, I can calculate the change and cite the document and page for you.",end_turn,158,367,0,[],2.4
+Q14,yoy_change,B_haiku_agent,claude-haiku-5-5,"The Homelessness Strategies and Solutions Department's total expenditures rose by $9,909,117, about 22.5%, from $44,007,454 in the FY2024 budget to $53,916,571 in the FY2025 adopted budget.
+
+Sources:
+- FY2025 Adopted Budget, Vol. 2, p. 375 (department summary; FY2024 Budget and FY2025 Adopted columns and the change).
+- FY2024 Adopted Budget, Vol. 2, p. 342 (FY2024 Adopted total of $44,007,454, which matches the FY2025 document's FY2024 Budget column).",end_turn,15886,484,2,"[""fy27ab_full:912"", ""fy25ab_full:1223"", ""fy25ab_full:679"", ""fy26ab_full:1006"", ""fy24ab_full:634"", ""fy26ab_full:590"", ""fy27ab_full:528"", ""fy24ab_full:636""]",4.0
+Q15,yoy_change,A_haiku,claude-haiku-5-5,"I can't answer this reliably. I don't have the City of San Diego's FY2026 or FY2027 adopted budget documents in this conversation, and I don't have verified FTE figures for those years, so any specific numbers I gave would be guesses.
+
+To find the answer, check the **FY2027 Adopted Budget** volume that contains the citywide personnel summary or the General Fund positions schedule. It should list budgeted General Fund FTE positions for both FY2026 (the prior-year adopted or amended figure) and FY2027 (adopted), along with the net change. The Budget Office's website and the City Clerk's document archive are the usual sources.
+
+If you paste the relevant table or pages here, I can calculate the change and cite the exact page numbers.",end_turn,149,299,0,[],2.1
+Q15,yoy_change,B_haiku_agent,claude-haiku-5-5,"The General Fund budgeted FTE positions fell by **133.66 positions (1.6%)**, from **8,261.40** in the FY2026 Adopted Budget to **8,127.74** in the FY2027 Adopted Budget.
+
+Sources:
+- FY2027 Adopted Budget, Vol. 1, p. 82 (PDF p. 91), Table 3: FY2026 = 8,261.40; FY2027 = 8,127.74; change of -1.6%.
+- FY2027 Adopted Budget, Vol. 1, p. 83 (PDF p. 92): confirms the 133.66 net decrease and 1.6% change.
+- FY2026 Adopted Budget, Vol. 1, p. 96 (PDF p. 106): confirms the FY2026 total of 8,261.40.
+
+The FY2027 budget attributes the decrease mainly to budget reductions and to restructuring positions into the Recycling Fund.",end_turn,15429,636,1,"[""fy27ab_full:92"", ""fy27ab_full:208"", ""fy2027-first-quarter-budget-monitoring-report:48"", ""fy27ab_full:13"", ""fy27ab_full:127"", ""fy27ab_full:563"", ""fy27ab_full:91"", ""fy27ab_full:754"", ""fy2026-third-quarter-budget-monitoring-report:65"", ""fy26ab_full:106"", ""fy2026-first-quarter-budget-monitoring-report:54"", ""fy2026-final-proposed-budget-report:10"", ""fy26ab_full:105""]",3.7
+Q22,plan_vs_actual,A_haiku,claude-haiku-5-5,"I can't answer this reliably. I don't have the City of San Diego budget documents in front of me, so I can't confirm the Library Department's FY2025 actual expenditures or its adopted budget figure, and I won't estimate either.
+
+To find the answer, check:
+- **FY2025 Adopted Budget** (Volume II, Department Detail, Library section) for the adopted amount.
+- **FY2025 year-end budget monitoring or Annual Comprehensive Financial Report (ACFR)** for actual expenditures.
+
+Once you have both figures, I can help you compute the variance and its percentage. Please share the relevant page references so the source can be cited.",end_turn,142,363,0,[],2.2
+Q22,plan_vs_actual,B_haiku_agent,claude-haiku-5-5,"The Library Department spent less than its FY2025 adopted budget, by about $3.46 million (4.5%).
+
+- FY2025 adopted budget: $77,069,362 (Fiscal Year 2025 Adopted Budget, Vol. 2, p. 401, PDF p. 705).
+- FY2025 actual expenditures: $73,610,220 (Fiscal Year 2027 Adopted Budget, Vol. 2, p. 342, PDF p. 546, General Fund department summary).
+
+The actual figure is the General Fund total as reported in the FY2027 budget. I did not find a separate FY2025 year-end monitoring report figure for the Library, so this comparison relies on that source.",end_turn,37069,778,2,"[""fy2025-first-quarter-budget-monitoring-report:12"", ""fy26ab_full:609"", ""fy2025-mid-year-budget-monitoring-report:32"", ""fy2025-mid-year-budget-monitoring-report:15"", ""fy27ab_full:546"", ""fy2025-first-quarter-budget-monitoring-report:27"", ""fy2025-first-quarter-budget-monitoring-report:46"", ""fy2025-mid-year-budget-monitoring-report:62"", ""fy25ab_full:705"", ""fy25ab_full:141"", ""fy2025-adopted-budget-highlights-story:9"", ""fy25ab_full:708"", ""fy26ab_full:611""]",5.3
+Q23,plan_vs_actual,A_haiku,claude-haiku-5-5,"I can't answer this reliably. I don't have the City of San Diego's FY2025 actual expenditure data or the page-level budget documents in this conversation, so I can't give you a figure without guessing.
+
+To find the answer:
+
+- **FY2025 Adopted Budget (Volume II, department detail):** Gives the department's adopted expenditure budget. It doesn't contain actual spending.
+- **FY2025 year-end budget monitoring or financial status reports:** These compare actual expenditures to the adopted budget by department.
+- **FY2025 Annual Comprehensive Financial Report (ACFR):** Provides audited totals, though not always at this department level.
+
+If you share the relevant pages, I can pull the adopted and actual figures, compute the variance, and cite the document and page for each number.",end_turn,154,466,0,[],2.7
+Q23,plan_vs_actual,B_haiku_agent,claude-haiku-5-5,"The Homelessness Strategies and Solutions Department spent **less** than its FY2025 adopted budget, by about **$8.85 million** (roughly 16.4%).
+
+- FY2025 adopted budget: $53,916,571 (Fiscal Year 2025 Adopted Budget, Vol. 2, p. 375)
+- FY2025 actual expenditures: $45,070,322 (Fiscal Year 2027 Adopted Budget, Vol. 2, p. 324)
+
+The FY2025 actual figure comes from the FY2027 Adopted Budget, which reports it as the prior-year actual. I did not find a FY2025 year-end monitoring page that states the actual directly, so the comparison relies on that figure.",end_turn,43425,719,3,"[""fy26ab_full:590"", ""fy27ab_full:528"", ""fy27ab_full:912"", ""fy25ab_full:679"", ""fy25ab_full:1223"", ""fy26ab_full:587"", ""fy2025-year-end-financial-performance-report:62"", ""fy26ab_full:115"", ""fy26ab_full:1006"", ""fy25ab_full:66""]",5.3
+Q24,plan_vs_actual,A_haiku,claude-haiku-5-5,"I can't answer this reliably. I don't have the FY2025 adopted budget or the year-end actuals for the City Attorney's Office in front of me, so I can't say whether spending was above or below budget or by how much.
+
+To find the answer, check:
+- **FY2025 Adopted Budget** (Volume II, Office of the City Attorney department section) for the adopted expenditure figure.
+- **FY2025 Annual Comprehensive Financial Report (ACFR)** or the year-end budget monitoring report from the City's Department of Finance for actual expenditures.
+
+Compare the adopted total with the year-end actual expenditure for the department. Note that the City's reports may show budget revisions made during the year, so use the final adjusted budget if you want a like-for-like comparison.",end_turn,146,432,0,[],2.5
+Q24,plan_vs_actual,B_haiku_agent,claude-haiku-5-5,"The City Attorney's Office spent **more** than its FY2025 adopted budget, by about **$4.74 million**.
+
+- **FY2025 adopted budget:** $85,525,071 (FY2025 Adopted Budget, Vol. 2, p. 26)
+- **FY2025 actual expenditures:** $90,268,711 (FY2027 Adopted Budget, Vol. 2, p. 14)
+- **Difference:** $90,268,711 − $85,525,071 = $4,743,640 over
+
+Caveats: The actuals come from the FY2027 budget book, which may reflect later restatements, and the FY2025 year-end figures are unaudited. The FY2025 Third Quarter Budget Monitoring Report (p. 21) projected a personnel overage of $4.7 million, which is consistent with this result. I did not directly confirm the total-department actual in the FY2025 Year-End Financial Performance Report, so the $90.3 million figure should be checked against that report before being relied on.",end_turn,40191,1397,2,"[""fy2025-mid-year-budget-monitoring-report:2"", ""fy2025-mid-year-budget-monitoring-report:46"", ""fy2026-mid-year-budget-monitoring-report:2"", ""fy2025-third-quarter-budget-monitoring-report:85"", ""fy2026-first-quarter-budget-monitoring-report:50"", ""fy2027-first-quarter-budget-monitoring-report:49"", ""fy2025-third-quarter-budget-monitoring-report:2"", ""fy2025-year-end-financial-performance-report:61"", ""fy26ab_full:288"", ""fy26ab_full:291"", ""fy27ab_full:220"", ""fy25ab_full:331"", ""fy27ab_full:218"", ""fy27ab_full:292"", ""fy25ab_full:330"", ""fy26ab_full:115"", ""fy2025-year-end-financial-performance-report:33"", ""fy2025-year-end-financial-performance-report:2"", ""fy2026-year-end-financial-performance-report:32"", ""fy2025-third-quarter-budget-monitoring-report:21"", ""fy2026-year-end-financial-performance-report:5"", ""fy2026-year-end-financial-performance-report:2"", ""fy2026-year-end-financial-performance-report:53""]",8.3
+Q25,plan_vs_actual,A_haiku,claude-haiku-5-5,"I can't answer this reliably. I don't have the City of San Diego budget documents in front of me, so I can't confirm the Stormwater Department's FY2024 adopted budget or its actual expenditures, and I won't estimate either figure.
+
+To find the answer, check:
+- **FY2024 Adopted Budget** (Stormwater Department section) for the adopted appropriation.
+- **FY2024 year-end budget monitoring or financial status report**, or the **Annual Comprehensive Financial Report (ACFR)**, for actual spending.
+
+Comparing the two will show whether spending was above or below the adopted amount and by how much. If you share the relevant pages, I can help you read and compare the figures, and cite them.",end_turn,145,454,0,[],2.6
+Q25,plan_vs_actual,B_haiku_agent,claude-haiku-5-5,"The Stormwater Department spent more than its FY2024 adopted budget: about $8.83 million over, or roughly 14.3%.
+
+- FY2024 adopted budget: $61,853,502 (FY2024 Adopted Budget, Vol. 2, p. 639)
+- FY2024 actual: $70,685,555 (FY2026 Adopted Budget, Vol. 2, p. 546)
+- Difference: $70,685,555 − $61,853,502 = $8,832,053
+
+The FY2024 actual comes from the FY2026 Adopted Budget, which reports it as a prior-year actual. I did not find a FY2024 year-end monitoring report for Stormwater, so I can't say what drove the overrun from these pages.",end_turn,36769,739,2,"[""fy25ab_full:977"", ""fy24ab_full:933"", ""fy26ab_full:815"", ""fy2025-third-quarter-budget-monitoring-report:24"", ""fy2024-third-quarter-budget-monitoring-report:21"", ""fy2026-third-quarter-budget-monitoring-report:18"", ""fy26ab_full:808"", ""fy25ab_full:968"", ""fy25ab_full:801"", ""fy2024-first-quarter-budget-monitoring-report:50"", ""fy26ab_full:21"", ""fy24ab_full:934"", ""fy25ab_full:134""]",4.7
+Q32,math,A_haiku,claude-haiku-5-5,"I can't give you a reliable figure for this. I don't have the FY2027 Adopted Budget in front of me, and I can't verify the personnel share from memory without risking an inaccurate number.
+
+To find it, check the City of San Diego's FY2027 Adopted Budget, specifically the General Fund expenditure summary by category (typically in the Volume I budget overview). Compare the Personnel Expenditures line (salaries and wages plus fringe benefits) against total General Fund expenditures. Make sure you use the adopted figures, not the proposed budget. The page number will be in that section's table of contents.
+
+If you share the relevant table or excerpt, I can calculate the share and cite the page for you.",end_turn,155,401,0,[],2.2
+Q32,math,B_haiku_agent,claude-haiku-5-5,"About 70.5% of FY2027 adopted General Fund expenditures goes to personnel.
+
+- Personnel subtotal (salaries/wages $969.4M + fringe benefits $621.2M) = $1,590.6M
+- Total General Fund expenditures = $2,256.6M
+- $1,590.6M ÷ $2,256.6M ≈ 70.5%
+
+Source: Fiscal Year 2027 Adopted Budget, Vol. 1, p. 82 (PDF p. 91), Table 2 (figures in millions, so the result is approximate).
+
+Note: The Executive Summary (Vol. 1, p. 4, PDF p. 13) reports the General Fund personnel figure as $1.59 billion, ""or 66.6 percent."" That percentage doesn't match the $1,590.6M ÷ $2,256.6M calculation, and I couldn't find the basis for the 66.6% in the pages I retrieved. I'd rely on the calculated ~70.5% from the Table 2 figures, but the discrepancy should be checked against the source.",end_turn,57201,764,3,"[""fy27ab_full:401"", ""fy27ab_full:467"", ""fy27ab_full:379"", ""fy27ab_full:513"", ""fy27ab_full:266"", ""fy27ab_full:229"", ""fy27ab_full:571"", ""fy27ab_full:704"", ""fy27ab_full:91"", ""fy27ab_full:13"", ""fy27ab_full:641"", ""fy27ab_full:317"", ""fy27ab_full:92"", ""fy27ab_full:538"", ""fy27ab_full:208"", ""fy27ab_full:201"", ""fy27ab_full:511"", ""fy27ab_full:202"", ""fy27ab_full:754"", ""fy27ab_full:261"", ""fy27ab_full:514"", ""fy27ab_full:253""]",5.5
+Q33,math,A_haiku,claude-haiku-5-5,"I can't give you a reliable figure for this. I don't have verified access to the FY2026 adopted budget document, so I can't confirm the General Fund's share of the TOT budget or cite a page.
+
+To find it, check the TOT revenue allocation table in the FY2026 Adopted Budget, usually in the Citywide Budget Overview or Revenue sections. You can also check the Transient Occupancy Tax Fund schedules, which show how TOT is distributed among the General Fund, the Convention Center, and other designated uses. The City's Financial Planning and Budget Office publishes these documents.",end_turn,155,376,0,[],2.3
+Q33,math,B_haiku_agent,claude-haiku-5-5,"About 52.6% of the FY2026 adopted total TOT budget went to the General Fund.
+
+- General Fund TOT allocation: $170.3 million. Source: Fiscal Year 2026 Adopted Budget, Vol. 1, p. 82 (PDF p. 92).
+- Total City TOT budget: $323.6 million, from the same page.
+- Calculation: 170.3 ÷ 323.6 = 52.6%.
+
+The $323.6 million total excludes Measure C TOT. The Measure C revenue goes to the separate TOT Convention Center and TOT Homelessness funds ($47.7M and $32.6M in FY2026, per Vol. 2, pp. 565–566). Including those would lower the General Fund share to roughly 42%. The $323.6M total is the figure the budget itself uses.",end_turn,70527,1065,3,"[""fy26ab_full:835"", ""fy27ab_full:758"", ""fy26ab_full:834"", ""fy2026-mid-year-budget-monitoring-report:10"", ""fy26ab_full:89"", ""fy2026-third-quarter-budget-monitoring-report:11"", ""fy2026-first-quarter-budget-monitoring-report:7"", ""fy27ab_full:147"", ""fy26ab_full:803"", ""fy26ab_full:805"", ""fy27ab_full:735"", ""fy27ab_full:732"", ""fy26ab_full:838"", ""fy2026-third-quarter-budget-monitoring-report:50"", ""fy27ab_full:761"", ""fy2026-year-end-financial-performance-report:38"", ""fy2026-first-quarter-budget-monitoring-report:3"", ""fy2026-mid-year-budget-monitoring-report:5"", ""fy26ab_full:92"", ""fy2026-final-proposed-budget-report:6""]",7.6
+Q34,math,A_haiku,claude-haiku-5-5,"I can't verify this figure from the materials I have, so I don't want to give you a percentage that might be wrong.
+
+To find it, check the Homelessness Strategies and Solutions department summary in the City of San Diego's budget documents. Department summaries usually show total expenditures and department revenues, which you can use to calculate the share:
+
+- **Revenue share = Department revenue ÷ Total actual expenditures × 100**
+
+Two things to check:
+- **Which document:** FY2025 actuals should appear in the FY2026 Proposed or Adopted Budget, in the prior-year actuals column. The FY2025 Adopted Budget would show only budgeted amounts, not actuals.
+- **Page reference:** I can't give you a page number without the document, so please confirm it against the department's section in the volume you use.
+
+If you share the expenditure and revenue figures from that table, I can run the calculation.",end_turn,158,559,0,[],3.1
+Q34,math,B_haiku_agent,claude-haiku-5-5,"About 77.6% of FY2025 actual expenditures were covered by the department's own revenue.
+
+- FY2025 Actual Total Department Expenditures: $45,070,322
+- FY2025 Actual Total Department Revenue: $34,974,613
+- Calculation: 34,974,613 ÷ 45,070,322 × 100 ≈ 77.6%
+
+Source: Fiscal Year 2027 Adopted Budget, Vol. 2, p. 324 (PDF p. 528), Homelessness Strategies and Solutions department summary.
+
+Note: the FY2026 Adopted Budget (Vol. 2, p. 321) reports a different FY2024 actual figure, but its FY2025 values are budget figures, not actuals, so I used the FY2027 document's FY2025 actual column.",end_turn,17452,476,2,"[""fy27ab_full:528"", ""fy26ab_full:590"", ""fy27ab_full:912"", ""fy25ab_full:679"", ""fy25ab_full:681"", ""fy26ab_full:115"", ""fy26ab_full:1006"", ""fy25ab_full:130""]",3.5
+Q35,math,A_haiku,claude-haiku-5-5,"I can't answer this reliably. I don't have the City of San Diego budget documents in front of me, so I can't verify the Homelessness Strategies and Solutions Department's expenditures for FY2023 or FY2025, and I won't estimate them.
+
+To calculate the average annual growth rate, you'd need the department's total expenditures for the two endpoint years (FY2023 and FY2025 actuals). Then:
+
+**CAGR = (FY2025 / FY2023)^(1/2) − 1**
+
+The department's expenditure summary in the City's Adopted or Proposed Budget volumes should provide these figures, along with page citations. Check which document reports FY2025 actuals, since some budget books show only prior-year actuals and may not include FY2025 until a later publication.
+
+If you share the figures and the document titles and pages, I can calculate the rate and cite them.",end_turn,159,534,0,[],3.2
+Q35,math,B_haiku_agent,claude-haiku-5-5,"The average annual growth rate (compound) of Homelessness Strategies and Solutions Department General Fund spending from FY2023 to FY2025 (actuals) is about **40.2% per year**.
+
+- FY2023 actual: $22,920,182 (FY2025 Adopted Budget, Vol. 2, p. 375)
+- FY2025 actual: $45,070,322 (FY2027 Adopted Budget, Vol. 2, p. 324)
+
+Calculation: (45,070,322 / 22,920,182)^(1/2) − 1 ≈ 40.2%.
+
+Note: The FY2025 Adopted Budget showed a FY2025 ""Adopted"" figure of $53,916,571, which is a budget, not an actual. I used the FY2025 actual reported in the FY2027 book.",end_turn,29285,748,2,"[""fy27ab_full:528"", ""fy25ab_full:679"", ""fy26ab_full:590"", ""fy24ab_full:636"", ""fy27ab_full:912"", ""fy25ab_full:1223"", ""fy26ab_full:1006"", ""fy26ab_full:115"", ""fy2025-mid-year-budget-monitoring-report:80""]",4.4
+Q42,why,A_haiku,claude-haiku-5-5,"I can't answer this reliably. I don't have the City of San Diego's FY2027 budget documents available, so I can't confirm why the Library Department's budget changed or how many positions were cut, and I won't estimate either figure.
+
+To find the answer, check:
+- **The FY2027 Proposed or Adopted Budget volume** for the Library Department's section, which typically lists the budget change and position changes (FTEs) with a narrative explanation.
+- **The ""Budget Changes"" or ""Significant Budget Adjustments"" table** in that section, which usually gives the reason for each reduction.
+- **The City Council budget hearing materials or the Independent Budget Analyst (IBA) reports** for FY2027, which often explain service-level and staffing decisions.
+
+If you share the relevant excerpt, I can summarize the reasons and position count and cite the page.",end_turn,141,423,0,[],3.0
+Q42,why,B_haiku_agent,claude-haiku-5-5,"The Library Department's FY2027 adopted budget fell by **$2,345,430**, from $76,655,568 to $74,310,138. Budgeted positions fell by **26.50 FTE**, from 434.50 to 408.00.
+
+**Main reasons:**
+- **Reduced operating hours:** 11.50 FTE and about $1.75M, for shorter hours at nine branches and a smaller donation match. (Vol. 2, p. 344)
+- **Branch closures for renovations:** 11.50 FTE and about $1.79M, for the Ocean Beach and Rancho Peñasquitos libraries. (Vol. 2, p. 344)
+- **Smaller reductions:** 9.00 FTE in non-standard hour funding, 3.00 FTE in the Office of Child and Youth Success restructure, 1.00 FTE in special collections, 1.00 FTE in youth/family programs, and 0.50 FTE in gallery exhibitions. (Vol. 2, p. 343)
+- **Offset:** 11.00 hourly intern positions were added for the Employ and Empower program. (Vol. 2, p. 342)
+
+The department summary describes the net 26.50 FTE reduction as primarily tied to operating hours and renovation closures. (Vol. 1, p. 84)
+
+Sources: Fiscal Year 2027 Adopted Budget, Vol. 2, pp. 342–344; Vol. 1, p. 84.",end_turn,17560,1168,1,"[""fy27ab_full:93"", ""fy27ab_full:546"", ""fy27ab_full:547"", ""fy2027-first-quarter-budget-monitoring-report:44"", ""fy27ab_full:17"", ""fy27ab_full:585"", ""fy27ab_full:347"", ""fy27ab_full:642"", ""fy27ab_full:548"", ""fy27ab_full:201"", ""fy27ab_full:466"", ""fy27ab_full:208"", ""fy27ab_full:510"", ""fy27ab_full:578"", ""fy27ab_full:569""]",5.8
+Q43,why,A_haiku,claude-haiku-5-5,"I can't confirm the specific reasons San Diego's FY2026 TOT revenue was projected to come in under budget at mid-year. I don't have the relevant budget monitoring report or mid-year update in front of me, and I won't guess at figures or causes.
+
+To find the answer, check the City's FY2026 mid-year budget monitoring report or the Five-Year Financial Outlook, usually posted on the City Budget Division's website. The TOT discussion in those documents should explain the drivers, such as occupancy, room rates, or visitor demand, and should include the page references you'd need to cite.",end_turn,155,342,0,[],2.3
+Q43,why,B_haiku_agent,claude-haiku-5-5,"San Diego's FY2026 TOT revenue was projected to finish about $7.4 million (4.4%) under budget at mid-year, mainly because of weaker travel demand:
+
+- **International travel declined significantly in calendar year 2025** due to heightened U.S. tensions with other countries (FY2026 Mid-Year Budget Monitoring Report, PDF p. 10).
+- **Leisure and business travel growth was tempered**, and the Mid-Year report cited a consistent decrease in monthly TOT receipts (PDF p. 5).
+- **Lower-than-anticipated receipts in the first half of the year** drove the $4.6 million downward revision from the First Quarter report (PDF p. 10).
+
+The Mid-Year report also noted that a rebound in international tourism was expected in 2026, though travel was still projected to stay below pre-pandemic levels (PDF p. 10).",end_turn,10654,612,1,"[""fy2026-mid-year-budget-monitoring-report:5"", ""fy2026-mid-year-budget-monitoring-report:10"", ""fy2026-third-quarter-budget-monitoring-report:11"", ""fy26ab_full:835"", ""fy27ab_full:758"", ""fy2026-first-quarter-budget-monitoring-report:7"", ""fy2026-mid-year-budget-monitoring-report:49"", ""fy2026-mid-year-budget-monitoring-report:53""]",3.8
+Q44,why,A_haiku,claude-haiku-5-5,"I can't answer this reliably. I don't have the FY2027 budget documents available, so I can't confirm the department's budget change, its causes, or any page references.
+
+To find the answer, check the **Homelessness Strategies and Solutions** section of the FY2027 Proposed Budget volume. Its ""Department Expenditures"" and ""Significant Budget Adjustments"" tables usually explain year-over-year changes. The Mayor's FY2027 budget message and the Council's budget hearing materials may also explain the reasons.
+
+If you share the relevant excerpt, I can summarize the drivers and cite the page.",end_turn,143,363,0,[],2.2
+Q44,why,B_haiku_agent,claude-haiku-5-5,"The HSSD budget rose by about $8.17 million, from $53.82 million in the FY2026 Budget to $61.99 million in the FY2027 Adopted Budget (Vol. 2, p. 324). The adopted budget lists these increases:
+
+- **Shelters and Services Support:** $4.91M in non-personnel costs to keep shelters running after alternative funding sources ended.
+- **Eviction Prevention Program restructure:** $3.0M transferred from the Economic Development Department.
+- **Opioid Shelter Support:** $2.39M, funded by opioid settlement revenue.
+- **Domestic Violence Shelter:** $1.5M for joint operations with the County.
+- **Wind Down Support:** $0.57M for reducing homeless services at several sites.
+
+These five items total about $12.37M, more than the net $8.17M increase, so the page I retrieved implies offsetting reductions. I did not retrieve the rest of the adjustments table, so I can't name those reductions.",end_turn,9291,834,1,"[""fy27ab_full:912"", ""fy27ab_full:528"", ""fy2027-first-quarter-budget-monitoring-report:50"", ""fy2027-first-quarter-budget-monitoring-report:52"", ""fy2027-first-quarter-budget-monitoring-report:10"", ""fy27ab_full:51"", ""fy2027-first-quarter-budget-monitoring-report:12"", ""fy27ab_full:50""]",4.5
+Q45,why,A_haiku,claude-haiku-5-5,"I can't answer this reliably. I don't have the FY2027 adopted budget document in front of me, and I don't have a verified figure or explanation for General Fund energy and utilities costs in that year, so I won't guess at the cause or the amount.
+
+To find the answer, check:
+- **The FY2027 Adopted Budget volumes** (City of San Diego, Department of Finance), especially the citywide expenditure summary and the ""Non-Personnel Expenditures"" discussion, which typically explains line-item changes.
+- **Department budget narratives** for departments with large utility costs, such as General Services and Public Works, which often explain changes in energy, electricity, and water spending.
+- **The City Budget Office's budget-change tables**, which list drivers of year-over-year increases.
+
+If you share the relevant excerpt, I can summarize the explanation and cite the page for you.",end_turn,142,495,0,[],3.2
+Q45,why,B_haiku_agent,claude-haiku-5-5,"The FY2027 Adopted Budget attributes the General Fund Energy and Utilities increase mainly to two items. The category totals $74.1 million, up $8.6 million (13.1%) from FY2026 (Vol. 1, p. 87, PDF p. 96):
+
+- **Water service (+$5.3M)**, mainly in Parks & Recreation. This reflects a change in the rate type used to build the budget and the implementation of approved rate increases.
+- **Fleet fuel and renewable diesel (+$2.1M)**, mainly in Police. This reflects higher per-gallon costs amid global geopolitical conflicts.
+
+These two items total $7.4M, so about $1.2M of the $8.6M increase is not explained in the source.
+
+Separately, the FY2027 First Quarter Budget Monitoring Report (p. 21) shows a $3.4M General Fund electricity overrun against the adopted budget, driven by heat-wave cooling demand at libraries and recreation facilities. That is a mid-year variance, not a cause of the adopted-budget increase.",end_turn,10065,827,1,"[""fy2027-first-quarter-budget-monitoring-report:21"", ""fy27ab_full:96"", ""fy2027-first-quarter-budget-monitoring-report:22"", ""fy27ab_full:908"", ""fy27ab_full:514"", ""fy27ab_full:496"", ""fy27ab_full:93"", ""fy27ab_full:18""]",5.1
