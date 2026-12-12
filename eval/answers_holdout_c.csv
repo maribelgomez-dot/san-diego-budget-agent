@@ -1,0 +1,521 @@
+question_id,question_type,system,model,answer,stop_reason,input_tokens,output_tokens,cache_write_tokens,cache_read_tokens,cost_usd,tool_rounds,pages_seen,seconds
+H01,lookup,C1_tables,claude-haiku-5-5,"The Transportation Department has **545.07 budgeted FTE positions** in the FY2027 Adopted Budget.
+
+Source: Fiscal Year 2027 Adopted Budget, Vol. 2, p. 567 (PDF p. 771), Department Summary, ""FTE Positions (Budgeted)"" FY2027 Adopted column. This is up 1.89 from 543.18 in FY2026.
+
+The 545.07 figure is the all-funds department total. The General Fund personnel table on the same page lists 518.44 for the General Fund portion, so that is not the department total.",end_turn,6,481,8318,813,0.001289,1,"[""fy27ab_full:771"", ""fy27ab_full:778"", ""fy27ab_full:421"", ""fy27ab_full:208"", ""fy27ab_full:201"", ""fy2027-first-quarter-budget-monitoring-report:48"", ""fy27ab_full:317"", ""fy27ab_full:538""]",3.7
+H02,lookup,C1_tables,claude-haiku-5-5,"The City Clerk's FY2027 adopted total department expenditure budget is **$8,098,810**, down $125,829 from the FY2026 budget of $8,224,639.
+
+Source: Fiscal Year 2027 Adopted Budget, Vol. 2, p. 32 (PDF p. 236), City Clerk Department Summary.",end_turn,6,247,9540,801,0.001325,1,"[""fy27ab_full:236"", ""fy27ab_full:238"", ""fy27ab_full:654"", ""fy27ab_full:293"", ""fy27ab_full:227"", ""fy27ab_full:278"", ""fy27ab_full:657"", ""fy27ab_full:294""]",2.0
+H03,lookup,C1_tables,claude-haiku-5-5,"The FY2025 adopted budget included **$44.8 million** in overtime expenditures for the Fire-Rescue Department.
+
+Source: FY2025 First Quarter Budget Monitoring Report, PDF p. 14.
+
+For context, the same page says the department then projected year-end overtime of $50.5 million, an increase of $5.7 million (12.7%) over the adopted budget, mainly from deployment backfill, including strike teams.",end_turn,6,339,9644,816,0.001384,1,"[""fy2025-first-quarter-budget-monitoring-report:14"", ""fy2027-first-quarter-budget-monitoring-report:14"", ""fy2026-first-quarter-budget-monitoring-report:13"", ""fy2025-third-quarter-budget-monitoring-report:22"", ""fy2025-mid-year-budget-monitoring-report:18"", ""fy2025-first-quarter-budget-monitoring-report:27"", ""fy2026-mid-year-budget-monitoring-report:18"", ""fy2027-first-quarter-budget-monitoring-report:15""]",2.1
+H04,lookup,C1_tables,claude-haiku-5-5,"The Library Department's FY2026 General Fund unaudited actual expenditures were **$75,677,675**.
+
+Source: FY2026 Year-End Financial Performance Report, Attachment 2 (General Fund Expenditures Comparison), PDF p. 35. The same table shows a Third Quarter projection of $77,089,738, a variance of $1,412,063 (1.8%) under projection.",end_turn,6,431,9343,799,0.001392,1,"[""fy27ab_full:546"", ""fy2026-year-end-financial-performance-report:3"", ""fy26ab_full:609"", ""fy27ab_full:208"", ""fy2026-year-end-financial-performance-report:35"", ""fy2026-year-end-financial-performance-report:22"", ""fy2026-year-end-financial-performance-report:11"", ""fy2026-year-end-financial-performance-report:36""]",2.5
+H05,yoy_change,C1_tables,claude-haiku-5-5,"The Transportation Department's total expenditures rose by **$98,448,352**, from $201,183,348 in the FY2026 budget to $299,631,700 in the FY2027 adopted budget (about a 49% increase).
+
+Sources:
+- FY2027 Adopted Budget, Vol. 2, p. 567 (PDF p. 771): FY2027 adopted total of $299,631,700, the change column, and the FY2026 budget figure of $201,183,348.
+- FY2026 Adopted Budget, Vol. 2, p. 580 (PDF p. 849): confirms the FY2026 budget total of $201,183,348.",end_turn,8,577,15685,16255,0.002412,2,"[""fy27ab_full:771"", ""fy27ab_full:778"", ""fy27ab_full:402"", ""fy27ab_full:421"", ""fy26ab_full:849"", ""fy27ab_full:763"", ""fy27ab_full:317"", ""fy27ab_full:673"", ""fy2027-first-quarter-budget-monitoring-report:13"", ""fy27ab_full:208"", ""fy27ab_full:201""]",3.2
+H06,yoy_change,C1_tables,claude-haiku-5-5,"The Development Services Department's budgeted FTE positions fell by 58, from 780.00 in FY2025 to 722.00 in the FY2026 adopted budget, a 7.4% decrease.
+
+- **FY2025 budget:** 780.00 FTE. Source: Fiscal Year 2025 Adopted Budget, Vol. 2, p. 214 (PDF p. 518).
+- **FY2026 adopted:** 722.00 FTE, a change of (58.00). Source: Fiscal Year 2026 Adopted Budget, Vol. 2, p. 168 (PDF p. 437).
+
+Within the General Fund, Building & Land Use Enforcement dropped from 85.00 to 73.00 FTE (-12.00). The FY2026 budget attributes this to a reduction of 12.00 FTE from the Zoning Enforcement Section (Vol. 2, p. 168). The FY2026 Vol. 1 summary also lists 12.00 Development Services positions cut for zoning enforcement and Building & Land Use Enforcement (Vol. 1, p. 96, PDF p. 106).
+
+I did not find a department-level explanation for the remaining 46 positions in the pages I retrieved.",end_turn,6,817,16965,810,0.002538,1,"[""fy26ab_full:437"", ""fy26ab_full:458"", ""fy27ab_full:506"", ""fy27ab_full:370"", ""fy27ab_full:366"", ""fy27ab_full:389"", ""fy26ab_full:106"", ""fy26ab_full:566"", ""fy25ab_full:541"", ""fy25ab_full:518"", ""fy25ab_full:121"", ""fy27ab_full:201"", ""fy26ab_full:272""]",4.1
+H07,yoy_change,C1_tables,claude-haiku-5-5,"General Fund Transportation Department spending rose by about **$14.4 million (12.5%)** from FY2025 to FY2026 actuals:
+
+- **FY2025 actual:** $115,655,313 (FY2027 Adopted Budget, Vol. 2, p. 567, PDF p. 771)
+- **FY2026 actual:** $130,091,073 unaudited (FY2026 Year-End Financial Performance Report, Attachment 2, PDF p. 36)
+- **Change:** +$14,435,760 (+12.5%), computed from the two figures above
+
+Caveat: the FY2026 figure is unaudited, and I did not confirm that the two reports use an identical department grouping, so treat the change as approximate. The FY2026 Adopted Budget's own FY2026 budget for this department was $121,188,440 (FY2026 Adopted Budget, Vol. 2, p. 580, PDF p. 849), which is not an actual.",end_turn,8,1086,16902,17311,0.00283,2,"[""fy2025-mid-year-budget-monitoring-report:43"", ""fy2025-first-quarter-budget-monitoring-report:52"", ""fy26ab_full:849"", ""fy2025-third-quarter-budget-monitoring-report:60"", ""fy2025-mid-year-budget-monitoring-report:50"", ""fy25ab_full:1023"", ""fy27ab_full:771"", ""fy2025-third-quarter-budget-monitoring-report:71"", ""fy2026-final-proposed-budget-report:9"", ""fy2026-third-quarter-budget-monitoring-report:56"", ""fy2026-mid-year-budget-monitoring-report:51"", ""fy2026-year-end-financial-performance-report:36"", ""fy2026-first-quarter-budget-monitoring-report:49"", ""fy2026-mid-year-budget-monitoring-report:60""]",5.5
+H08,yoy_change,C1_tables,claude-haiku-5-5,"Police General Fund spending rose by about $72.8 million (about 11.8%) from FY2024 to FY2025 actuals.
+
+- FY2024 actual: $618,416,591 (FY2026 Adopted Budget, Vol. 2, p. 444)
+- FY2025 actual: $691,169,483 (FY2027 Adopted Budget, Vol. 2, p. 447)
+- Change: +$72,752,892 (+11.8%)
+
+The FY2025 figure comes from the FY2027 budget book, so it may differ slightly from the FY2025 year-end report, which I did not retrieve.",end_turn,8,544,18148,18744,0.002729,2,"[""fy26ab_full:713"", ""fy27ab_full:660"", ""fy27ab_full:651"", ""fy25ab_full:852"", ""fy25ab_full:767"", ""fy24ab_full:652"", ""fy25ab_full:843"", ""fy26ab_full:646"", ""fy2025-mid-year-budget-monitoring-report:14"", ""fy2025-mid-year-budget-monitoring-report:2"", ""fy2026-mid-year-budget-monitoring-report:2"", ""fy2025-first-quarter-budget-monitoring-report:27"", ""fy2025-third-quarter-budget-monitoring-report:15"", ""fy2027-first-quarter-budget-monitoring-report:27"", ""fy2026-first-quarter-budget-monitoring-report:12"", ""fy2025-first-quarter-budget-monitoring-report:48""]",4.2
+H09,plan_vs_actual,C1_tables,claude-haiku-5-5,"The Transportation Department spent less than its FY2025 adopted budget, by about $28.6 million (about 15.9%).
+
+- **FY2025 adopted budget (all funds):** $179,474,665. Source: Fiscal Year 2025 Adopted Budget, Vol. 2, p. 719 (PDF p. 1023).
+- **FY2025 actual (all funds):** $150,853,126. Source: Fiscal Year 2027 Adopted Budget, Vol. 2, p. 567 (PDF p. 771).
+- **Difference:** −$28,621,539 (−15.9%).
+
+The actual figure comes from the FY2027 Adopted Budget, not a FY2025 year-end report, which I did not find. The General Fund portion of the Transportation Department is shown on a different basis in those two books, because of reorganizations, so I did not compare it.",end_turn,8,897,16521,16897,0.002683,2,"[""fy2025-mid-year-budget-monitoring-report:15"", ""fy2025-mid-year-budget-monitoring-report:3"", ""fy2026-mid-year-budget-monitoring-report:19"", ""fy2025-first-quarter-budget-monitoring-report:12"", ""fy2025-third-quarter-budget-monitoring-report:60"", ""fy26ab_full:849"", ""fy2026-mid-year-budget-monitoring-report:51"", ""fy27ab_full:771"", ""fy25ab_full:1023"", ""fy27ab_full:778"", ""fy25ab_full:641"", ""fy25ab_full:1013"", ""fy26ab_full:857""]",4.9
+H10,plan_vs_actual,C1_tables,claude-haiku-5-5,"Parks and Recreation spent **more** than its FY2025 adopted General Fund budget, by about **$6.35 million (3.4%)**.
+
+- **Adopted budget:** $184,235,182 (FY2025 Adopted Budget, Vol. 2, p. 489 (PDF p. 793); the same figure appears in the FY2026 Adopted Budget, Vol. 2, p. 402 (PDF p. 671)).
+- **Actual (unaudited):** $190,584,886 (FY2025 Year-End Financial Performance Report, Attachment 2, PDF p. 37).
+- **Variance:** $190,584,886 − $184,235,182 = $6,349,704 over budget, or 3.4%.
+
+Caveats:
+- This compares General Fund figures only. I did not find an FY2025 all-funds actual for the department. The all-funds adopted total was $257,543,161 (FY2025 Adopted Budget, Vol. 2, p. 489).
+- The year-end actual is labeled unaudited.
+- The Year-End report's attachment does not show a budget column, so I used the adopted figure as the comparison base.",end_turn,14,1834,43961,120711,0.007621,5,"[""fy2025-mid-year-budget-monitoring-report:50"", ""fy27ab_full:608"", ""fy27ab_full:613"", ""fy26ab_full:671"", ""fy2025-mid-year-budget-monitoring-report:19"", ""fy2025-third-quarter-budget-monitoring-report:23"", ""fy25ab_full:809"", ""fy26ab_full:681"", ""fy26ab_full:686"", ""fy25ab_full:793"", ""fy25ab_full:143"", ""fy27ab_full:607"", ""fy2027-first-quarter-budget-monitoring-report:10"", ""fy2026-year-end-financial-performance-report:9"", ""fy2025-year-end-financial-performance-report:14"", ""fy2025-year-end-financial-performance-report:35"", ""fy2025-year-end-financial-performance-report:56"", ""fy2026-year-end-financial-performance-report:36"", ""fy2026-year-end-financial-performance-report:61"", ""fy2026-year-end-financial-performance-report:34"", ""fy2025-year-end-financial-performance-report:37"", ""fy2025-year-end-financial-performance-report:39"", ""fy2025-year-end-financial-performance-report:36"", ""fy2025-year-end-financial-performance-report:38""]",9.9
+H11,plan_vs_actual,C1_tables,claude-haiku-5-5,"In FY2026, the Transportation Department (General Fund) spent **more** than its Third Quarter projection, by **$333,275** (0.3%).
+
+- Third Quarter projection: $129,757,798
+- Unaudited actuals: $130,091,073
+- Variance: $(333,275), or -0.3%
+
+Source: FY2026 Year-End Financial Performance Report, Attachment 2 ""General Fund Expenditures Comparison,"" PDF p. 36. The Third Quarter projection figure matches the FY2026 Third Quarter Budget Monitoring Report, Attachment 2, PDF p. 56.
+
+The variance is shown in parentheses, meaning an overage. This covers General Fund spending only, not Transportation-related non-General Fund activity.",end_turn,6,653,17524,804,0.002526,1,"[""fy2026-year-end-financial-performance-report:36"", ""fy2026-third-quarter-budget-monitoring-report:56"", ""fy2026-year-end-financial-performance-report:24"", ""fy2026-third-quarter-budget-monitoring-report:36"", ""fy2026-third-quarter-budget-monitoring-report:43"", ""fy2026-third-quarter-budget-monitoring-report:41"", ""fy2026-year-end-financial-performance-report:25"", ""fy2026-year-end-financial-performance-report:22"", ""fy2026-mid-year-budget-monitoring-report:19"", ""fy2026-mid-year-budget-monitoring-report:51"", ""fy2026-mid-year-budget-monitoring-report:43"", ""fy2026-cip-year-end-budget-monitoring-report:5"", ""fy2026-first-quarter-budget-monitoring-report:23"", ""fy2026-first-quarter-budget-monitoring-report:55""]",3.5
+H12,plan_vs_actual,C1_tables,claude-haiku-5-5,"The Stormwater Department spent **less** than its Third Quarter projection in FY2026.
+
+- **Third Quarter projection:** $64,212,242
+- **Unaudited year-end actuals:** $62,112,005
+- **Difference:** $2,100,237 under projection (3.3%)
+
+Source: FY2026 Year-End Financial Performance Report, Attachment 2 ""General Fund Expenditures Comparison,"" PDF p. 36.
+
+These figures are General Fund departmental expenditures. The Stormwater Department's revenue projection was also revised down, by $2.2 million to $15.3 million, per FY2026 Year-End Financial Performance Report, PDF p. 26. That revenue figure is not part of this answer.",end_turn,6,691,17461,805,0.002537,1,"[""fy2026-third-quarter-budget-monitoring-report:56"", ""fy2026-year-end-financial-performance-report:36"", ""fy2026-third-quarter-budget-monitoring-report:41"", ""fy2026-third-quarter-budget-monitoring-report:43"", ""fy2026-year-end-financial-performance-report:10"", ""fy2026-year-end-financial-performance-report:26"", ""fy2026-year-end-financial-performance-report:24"", ""fy2026-mid-year-budget-monitoring-report:14"", ""fy2026-mid-year-budget-monitoring-report:51"", ""fy2026-mid-year-budget-monitoring-report:38"", ""fy2026-mid-year-budget-monitoring-report:49""]",3.6
+H13,math,C1_tables,claude-haiku-5-5,"About 28.8% of the Transportation Department's FY2027 adopted total expenditures is personnel.
+
+- Personnel expenditures: $86,237,695
+- Total department expenditures (all funds): $299,631,700
+- Share: 86,237,695 ÷ 299,631,700 ≈ 28.8%
+
+Source: Fiscal Year 2027 Adopted Budget, Vol. 2, p. 567 (PDF p. 771), Transportation Department Summary.
+
+The General Fund Transportation-related table on p. 570 shows a different total ($133,801,303), but I used the department-wide figure because the question asks for total department expenditures. On p. 570 I could only see the non-personnel detail, so I did not use its personnel subtotal.",end_turn,8,659,9793,10245,0.001657,2,"[""fy27ab_full:774"", ""fy27ab_full:771"", ""fy27ab_full:630"", ""fy27ab_full:265"", ""fy27ab_full:331"", ""fy27ab_full:643"", ""fy27ab_full:277"", ""fy27ab_full:228""]",4.0
+H14,math,C1_tables,claude-haiku-5-5,"Parks and Recreation's FY2026 General Fund spending was about 2.7 times Library's.
+
+- **Parks and Recreation:** $202,753,308 (unaudited actuals). Source: FY2026 Year-End Financial Performance Report, Attachment 2, PDF p. 36.
+- **Library:** $75,677,675 (unaudited actuals). Source: FY2026 Year-End Financial Performance Report, Attachment 2, PDF p. 35.
+
+$202,753,308 ÷ $75,677,675 ≈ 2.68. Both figures are unaudited and may change after the annual audit.",end_turn,12,1094,56197,115518,0.008728,4,"[""fy2026-mid-year-budget-monitoring-report:43"", ""fy2026-first-quarter-budget-monitoring-report:45"", ""fy2026-mid-year-budget-monitoring-report:24"", ""fy2026-mid-year-budget-monitoring-report:57"", ""fy2026-third-quarter-budget-monitoring-report:61"", ""fy2026-mid-year-budget-monitoring-report:56"", ""fy2026-year-end-financial-performance-report:61"", ""fy2026-year-end-financial-performance-report:15"", ""fy2026-mid-year-budget-monitoring-report:17"", ""fy2026-third-quarter-budget-monitoring-report:56"", ""fy2026-mid-year-budget-monitoring-report:51"", ""fy2026-mid-year-budget-monitoring-report:3"", ""fy2026-first-quarter-budget-monitoring-report:2"", ""fy2026-third-quarter-budget-monitoring-report:20"", ""fy2026-third-quarter-budget-monitoring-report:4"", ""fy2026-year-end-financial-performance-report:34"", ""fy2026-year-end-financial-performance-report:60"", ""fy2026-year-end-financial-performance-report:9"", ""fy2026-year-end-financial-performance-report:36"", ""fy2026-year-end-financial-performance-report:2"", ""fy26ab_full:884"", ""fy26ab_full:1013"", ""fy26ab_full:48"", ""fy26ab_full:609"", ""fy26ab_full:160"", ""fy27ab_full:130"", ""fy26ab_full:1014"", ""fy26ab_full:171"", ""fy2026-year-end-financial-performance-report:46"", ""fy2026-year-end-financial-performance-report:35"", ""fy2026-year-end-financial-performance-report:57"", ""fy2026-year-end-financial-performance-report:47"", ""fy2026-year-end-financial-performance-report:3""]",6.4
+H15,math,C1_tables,claude-haiku-5-5,"The average annual growth rate of Police Department General Fund spending from FY2023 to FY2025 was about **8.3% per year** (compound annual growth over two years).
+
+- **FY2023 actual:** $588,908,279 (FY2025 Adopted Budget, Vol. 2, p. 539)
+- **FY2025 actual:** $691,169,483 (FY2027 Adopted Budget, Vol. 2, p. 447)
+- **Calculation:** (691,169,483 / 588,908,279)^(1/2) − 1 ≈ 8.33%. Total growth over the period is about 17.4%.
+
+The FY2025 actual comes from a later budget book than the FY2023 actual. I did not find a FY2023-to-FY2025 comparison table in a single document, so the rate combines two sources.",end_turn,10,1213,24822,41831,0.004129,3,"[""fy24ab_full:652"", ""fy25ab_full:852"", ""fy27ab_full:651"", ""fy26ab_full:713"", ""fy25ab_full:767"", ""fy25ab_full:851"", ""fy24ab_full:783"", ""fy27ab_full:660"", ""fy24ab_full:791"", ""fy24ab_full:715"", ""fy25ab_full:127"", ""fy25ab_full:843""]",6.7
+H16,math,C1_tables,claude-haiku-5-5,"About 6.0% of FY2026 General Fund expenditures went to the Transportation Department.
+
+- Transportation: $130,091,073 (unaudited actuals)
+- Total General Fund expenditures: $2,169,405,357 (unaudited actuals)
+- Share: 130,091,073 ÷ 2,169,405,357 ≈ 6.0%
+
+Source: FY2026 Year-End Financial Performance Report, Attachment 2 ""General Fund Expenditures Comparison,"" PDF p. 36. The total also matches Table 1 on PDF p. 3 ($2,169.4 million). These are unaudited year-end figures, so they could change after the audit.",end_turn,8,566,16458,17087,0.002512,2,"[""fy2026-third-quarter-budget-monitoring-report:56"", ""fy2026-mid-year-budget-monitoring-report:51"", ""fy2026-year-end-financial-performance-report:36"", ""fy2026-mid-year-budget-monitoring-report:19"", ""fy2026-year-end-financial-performance-report:64"", ""fy26ab_full:849"", ""fy2026-final-proposed-budget-report:9"", ""fy27ab_full:771"", ""fy2026-year-end-financial-performance-report:11"", ""fy2026-mid-year-budget-monitoring-report:20"", ""fy2026-third-quarter-budget-monitoring-report:23"", ""fy2026-year-end-financial-performance-report:3"", ""fy27ab_full:208""]",3.6
+H17,why,C1_tables,claude-haiku-5-5,"The FY2025 First Quarter Report projected Fire-Rescue overtime at $50.5 million against a $44.8 million budget, a $5.7 million (12.7%) overage. The main drivers were:
+
+- **$3.0 million in deployment backfill**, including strike team deployments, mostly in the first quarter.
+- **$1.1 million in sworn constant-staffing backfill** for leave, including FMLA, parental leave, and discretionary leave awarded for years of service.
+- **Delays in Fire Captain and Engineer promotions**, no relief pool because the department was not fully staffed, and reimbursable deployments.
+- **$1.1 million in divisional overtime** for post-dispatcher academy training and fire inspections.
+
+An estimated $2.7 million in associated deployment revenue offsets part of this, leaving a net projected impact of $3.0 million.
+
+Sources: FY2025 First Quarter Budget Monitoring Report, PDF p. 14 (overtime explanation) and PDF p. 13 (Table 9 figures).",end_turn,6,767,9664,810,0.0016,1,"[""fy2027-first-quarter-budget-monitoring-report:14"", ""fy2026-first-quarter-budget-monitoring-report:27"", ""fy2025-first-quarter-budget-monitoring-report:13"", ""fy2025-first-quarter-budget-monitoring-report:14"", ""fy2025-first-quarter-budget-monitoring-report:27"", ""fy2026-first-quarter-budget-monitoring-report:13"", ""fy2025-year-end-financial-performance-report:3"", ""fy2026-first-quarter-budget-monitoring-report:12""]",4.4
+H18,why,C1_tables,claude-haiku-5-5,"At mid-year, FY2025 General Fund revenues were projected to end the year $19.6 million (0.9%) under budget. Major General Fund revenues were projected $26.9 million under budget, offset by $7.3 million above budget in departmental revenues (FY2025 Mid-Year Budget Monitoring Report, p. 3, Table 1).
+
+The report says the major revenue shortfall was ""primarily within sales tax and transient occupancy tax"" and attributes it to ""changes in consumer behavior in response to rising costs, fluctuating consumer confidence, and overall uncertainty about the economy"" (p. 3).
+
+The mid-year report does not give a separate dollar breakdown by revenue source. Later reports also cite franchise fees, including a reduced SDG&E clean-up payment, but that appears in the Third Quarter report, not the mid-year report (FY2025 Third Quarter Budget Monitoring Report, p. 3).",end_turn,6,703,18085,805,0.002621,1,"[""fy2025-mid-year-budget-monitoring-report:3"", ""fy2025-mid-year-budget-monitoring-report:2"", ""fy2026-mid-year-budget-monitoring-report:3"", ""fy2025-third-quarter-budget-monitoring-report:4"", ""fy2025-third-quarter-budget-monitoring-report:55"", ""fy2026-mid-year-budget-monitoring-report:5"", ""fy2025-third-quarter-budget-monitoring-report:5"", ""fy2025-third-quarter-budget-monitoring-report:3"", ""fy2025-third-quarter-budget-monitoring-report:31"", ""fy2025-mid-year-budget-monitoring-report:28"", ""fy2026-mid-year-budget-monitoring-report:28"", ""fy2025-year-end-financial-performance-report:16"", ""fy2025-third-quarter-budget-monitoring-report:33""]",3.8
+H19,why,C1_tables,claude-haiku-5-5,"**Short answer:** FY2024 General Fund personnel spending was projected to exceed budget by $28.5M (3.4%), mainly from overtime and from filling positions faster than the budget assumed.
+
+- **Overtime (+$19.1M over budget):** The largest driver. Police and Fire-Rescue account for over half the variance, tied to staffing levels needed to respond to calls and emergencies. (FY2024 Mid-Year Report, PDF p. 16 and p. 41)
+- **Salaries (+$6.3M over budget):** Departments filled positions faster than the budget assumed. Fire-Rescue's $6.5M salary overage came from successfully filling sworn positions, which outpaced its vacancy savings assumption. (p. 16 and p. 17)
+- **Fire-Rescue overtime ($3.2M):** Sworn constant-staffing backfill for vacancies during the Fire Captain/Engineer promotion process, plus leave backfill and reimbursable deployments. (p. 17)
+- **Environmental Services ($2.4M):** Mostly overtime from after-hours and Saturday collection to offset limited collection vehicles, plus expanded Hot Spot abatements. (p. 17)
+
+Police's detailed causes and the sixth department in the $31.1M group were not in the pages I retrieved, so I can't give those specifics.
+
+**Sources:** FY2024 Mid-Year Budget Monitoring Report, PDF pages 3, 16, 17, and 41.",end_turn,8,1123,20151,11562,0.003197,2,"[""fy2026-mid-year-budget-monitoring-report:3"", ""fy2025-mid-year-budget-monitoring-report:3"", ""fy2024-mid-year-budget-monitoring-report:16"", ""fy2026-mid-year-budget-monitoring-report:17"", ""fy2025-mid-year-budget-monitoring-report:17"", ""fy2024-mid-year-budget-monitoring-report:3"", ""fy2024-mid-year-budget-monitoring-report:41"", ""fy2024-mid-year-budget-monitoring-report:19"", ""fy2026-mid-year-budget-monitoring-report:18"", ""fy2024-mid-year-budget-monitoring-report:17"", ""fy2025-mid-year-budget-monitoring-report:18"", ""fy2025-mid-year-budget-monitoring-report:19"", ""fy2025-third-quarter-budget-monitoring-report:22"", ""fy2024-third-quarter-budget-monitoring-report:20"", ""fy2026-mid-year-budget-monitoring-report:19"", ""fy2026-third-quarter-budget-monitoring-report:21""]",6.1
+H20,why,C1_tables,claude-haiku-5-5,"The third quarter report projects General Fund personnel expenditures $16.5 million (1.7%) over budget, mainly for these reasons:
+
+- **Overtime (about $15.5 million):** Public safety accounts for about 74.4% of the personnel overage. Fire-Rescue needs overtime to keep staffing constant, and Police needs it for reimbursable activities such as special events and parking enforcement. Transportation and Parks and Recreation also project overtime for emergency response and callbacks, and for events and seasonal demand. (PDF p. 3; PDF p. 20)
+- **Termination pay (about $2.4 million):** Mainly attributed to Police Department separations. (PDF p. 3; PDF p. 20)
+
+A $852,000 historical savings adjustment partly offsets the overage. (PDF p. 3; PDF p. 23)",end_turn,6,652,9183,803,0.001483,1,"[""fy2026-third-quarter-budget-monitoring-report:4"", ""fy2026-third-quarter-budget-monitoring-report:3"", ""fy2026-third-quarter-budget-monitoring-report:20"", ""fy2026-third-quarter-budget-monitoring-report:2"", ""fy2026-third-quarter-budget-monitoring-report:23"", ""fy2026-third-quarter-budget-monitoring-report:28"", ""fy2026-third-quarter-budget-monitoring-report:51"", ""fy2026-third-quarter-budget-monitoring-report:52""]",3.8
+H01,lookup,C2_rules,claude-haiku-5-5,"The Transportation Department has **545.07 budgeted FTE positions** in the FY2027 Adopted Budget, all funds. This is the ""FTE Positions (Budgeted)"" figure in the department summary, up 1.89 from 543.18 in FY2026.
+
+Source: Fiscal Year 2027 Adopted Budget, Vol. 2, p. 567 (PDF p. 771).",end_turn,6,314,8695,1190,0.001256,1,"[""fy27ab_full:771"", ""fy27ab_full:778"", ""fy27ab_full:421"", ""fy27ab_full:208"", ""fy27ab_full:201"", ""fy2027-first-quarter-budget-monitoring-report:48"", ""fy27ab_full:317"", ""fy27ab_full:538""]",2.2
+H02,lookup,C2_rules,claude-haiku-5-5,"The City Clerk's FY2027 adopted total department expenditure budget is **$8,098,810**, all funds. This is $125,829 lower than the FY2026 budget of $8,224,639.
+
+Source: Fiscal Year 2027 Adopted Budget, Vol. 2, p. 32 (PDF p. 236), City Clerk Department Summary.",end_turn,6,305,9917,1178,0.001405,1,"[""fy27ab_full:236"", ""fy27ab_full:238"", ""fy27ab_full:654"", ""fy27ab_full:293"", ""fy27ab_full:227"", ""fy27ab_full:278"", ""fy27ab_full:657"", ""fy27ab_full:294""]",1.9
+H03,lookup,C2_rules,claude-haiku-5-5,"The FY2025 First Quarter Budget Monitoring Report states that the Adopted Budget for the Fire-Rescue Department includes $44.8 million in overtime expenditures (FY2025 First Quarter Budget Monitoring Report, PDF p. 14). The same report projects year-end overtime of $50.5 million, an increase of $5.7 million (12.7%) over that budget.",end_turn,6,307,10541,1193,0.001484,1,"[""fy2025-first-quarter-budget-monitoring-report:14"", ""fy2027-first-quarter-budget-monitoring-report:14"", ""fy2026-first-quarter-budget-monitoring-report:13"", ""fy2025-mid-year-budget-monitoring-report:18"", ""fy2025-third-quarter-budget-monitoring-report:22"", ""fy2025-first-quarter-budget-monitoring-report:27"", ""fy2026-mid-year-budget-monitoring-report:18"", ""fy2025-third-quarter-budget-monitoring-report:38""]",1.9
+H04,lookup,C2_rules,claude-haiku-5-5,"The Library Department's FY2026 General Fund unaudited actual expenditures were **$75,677,675**.
+
+Source: FY2026 Year-End Financial Performance Report, Attachment 2 (General Fund Expenditures Comparison), PDF p. 35.
+
+For context, the same table shows a Third Quarter projection of $77,089,738, so actuals came in $1,412,063 (1.8%) below projection. The figure is unaudited, as the report's title and the question indicate.",end_turn,6,516,9823,1176,0.001498,1,"[""fy2026-year-end-financial-performance-report:3"", ""fy2026-year-end-financial-performance-report:22"", ""fy27ab_full:546"", ""fy26ab_full:609"", ""fy2026-year-end-financial-performance-report:36"", ""fy2026-year-end-financial-performance-report:34"", ""fy2026-year-end-financial-performance-report:35"", ""fy2026-year-end-financial-performance-report:13""]",2.9
+H05,yoy_change,C2_rules,claude-haiku-5-5,"The Transportation Department's total department expenditures rose by **$98,448,352**, from $201,183,348 in the FY2026 budget to $299,631,700 in the FY2027 adopted budget (about a 49% increase).
+
+Sources:
+- FY2026 budget ($201,183,348): Fiscal Year 2026 Adopted Budget, Vol. 2, p. 580 (PDF p. 849). The same figure appears as the FY2026 Budget column in the FY2027 Adopted Budget, Vol. 2, p. 567 (PDF p. 771).
+- FY2027 adopted ($299,631,700): Fiscal Year 2027 Adopted Budget, Vol. 2, p. 567 (PDF p. 771).",end_turn,8,554,15925,16934,0.002438,2,"[""fy27ab_full:771"", ""fy27ab_full:778"", ""fy27ab_full:421"", ""fy27ab_full:402"", ""fy27ab_full:763"", ""fy26ab_full:849"", ""fy27ab_full:317"", ""fy27ab_full:673"", ""fy2027-first-quarter-budget-monitoring-report:13"", ""fy27ab_full:277""]",3.5
+H06,yoy_change,C2_rules,claude-haiku-5-5,"The Development Services Department's budgeted FTE positions fell by 58, from 780.00 in FY2025 to 722.00 in the FY2026 adopted budget, a decrease of about 7.4%.
+
+- **FY2025 budget:** 780.00 FTE (Fiscal Year 2026 Adopted Budget, Vol. 2, p. 168, PDF p. 437). The FY2025 Adopted Budget, Vol. 2, p. 214 (PDF p. 518) shows the same 780.00.
+- **FY2026 adopted:** 722.00 FTE (Fiscal Year 2026 Adopted Budget, Vol. 2, p. 168, PDF p. 437).
+
+Within the General Fund, Building & Land Use Enforcement went from 85.00 to 73.00 FTE (-12.00). The budget book attributes this to a reduction of 12.00 FTE from the Zoning Enforcement Section (Fiscal Year 2026 Adopted Budget, Vol. 2, p. 168). The book does not give a reason for the other 46 positions in the department-wide drop, so I can't explain them from these pages.",end_turn,6,717,18022,1187,0.002624,1,"[""fy26ab_full:437"", ""fy26ab_full:458"", ""fy27ab_full:506"", ""fy27ab_full:370"", ""fy27ab_full:366"", ""fy27ab_full:389"", ""fy26ab_full:106"", ""fy26ab_full:566"", ""fy25ab_full:541"", ""fy2026-final-proposed-budget-report:27"", ""fy25ab_full:121"", ""fy25ab_full:518"", ""fy27ab_full:201""]",3.4
+H07,yoy_change,C2_rules,claude-haiku-5-5,"Transportation Department General Fund spending rose by about $14.4 million (12.5%) from FY2025 to FY2026 actuals.
+
+- **FY2025 actual:** $115,655,313 (FY2025 Year-End Financial Performance Report, Attachment 4, p. 46; the FY2026 Year-End report, Attachment 4, p. 46, shows the same figure).
+- **FY2026 actual:** $130,091,073 (FY2026 Year-End Financial Performance Report, Attachment 4, p. 46, ""Actuals"" column; also Attachment 2, p. 36, unaudited actuals).
+- **Change:** +$14,435,761, or +12.5%.",end_turn,10,967,25001,42702,0.004037,3,"[""fy2025-year-end-financial-performance-report:60"", ""fy2025-year-end-financial-performance-report:10"", ""fy2025-year-end-financial-performance-report:46"", ""fy2025-year-end-financial-performance-report:4"", ""fy2026-year-end-financial-performance-report:64"", ""fy2025-year-end-financial-performance-report:37"", ""fy2025-year-end-financial-performance-report:13"", ""fy2026-year-end-financial-performance-report:34"", ""fy26ab_full:849"", ""fy27ab_full:771"", ""fy27ab_full:778"", ""fy27ab_full:208"", ""fy2026-mid-year-budget-monitoring-report:43"", ""fy2026-final-proposed-budget-report:9"", ""fy2026-third-quarter-budget-monitoring-report:65"", ""fy26ab_full:602"", ""fy2026-year-end-financial-performance-report:22"", ""fy2026-year-end-financial-performance-report:3"", ""fy2026-year-end-financial-performance-report:5"", ""fy2026-year-end-financial-performance-report:46"", ""fy2026-year-end-financial-performance-report:37"", ""fy2026-year-end-financial-performance-report:41"", ""fy2026-year-end-financial-performance-report:36""]",5.4
+H08,yoy_change,C2_rules,claude-haiku-5-5,"Police Department General Fund actual spending rose by about $72.8 million (11.8%), from $618.4 million in FY2024 to $691.2 million in FY2025.
+
+- **FY2024 actual:** $618,416,591 (unaudited actuals). Source: FY2024 Year-End Financial Performance Report, Attachment 2 (General Fund Expenditures Comparison), PDF p. 35.
+- **FY2025 actual:** $691,169,483 (unaudited actuals). Source: FY2025 Year-End Financial Performance Report, Attachment 2 (General Fund Expenditures Comparison), PDF p. 37.
+
+The two figures come from separate reports, each using its own adopted-budget department structure, so they may not be perfectly like-for-like. The FY2025 figure is unaudited.",end_turn,8,821,25634,26510,0.003881,2,"[""fy2024-year-end-financial-performance-report:56"", ""fy2025-year-end-financial-performance-report:13"", ""fy2026-year-end-financial-performance-report:36"", ""fy2024-year-end-financial-performance-report:8"", ""fy2026-year-end-financial-performance-report:61"", ""fy2025-year-end-financial-performance-report:37"", ""fy2024-year-end-financial-performance-report:35"", ""fy2024-year-end-financial-performance-report:52"", ""fy2025-year-end-financial-performance-report:35"", ""fy2025-year-end-financial-performance-report:57"", ""fy2026-year-end-financial-performance-report:15"", ""fy2025-year-end-financial-performance-report:8""]",4.4
+H09,plan_vs_actual,C2_rules,claude-haiku-5-5,"The Transportation Department spent less than its FY2025 adopted budget, by about $28.6 million (about 15.9%).
+
+- **FY2025 adopted total department expenditures:** $179,474,665 (Fiscal Year 2025 Adopted Budget, Vol. 2, p. 719)
+- **FY2025 actual total department expenditures:** $150,853,126 (Fiscal Year 2027 Adopted Budget, Vol. 2, p. 567, ""Actual"" column)
+- **Difference:** −$28,621,539
+
+This uses all funds, which is the default for a department question. The actual figure comes from a later budget book's Actual column, not the FY2025 Year-End Report, so it may reflect later restatements.
+
+For General Fund only, the FY2025 actual was $115,655,313 (FY2025 Year-End Financial Performance Report, Attachment 4, p. 46; also FY2027 Adopted Budget p. 567) against an adopted $103,741,314 (FY2025 Adopted Budget, Vol. 2, p. 719). That is about $11.9 million over.",end_turn,8,1110,17237,17898,0.002889,2,"[""fy2025-year-end-financial-performance-report:10"", ""fy2025-year-end-financial-performance-report:60"", ""fy2025-year-end-financial-performance-report:46"", ""fy2025-year-end-financial-performance-report:4"", ""fy2026-year-end-financial-performance-report:46"", ""fy2026-year-end-financial-performance-report:64"", ""fy2025-year-end-financial-performance-report:52"", ""fy2025-year-end-financial-performance-report:23"", ""fy26ab_full:849"", ""fy25ab_full:1023"", ""fy27ab_full:771"", ""fy25ab_full:1013"", ""fy27ab_full:778"", ""fy25ab_full:641"", ""fy26ab_full:857"", ""fy2025-mid-year-budget-monitoring-report:43""]",5.5
+H10,plan_vs_actual,C2_rules,claude-haiku-5-5,"Parks and Recreation spent **more** than its FY2025 adopted General Fund budget, by about **$6.35 million (3.4%)**.
+
+- **FY2025 adopted General Fund budget:** $184,235,182 (FY2025 Adopted Budget, Vol. 2, p. 489)
+- **FY2025 General Fund unaudited actual:** $190,584,886 (FY2025 Year-End Financial Performance Report, Attachment 2, p. 37)
+
+The year-end report's Attachment 2 is General Fund only, so I used the General Fund figures for an apples-to-apples comparison. Your question did not specify a fund. I did not find the FY2025 all-funds actual for the department. The all-funds adopted budget was $257,543,161 (FY2025 Adopted Budget, Vol. 2, p. 489), but I could not confirm an all-funds actual to compare it against.",end_turn,10,1492,44936,70485,0.007069,3,"[""fy2025-year-end-financial-performance-report:14"", ""fy2025-year-end-financial-performance-report:56"", ""fy2026-year-end-financial-performance-report:61"", ""fy2025-mid-year-budget-monitoring-report:50"", ""fy2026-year-end-financial-performance-report:9"", ""fy2025-year-end-financial-performance-report:35"", ""fy2026-year-end-financial-performance-report:60"", ""fy2026-year-end-financial-performance-report:15"", ""fy26ab_full:671"", ""fy27ab_full:608"", ""fy25ab_full:793"", ""fy27ab_full:613"", ""fy26ab_full:686"", ""fy25ab_full:143"", ""fy25ab_full:809"", ""fy2025-mid-year-budget-monitoring-report:56"", ""fy2026-year-end-financial-performance-report:36"", ""fy2025-year-end-financial-performance-report:37"", ""fy2026-year-end-financial-performance-report:3"", ""fy2025-year-end-financial-performance-report:3"", ""fy2026-year-end-financial-performance-report:22"", ""fy2025-year-end-financial-performance-report:23"", ""fy2025-year-end-financial-performance-report:38"", ""fy27ab_full:607"", ""fy26ab_full:681"", ""fy25ab_full:801""]",7.8
+H11,plan_vs_actual,C2_rules,claude-haiku-5-5,"In FY2026, the Transportation Department's General Fund spending was **$333,275 over** its third-quarter projection. The projection was $129,757,798 and unaudited actuals were $130,091,073, a variance of -0.3% (FY2026 Year-End Financial Performance Report, Attachment 2, PDF p. 36).
+
+I found only the General Fund figure. I did not find an all-funds actual for Transportation, so this answer does not cover its other funds. The third-quarter projection itself is from the FY2026 Third Quarter Budget Monitoring Report, PDF p. 56.",end_turn,6,814,18520,1181,0.002734,1,"[""fy2026-third-quarter-budget-monitoring-report:56"", ""fy2026-year-end-financial-performance-report:36"", ""fy2026-third-quarter-budget-monitoring-report:43"", ""fy2026-third-quarter-budget-monitoring-report:36"", ""fy2026-third-quarter-budget-monitoring-report:21"", ""fy2026-third-quarter-budget-monitoring-report:39"", ""fy2026-year-end-financial-performance-report:24"", ""fy2026-third-quarter-budget-monitoring-report:54"", ""fy27ab_full:771"", ""fy26ab_full:849"", ""fy2026-mid-year-budget-monitoring-report:19"", ""fy27ab_full:778"", ""fy2026-third-quarter-budget-monitoring-report:22"", ""fy2026-mid-year-budget-monitoring-report:43"", ""fy27ab_full:421""]",4.4
+H12,plan_vs_actual,C2_rules,claude-haiku-5-5,"In FY2026, the Stormwater Department's General Fund spending came in **below** its third quarter projection by **$2,100,237** (3.3%).
+
+- Third quarter projection: $64,212,242
+- Unaudited actuals: $62,112,005
+
+Sources: FY2026 Year-End Financial Performance Report, Attachment 2, PDF p. 36. The projection also appears in the FY2026 Third Quarter Budget Monitoring Report, Attachment 2, PDF p. 56.
+
+These figures are General Fund only. I did not find a total all-funds Stormwater actual for FY2026, so I can't say how the all-funds total compares.",end_turn,6,813,18768,1182,0.002765,1,"[""fy2026-year-end-financial-performance-report:36"", ""fy2026-third-quarter-budget-monitoring-report:41"", ""fy2026-third-quarter-budget-monitoring-report:56"", ""fy2026-third-quarter-budget-monitoring-report:43"", ""fy2026-year-end-financial-performance-report:10"", ""fy2026-third-quarter-budget-monitoring-report:39"", ""fy27ab_full:744"", ""fy2026-third-quarter-budget-monitoring-report:54"", ""fy27ab_full:751"", ""fy26ab_full:815"", ""fy2026-year-end-financial-performance-report:14"", ""fy2026-mid-year-budget-monitoring-report:43"", ""fy2026-mid-year-budget-monitoring-report:15"", ""fy2026-final-proposed-budget-report:29""]",4.3
+H13,math,C2_rules,claude-haiku-5-5,"Personnel is about **28.8%** of the Transportation Department's FY2027 adopted total department expenditures.
+
+- Personnel expenditures: $86,237,695
+- Total department expenditures: $299,631,700 (all funds)
+- Share: 86,237,695 / 299,631,700 ≈ 28.78%
+
+Source: Fiscal Year 2027 Adopted Budget, Vol. 2, Transportation Department Summary, p. 567 (PDF p. 771).
+
+The $133.8M figure on p. 570 is the General Fund total, so I did not use it.",end_turn,8,444,10139,11128,0.001601,2,"[""fy27ab_full:774"", ""fy27ab_full:771"", ""fy27ab_full:630"", ""fy27ab_full:331"", ""fy27ab_full:421"", ""fy27ab_full:654"", ""fy27ab_full:277"", ""fy27ab_full:265""]",3.3
+H14,math,C2_rules,claude-haiku-5-5,"Parks and Recreation's FY2026 General Fund spending was about **2.68 times** Library's.
+
+- **Parks and Recreation:** $202,753,308 in unaudited General Fund actuals (FY26 Year-End Financial Performance Report, Attachment 2, PDF p. 36)
+- **Library:** $75,677,675 in unaudited General Fund actuals (same report, Attachment 2, PDF p. 35)
+
+Both figures come from the same table. They are unaudited and may change after the FY2026 audit of the Annual Comprehensive Financial Report.",end_turn,8,646,22802,23780,0.003412,2,"[""fy2026-year-end-financial-performance-report:61"", ""fy2026-year-end-financial-performance-report:9"", ""fy2026-year-end-financial-performance-report:60"", ""fy2026-year-end-financial-performance-report:34"", ""fy2026-year-end-financial-performance-report:15"", ""fy2026-year-end-financial-performance-report:36"", ""fy2026-first-quarter-budget-monitoring-report:45"", ""fy2026-year-end-financial-performance-report:5"", ""fy2026-year-end-financial-performance-report:3"", ""fy2026-year-end-financial-performance-report:11"", ""fy2026-year-end-financial-performance-report:13"", ""fy2026-year-end-financial-performance-report:35"", ""fy2026-year-end-financial-performance-report:46"", ""fy2026-year-end-financial-performance-report:2""]",3.7
+H15,math,C2_rules,claude-haiku-5-5,"**Answer: about 8.3% per year** (compound annual growth, FY2023 to FY2025).
+
+- **FY2023 actual:** $588,908,279 (FY2025 Adopted Budget, Vol. 2, p. 539, PDF p. 843, General Fund Police department total)
+- **FY2025 actual:** $691,169,483 (FY2027 Adopted Budget, Vol. 2, p. 447, PDF p. 651, General Fund Police; the FY2025 Year-End Financial Performance Report, Attachment 2, PDF p. 37, shows the same figure as unaudited actuals)
+
+Calculation: (691,169,483 / 588,908,279)^(1/2) − 1 ≈ 8.33%. Total growth over the two years was about 17.4%.",end_turn,10,1314,39824,63180,0.006268,3,"[""fy24ab_full:652"", ""fy25ab_full:767"", ""fy24ab_full:783"", ""fy25ab_full:852"", ""fy24ab_full:791"", ""fy2024-year-end-financial-performance-report:56"", ""fy24ab_full:715"", ""fy2024-third-quarter-budget-monitoring-report:49"", ""fy2026-year-end-financial-performance-report:36"", ""fy2025-year-end-financial-performance-report:13"", ""fy2025-year-end-financial-performance-report:37"", ""fy2025-year-end-financial-performance-report:35"", ""fy2026-year-end-financial-performance-report:61"", ""fy2025-mid-year-budget-monitoring-report:2"", ""fy2025-year-end-financial-performance-report:57"", ""fy2026-mid-year-budget-monitoring-report:2"", ""fy25ab_full:843"", ""fy25ab_full:851"", ""fy25ab_full:127"", ""fy25ab_full:518"", ""fy26ab_full:126"", ""fy24ab_full:133"", ""fy2025-third-quarter-budget-monitoring-report:17"", ""fy27ab_full:651""]",7.0
+H16,math,C2_rules,claude-haiku-5-5,"The Transportation Department's share of FY2026 General Fund expenditures (actuals) was about **6.0%**.
+
+- Transportation actuals: $130,091,073
+- Total General Fund expenditures (actuals): $2,169,395,782
+- Share: 130,091,073 ÷ 2,169,395,782 = 5.997%, which rounds to 6.0%
+
+Source: FY2026 Year-End Financial Performance Report, Attachment 4, Schedule 2 (cont.), PDF p. 46.
+
+Note: Attachment 2 (General Fund Expenditures Comparison, PDF p. 36) lists a slightly different total of $2,169,405,357 for the same period. The Transportation figure ($130,091,073) is the same in both. Using that total would give the same 6.0% share.",end_turn,8,748,19919,20834,0.003073,2,"[""fy2026-year-end-financial-performance-report:46"", ""fy2026-year-end-financial-performance-report:34"", ""fy2026-year-end-financial-performance-report:5"", ""fy2026-year-end-financial-performance-report:36"", ""fy2026-year-end-financial-performance-report:52"", ""fy2026-year-end-financial-performance-report:64"", ""fy2026-year-end-financial-performance-report:6"", ""fy2026-year-end-financial-performance-report:3"", ""fy26ab_full:849"", ""fy27ab_full:771"", ""fy2026-third-quarter-budget-monitoring-report:65"", ""fy27ab_full:208"", ""fy2026-first-quarter-budget-monitoring-report:49"", ""fy2026-mid-year-budget-monitoring-report:60"", ""fy27ab_full:778""]",4.0
+H17,why,C2_rules,claude-haiku-5-5,"The FY2025 First Quarter Budget Monitoring Report projected Fire-Rescue overtime at $50.5 million against a $44.8 million adopted budget, an increase of $5.7 million (12.7%). The report attributes the overage mainly to:
+
+- **Deployments:** $3.0 million in deployment backfill, including strike team deployments, mostly in the first quarter (p. 14). Deployment hours in Q1 exceeded all of FY2024 (p. 27).
+- **Constant staffing backfill:** $1.1 million for leave time, including FMLA, parental leave, and discretionary leave (p. 14).
+- **Other factors:** delayed Fire Captain and Engineer promotions, no relief pool because the department was not fully staffed, and reimbursable deployments (p. 14).
+- **Divisional overtime:** $1.1 million for dispatcher academy training and fire inspections (p. 14).
+
+About $2.7 million in expected deployment revenue offsets part of this, leaving a net impact of $3.0 million (p. 14).
+
+Sources: FY2025 First Quarter Budget Monitoring Report, PDF pp. 14, 27.",end_turn,6,800,11129,1187,0.001804,1,"[""fy2027-first-quarter-budget-monitoring-report:14"", ""fy2026-first-quarter-budget-monitoring-report:27"", ""fy2025-first-quarter-budget-monitoring-report:14"", ""fy2025-first-quarter-budget-monitoring-report:13"", ""fy2025-first-quarter-budget-monitoring-report:27"", ""fy2026-first-quarter-budget-monitoring-report:13"", ""fy2025-year-end-financial-performance-report:3"", ""fy2027-first-quarter-budget-monitoring-report:27""]",3.8
+H18,why,C2_rules,claude-haiku-5-5,"General Fund revenues were projected to end FY2025 at $2,056.9 million, $19.6 million (0.9%) under the current budget, at the mid-year point. (FY2025 Mid-Year Budget Monitoring Report, PDF p. 3)
+
+The report attributes the shortfall mainly to major General Fund revenues, which were projected $26.9 million under budget (-1.7%). The decline was primarily in sales tax and transient occupancy tax. The report links it to ""changes in consumer behavior in response to rising costs, fluctuating consumer confidence, and overall uncertainty about the economy."" (FY2025 Mid-Year Budget Monitoring Report, PDF p. 3)
+
+Departmental revenues were projected $7.3 million above budget, which partly offset the major-revenue decline. The report says this came from numerous offsetting increases and decreases across individual departments. (FY2025 Mid-Year Budget Monitoring Report, PDF p. 3)",end_turn,6,526,10945,1182,0.001644,1,"[""fy2025-mid-year-budget-monitoring-report:3"", ""fy2025-third-quarter-budget-monitoring-report:55"", ""fy2025-mid-year-budget-monitoring-report:26"", ""fy2025-third-quarter-budget-monitoring-report:4"", ""fy2026-mid-year-budget-monitoring-report:3"", ""fy2025-third-quarter-budget-monitoring-report:3"", ""fy2026-mid-year-budget-monitoring-report:5"", ""fy2025-third-quarter-budget-monitoring-report:31""]",2.8
+H19,why,C2_rules,claude-haiku-5-5,"The FY2024 Mid-Year report projected General Fund personnel expenditures would exceed budget by $28.5 million (3.4%), from $850.1M to $878.6M. The main drivers were:
+
+- **Overtime (+$19.1M over budget)** and **salaries (+$6.3M over)**. (FY2024 Mid-Year, p. 16)
+- **Fire-Rescue ($10.0M over):** Salaries rose because the department filled sworn positions faster than the budget's vacancy savings assumed. Overtime rose for sworn staffing backfill tied to vacancies and the delayed Captain/Engineer promotion process, leave backfill, and reimbursable deployments. (FY2024 Mid-Year, p. 17)
+- **Environmental Services ($2.4M over):** Overtime from after-hours and Saturday collection to offset limited collection vehicles, plus expanded Hot Spot abatement work. (FY2024 Mid-Year, p. 17)
+- **Police ($9.3M), Parks and Recreation ($3.9M), and Transportation ($3.9M)** also exceeded budget. I did not retrieve the explanations for these, so I can't give their causes.
+- Public safety made up over half of the variance. (FY2024 Mid-Year, p. 41)",end_turn,8,1087,21893,12631,0.003407,2,"[""fy2026-mid-year-budget-monitoring-report:3"", ""fy2025-mid-year-budget-monitoring-report:3"", ""fy2024-mid-year-budget-monitoring-report:16"", ""fy2026-mid-year-budget-monitoring-report:17"", ""fy2025-mid-year-budget-monitoring-report:17"", ""fy2024-mid-year-budget-monitoring-report:3"", ""fy2024-mid-year-budget-monitoring-report:41"", ""fy2024-mid-year-budget-monitoring-report:19"", ""fy2026-mid-year-budget-monitoring-report:18"", ""fy2025-mid-year-budget-monitoring-report:18"", ""fy2024-mid-year-budget-monitoring-report:17"", ""fy2026-first-quarter-budget-monitoring-report:27"", ""fy2024-third-quarter-budget-monitoring-report:20"", ""fy2026-third-quarter-budget-monitoring-report:21"", ""fy2025-mid-year-budget-monitoring-report:19"", ""fy2025-third-quarter-budget-monitoring-report:22""]",6.0
+H20,why,C2_rules,claude-haiku-5-5,"General Fund personnel expenditures were projected to be $16.5 million (1.7%) over the current budget of $964.9 million, mainly because of overtime and termination pay:
+
+- **Overtime (+$15.5M):** Concentrated in public safety. Fire-Rescue needed overtime to maintain constant staffing, and Police needed it for reimbursable activities such as special events and parking enforcement. Public safety accounted for about 74.4% of the overage. Transportation and Parks and Recreation also projected overtime for emergency response, callbacks, and seasonal demands. (FY2026 Third Quarter Budget Monitoring Report, PDF pp. 3, 20)
+- **Termination pay (+$2.4M):** Mainly from Police Department separations. (PDF pp. 3, 20)
+- **Fire-Rescue specifically (+$12.6M):** $9.0M in overtime, including $6.7M for sworn constant staffing, driven by sworn attrition and leave backfill. (PDF p. 21)
+
+Salaries were roughly on budget (+$0.3M), and a $0.9M historical savings adjustment partly offset the overage. (PDF pp. 20–21)",end_turn,6,847,21500,1180,0.003123,1,"[""fy2026-third-quarter-budget-monitoring-report:4"", ""fy2026-third-quarter-budget-monitoring-report:3"", ""fy2026-third-quarter-budget-monitoring-report:20"", ""fy2026-third-quarter-budget-monitoring-report:23"", ""fy2026-year-end-financial-performance-report:3"", ""fy2026-third-quarter-budget-monitoring-report:49"", ""fy2026-third-quarter-budget-monitoring-report:51"", ""fy2026-third-quarter-budget-monitoring-report:28"", ""fy2026-third-quarter-budget-monitoring-report:21"", ""fy2026-year-end-financial-performance-report:11"", ""fy2026-mid-year-budget-monitoring-report:17"", ""fy2026-mid-year-budget-monitoring-report:3"", ""fy2026-third-quarter-budget-monitoring-report:41""]",4.2
+H01,lookup,C3_browse,claude-haiku-5-5,"The Transportation Department's FY2027 adopted budget includes **545.07 budgeted FTE positions** (all funds).
+
+Source: Fiscal Year 2027 Adopted Budget, Vol. 2, p. 567 (PDF p. 771), Transportation Department Summary.
+
+This figure covers all funds. The General Fund portion on the same page is 518.44 FTE for the department as a whole. The ""Transportation"" line within that General Fund table, which is a sub-unit and not the whole department, is 44.42 FTE.",end_turn,6,430,9081,1576,0.001366,1,"[""fy27ab_full:771"", ""fy27ab_full:778"", ""fy27ab_full:421"", ""fy27ab_full:208"", ""fy27ab_full:201"", ""fy2027-first-quarter-budget-monitoring-report:48"", ""fy27ab_full:317"", ""fy27ab_full:538""]",2.8
+H02,lookup,C3_browse,claude-haiku-5-5,"The City Clerk's total department expenditures in the FY2027 Adopted Budget are **$8,098,810**.
+
+Source: Fiscal Year 2027 Adopted Budget, Vol. 2, p. 32 (PDF p. 236), City Clerk Department Summary. The same page shows FY2026 budget of $8,224,639 and FY2025 actual of $7,670,865. The department's all-funds total equals its General Fund total on that page.",end_turn,6,276,10303,1564,0.001442,1,"[""fy27ab_full:236"", ""fy27ab_full:238"", ""fy27ab_full:654"", ""fy27ab_full:293"", ""fy27ab_full:227"", ""fy27ab_full:278"", ""fy27ab_full:657"", ""fy27ab_full:294""]",2.1
+H03,lookup,C3_browse,claude-haiku-5-5,"The FY2025 Adopted Budget included **$44.8 million** in overtime expenditures for the Fire-Rescue Department, according to the FY2025 First Quarter Budget Monitoring Report (PDF p. 14). The same page's Table 9 (FY 2025 Public Safety Overtime Projections) shows the Adopted Budget at $44.8 million.
+
+For context, the report projected year-end overtime of $50.5 million, a $5.7 million (12.7%) increase over the adopted amount, driven mainly by deployment back-fill for strike teams.",end_turn,6,428,32616,1579,0.004307,1,"[""fy2025-first-quarter-budget-monitoring-report:14"", ""fy2027-first-quarter-budget-monitoring-report:14"", ""fy2026-first-quarter-budget-monitoring-report:13"", ""fy2026-mid-year-budget-monitoring-report:18"", ""fy2025-mid-year-budget-monitoring-report:18"", ""fy2025-first-quarter-budget-monitoring-report:13"", ""fy2025-third-quarter-budget-monitoring-report:22"", ""fy2025-first-quarter-budget-monitoring-report:27""]",2.4
+H04,lookup,C3_browse,claude-haiku-5-5,"The Library Department's FY2026 General Fund unaudited actual spending was **$75,677,675** (about $75.7 million).
+
+Source: FY2026 Year-End Financial Performance Report, Attachment 2 (General Fund Expenditures Comparison), PDF p. 35. The same table shows the Third Quarter projection was $77,089,738, so actuals came in $1,412,063 (1.8%) under projection.",end_turn,6,511,30966,1562,0.004142,1,"[""fy2026-year-end-financial-performance-report:3"", ""fy2026-year-end-financial-performance-report:22"", ""fy27ab_full:546"", ""fy26ab_full:609"", ""fy2026-year-end-financial-performance-report:36"", ""fy2026-year-end-financial-performance-report:35"", ""fy2026-year-end-financial-performance-report:34"", ""fy2026-year-end-financial-performance-report:11""]",3.2
+H05,yoy_change,C3_browse,claude-haiku-5-5,"The Transportation Department's total department expenditures rose by **$98,448,352** (about 48.9%), from $201,183,348 in the FY2026 budget to $299,631,700 in the FY2027 adopted budget.
+
+Sources:
+- FY2026 budget ($201,183,348): Fiscal Year 2027 Adopted Budget, Vol. 2, p. 567 (PDF p. 771), Transportation Department Summary, FY2026 Budget column. The same figure is shown in the Fiscal Year 2026 Adopted Budget, Vol. 2, p. 580 (PDF p. 849).
+- FY2027 adopted ($299,631,700): Fiscal Year 2027 Adopted Budget, Vol. 2, p. 567 (PDF p. 771), Transportation Department Summary.
+
+This is the all-funds total, not the General Fund figure, which rose from $121,188,440 to $133,801,303 on the same page.",end_turn,8,741,29993,31288,0.004433,2,"[""fy27ab_full:771"", ""fy27ab_full:778"", ""fy27ab_full:421"", ""fy27ab_full:402"", ""fy27ab_full:763"", ""fy26ab_full:849"", ""fy27ab_full:317"", ""fy27ab_full:673""]",4.1
+H06,yoy_change,C3_browse,claude-haiku-5-5,"Development Services' budgeted FTE positions fell by **58.00 FTE, from 780.00 in FY2025 to 722.00 in the FY2026 adopted budget** (all funds). Source: Fiscal Year 2026 Adopted Budget, Vol. 2, p. 168 (PDF p. 437), Department Summary.
+
+Within the General Fund, Building & Land Use Enforcement went from 85.00 to 73.00 FTE (−12.00). The budget book attributes this to the reduction of 12.00 FTE from the Zoning Enforcement Section (same page).",end_turn,6,737,30486,1573,0.004196,1,"[""fy26ab_full:437"", ""fy26ab_full:458"", ""fy27ab_full:506"", ""fy27ab_full:370"", ""fy27ab_full:366"", ""fy27ab_full:389"", ""fy26ab_full:106"", ""fy26ab_full:566""]",4.3
+H07,yoy_change,C3_browse,claude-haiku-5-5,"Transportation's General Fund spending rose by about **$14.4 million (12.5%)**, from $115,655,313 in FY2025 actuals to $130,091,073 in FY2026 actuals.
+
+Source: FY2026 Year-End Financial Performance Report, Attachment 4, Schedule 2 (General Fund Department Expenditure Status Report), PDF pages 45–46.
+
+The increase is not like-for-like. Footnote 3 on the schedule says Sustainability & Mobility was merged into Transportation in FY2026. That department had $6,444,981 of FY2025 General Fund actuals, so part of the increase reflects the reorganization rather than a change in Transportation's own spending. The report does not give a restated FY2025 Transportation figure, so I can't isolate the effect.",end_turn,8,889,25117,23904,0.003824,2,"[""fy2026-year-end-financial-performance-report:45"", ""fy2026-year-end-financial-performance-report:46""]",4.5
+H08,yoy_change,C3_browse,claude-haiku-5-5,"Police Department General Fund spending rose by about **$72.75 million (11.8%)** from FY2024 to FY2025 actuals.
+
+- FY2024 actual: $618,416,591
+- FY2025 actual: $691,169,483
+- Change: +$72,752,891 (as reported; the two figures differ by $1 due to rounding)
+
+Sources:
+- FY2025 Year-End Financial Performance Report, Attachment 4, Schedule 2 (PDF p. 46): FY25 actual $691,169,483, FY24 actual $618,416,591, change $72,752,891, +11.8%. The report's footnote says tables may not foot due to rounding.
+- FY2026 Adopted Budget, Schedule I – General Fund Expenditures by Department (PDF p. 160, labeled ""150""): FY2024 actual $618,416,591, which matches.",end_turn,10,1312,26974,50491,0.004534,3,"[""fy2025-year-end-financial-performance-report:45"", ""fy2025-year-end-financial-performance-report:46"", ""fy26ab_full:160""]",6.4
+H09,plan_vs_actual,C3_browse,claude-haiku-5-5,"The Transportation Department spent **less** than its FY2025 adopted budget, by about **$28.6 million** (roughly 15.9%) on an all-funds basis.
+
+- **FY2025 adopted budget:** $179,474,665 total department expenditures. Source: *Fiscal Year 2025 Adopted Budget*, Vol. 2, p. 719 (PDF p. 1023).
+- **FY2025 actual:** $150,853,126 total department expenditures. Source: *Fiscal Year 2027 Adopted Budget*, Vol. 2, p. 567 (PDF p. 771), ""Actual"" column for FY2025.
+- **Difference:** $179,474,665 − $150,853,126 = $28,621,539 under budget.
+
+For the General Fund alone, the department spent more than its adopted budget: $115,655,313 actual versus $103,741,314 adopted, a difference of about $11.9 million over. Same sources, p. 719 (PDF p. 1023) and p. 567 (PDF p. 771).
+
+I did not open the FY2025 Year-End Financial Performance Report directly. The actual figures come from the FY2027 budget book's FY2025 Actual column, so they may differ slightly from the year-end report.",end_turn,10,1264,41157,64743,0.006425,3,"[""fy26ab_full:849"", ""fy25ab_full:1023"", ""fy27ab_full:771"", ""fy25ab_full:1013"", ""fy25ab_full:641"", ""fy27ab_full:778"", ""fy26ab_full:857"", ""fy2025-mid-year-budget-monitoring-report:43"", ""fy2025-year-end-financial-performance-report:60"", ""fy2025-first-quarter-budget-monitoring-report:52"", ""fy2026-year-end-financial-performance-report:64"", ""fy2025-mid-year-budget-monitoring-report:45"", ""fy2025-third-quarter-budget-monitoring-report:71"", ""fy2025-mid-year-budget-monitoring-report:60""]",6.9
+H10,plan_vs_actual,C3_browse,claude-haiku-5-5,"Parks and Recreation spent more than its FY2025 adopted budget, by about $29.3 million (roughly 11.4%) on a total all-funds basis.
+
+- **Total department (all funds):** FY2025 adopted budget $257,543,161 (Fiscal Year 2025 Adopted Budget, Vol. 2, p. 489). FY2025 actual $286,880,834 (Fiscal Year 2027 Adopted Budget, Vol. 2, p. 391). Difference: +$29,337,673.
+- **General Fund only:** FY2025 adopted $184,235,182 (FY2025 Adopted Budget, Vol. 2, p. 489). FY2025 actual $190,584,886 (FY2025 Year-End Financial Performance Report, Attachment 4, Schedule 2, p. 45; also FY2027 Adopted Budget, Vol. 2, p. 391). Difference: about +$6.35 million (+3.4%).
+
+The actual figures are unaudited. The all-funds actual comes from a later budget book's ""Actual"" column, which I did not find in the year-end report itself.",end_turn,14,1832,42356,141248,0.007624,5,"[""fy27ab_full:608"", ""fy27ab_full:613"", ""fy26ab_full:671"", ""fy25ab_full:793"", ""fy25ab_full:809"", ""fy26ab_full:681"", ""fy25ab_full:143"", ""fy27ab_full:757"", ""fy2025-year-end-financial-performance-report:45"", ""fy2025-year-end-financial-performance-report:46"", ""fy27ab_full:595"", ""fy26ab_full:686"", ""fy27ab_full:730""]",9.4
+H11,plan_vs_actual,C3_browse,claude-haiku-5-5,"Transportation spent slightly more than its third-quarter projection in FY2026: by about $333,275 (0.3%) on the General Fund side.
+
+- **Third-quarter projection:** $129,757,798 (Attachment 2, General Fund Projected Expenditures, FY2026 Third Quarter Budget Monitoring Report, PDF p. 55)
+- **Year-end actual:** $130,091,073 (Attachment 4, Schedule 2, General Fund Department Expenditure Status Report, FY2026 Year-End Financial Performance Report, PDF p. 45)
+
+Both figures are General Fund only, since the question did not specify a fund. I did not check Transportation's non-General Fund spending against a projection. The Year-End report's Schedule 4 (PDF p. 51) lists only actuals and budget for those funds, so no matching projection is available there.",end_turn,12,1485,37275,95383,0.006357,4,"[""fy2026-third-quarter-budget-monitoring-report:71"", ""fy2026-third-quarter-budget-monitoring-report:72"", ""fy2026-year-end-financial-performance-report:45"", ""fy2026-year-end-financial-performance-report:46"", ""fy2026-third-quarter-budget-monitoring-report:77"", ""fy2026-third-quarter-budget-monitoring-report:78"", ""fy2026-year-end-financial-performance-report:51"", ""fy2026-year-end-financial-performance-report:52"", ""fy2026-third-quarter-budget-monitoring-report:55"", ""fy2026-third-quarter-budget-monitoring-report:56""]",9.0
+H12,plan_vs_actual,C3_browse,claude-haiku-5-5,"Stormwater spent less than its third-quarter projection in FY2026, by about $2.10 million.
+
+- **Third-quarter projection:** $64,212,242 (General Fund Projected Expenditures, FY2026 Third Quarter Budget Monitoring Report, PDF p. 55)
+- **Year-end actual:** $62,112,005 (General Fund Department Expenditure Status Report, FY2026 Year-End Financial Performance Report, PDF p. 45)
+- **Difference:** $2,100,237 under projection (about 3.3%)
+
+These are General Fund figures. The Stormwater department also appears in the Year-End report's Schedule 2, but the Stormwater Fund and Storm Drain Fund are listed separately in the Other Budgeted Funds schedules, so I did not include them.",end_turn,14,1520,37339,124498,0.006674,5,"[""fy2026-third-quarter-budget-monitoring-report:77"", ""fy2026-third-quarter-budget-monitoring-report:78"", ""fy2026-year-end-financial-performance-report:51"", ""fy2026-year-end-financial-performance-report:52"", ""fy2026-third-quarter-budget-monitoring-report:71"", ""fy2026-third-quarter-budget-monitoring-report:72"", ""fy2026-year-end-financial-performance-report:45"", ""fy2026-year-end-financial-performance-report:46"", ""fy2026-third-quarter-budget-monitoring-report:55"", ""fy2026-third-quarter-budget-monitoring-report:56""]",7.7
+H13,math,C3_browse,claude-haiku-5-5,"Personnel is about **28.8%** of the Transportation Department's FY2027 adopted total expenditures.
+
+- Personnel expenditures: $86,237,695
+- Total department expenditures: $299,631,700 (all funds)
+- 86,237,695 ÷ 299,631,700 = 28.78%
+
+Source: Fiscal Year 2027 Adopted Budget, Vol. 2, Transportation Department Summary, p. 567 (PDF p. 771).",end_turn,8,455,9360,10753,0.001506,2,"[""fy27ab_full:771"", ""fy27ab_full:778"", ""fy27ab_full:317"", ""fy27ab_full:421"", ""fy27ab_full:277"", ""fy27ab_full:641"", ""fy27ab_full:201"", ""fy27ab_full:763""]",3.0
+H14,math,C3_browse,claude-haiku-5-5,"Parks and Recreation's FY2026 General Fund actual spending was about 2.7 times Library's (ratio ≈ 2.68).
+
+- Parks & Recreation: $202,753,308
+- Library: $75,677,675
+
+Source: FY2026 Year-End Financial Performance Report, Attachment 4, Schedule 2 (General Fund Department Expenditure Status Report), PDF page 45. Figures are unaudited.",end_turn,10,583,25175,48964,0.003929,3,"[""fy2026-year-end-financial-performance-report:45"", ""fy2026-year-end-financial-performance-report:46""]",3.6
+H15,math,C3_browse,claude-haiku-5-5,"The average annual growth rate of Police General Fund actual spending from FY2023 to FY2025 was about **8.3% per year** (compound annual growth rate).
+
+- **FY2023 actual:** $588,908,279. Source: FY2024 Year-End Financial Performance Report, Attachment 4, Schedule 2 (cont.), PDF p. 45.
+- **FY2025 actual:** $691,169,483. Source: FY2025 Year-End Financial Performance Report, Attachment 4, Schedule 2 (cont.), PDF p. 46.
+
+Calculation: (691,169,483 / 588,908,279)^(1/2) − 1 ≈ 8.33%.
+
+This is a two-year compound rate. The simple average of the annual changes (FY24 +5.0%, FY25 +11.8%) would be about 8.4%, so the two methods give nearly the same answer.",end_turn,10,1099,28114,51778,0.004583,3,"[""fy2025-year-end-financial-performance-report:45"", ""fy2025-year-end-financial-performance-report:46"", ""fy2024-year-end-financial-performance-report:44"", ""fy2024-year-end-financial-performance-report:45""]",6.1
+H16,math,C3_browse,claude-haiku-5-5,"Transportation's share of FY2026 General Fund actual expenditures was about **6.0%**.
+
+- Transportation actuals: $130,091,073
+- Total General Fund expenditures (actuals): $2,169,395,782
+- Share: 130,091,073 ÷ 2,169,395,782 ≈ 5.997%, which rounds to 6.0%
+
+Source: FY2026 Year-End Financial Performance Report, Attachment 4, Schedule 2 (General Fund Department Expenditure Status Report, period ended June 2026), PDF pages 45–46 (Transportation and the total are on PDF page 46).",end_turn,10,774,26675,50370,0.004226,3,"[""fy2026-year-end-financial-performance-report:45"", ""fy2026-year-end-financial-performance-report:46"", ""fy2026-year-end-financial-performance-report:35""]",4.8
+H17,why,C3_browse,claude-haiku-5-5,"The FY2025 First Quarter Budget Monitoring Report projected Fire-Rescue overtime at $50.5 million against a $44.8 million adopted budget, an overage of $5.7 million (12.7%) (p. 14).
+
+The main drivers were:
+- **Deployment backfill (~$3.0M):** mainly strike team deployments, which occurred mostly in the first quarter (p. 14). The conclusion adds that deployment hours in Q1 FY2025 already exceeded all of FY2024's hours (p. 27).
+- **Constant staffing backfill (~$1.1M):** for leave taken, including FMLA, parental and discretionary leave. Delayed Fire Captain and Engineer promotions and not implementing the relief pool while understaffed also contributed (p. 14).
+- **Divisional overtime (~$1.1M):** for post-dispatcher academy training and fire inspections (p. 14).
+
+The report expected about $2.7M in associated deployment revenue to offset part of this, leaving a net bottom-line impact of $3.0M (p. 14).",end_turn,6,828,11638,1573,0.001885,1,"[""fy2027-first-quarter-budget-monitoring-report:14"", ""fy2026-first-quarter-budget-monitoring-report:27"", ""fy2025-first-quarter-budget-monitoring-report:14"", ""fy2025-first-quarter-budget-monitoring-report:27"", ""fy2025-first-quarter-budget-monitoring-report:13"", ""fy2025-mid-year-budget-monitoring-report:18"", ""fy2025-third-quarter-budget-monitoring-report:22"", ""fy2027-first-quarter-budget-monitoring-report:27""]",3.9
+H18,why,C3_browse,claude-haiku-5-5,"At mid-year, FY2025 General Fund revenues were projected to finish $19.6 million (0.9%) under the current budget. Major General Fund revenues were projected $26.9 million (1.7%) under budget, partly offset by departmental revenues projected $7.3 million over (FY2025 Mid-Year Budget Monitoring Report, PDF p. 3).
+
+The main reasons given:
+
+- **Sales tax:** projected $29.4 million (7.5%) under budget, the largest driver.
+- **Transient occupancy tax:** projected $2.4 million under budget.
+- **Cause:** the report attributes these declines to ""ongoing shifts in consumer behavior due to rising costs and fluctuating consumer confidence,"" plus broader economic uncertainty. Monthly revenue receipts had been consistently decreasing, particularly sales tax (FY2025 Mid-Year Report, PDF p. 5).",end_turn,6,684,32300,1568,0.004396,1,"[""fy2025-third-quarter-budget-monitoring-report:55"", ""fy2025-mid-year-budget-monitoring-report:3"", ""fy2025-third-quarter-budget-monitoring-report:4"", ""fy2025-mid-year-budget-monitoring-report:5"", ""fy2026-mid-year-budget-monitoring-report:5"", ""fy2026-mid-year-budget-monitoring-report:3"", ""fy2025-third-quarter-budget-monitoring-report:33"", ""fy2025-third-quarter-budget-monitoring-report:3""]",3.8
+H19,why,C3_browse,claude-haiku-5-5,"FY2024 General Fund personnel expenditures were projected to exceed budget by $28.5 million (3.4%) at mid-year, with the overage mainly from overtime and salaries (FY2024 Mid-Year Budget Monitoring Report, PDF p. 3, 16).
+
+The main causes by department:
+
+- **Fire-Rescue ($10.0M):** About $6.5M in salaries from filling sworn positions faster than the budget assumed, plus $3.2M in overtime. The overtime came from backfilling sworn vacancies during the promotional process and from leave backfill and reimbursable deployments (PDF p. 17).
+- **Police ($9.3M):** $7.8M in overtime from staffing and attrition, partly offset by lower termination pay. Salaries were $3.2M over because budgeted attrition savings did not materialize (PDF p. 18).
+- **Parks and Recreation ($3.9M):** Hourly staffing to keep recreation centers open, plus overtime for seasonal programming and storm clean-up (PDF p. 17–18).
+- **Transportation ($3.9M):** $3.0M in overtime from deploying staff into nights and weekends (PDF p. 18).
+- **Environmental Services ($2.4M):** Overtime from after-hours and Saturday collection, due to limited collection vehicles (PDF p. 17).
+- **Stormwater ($1.7M):** Overtime for a backlog of critical work (PDF p. 18).
+
+Overall, the report says the primary driver was overtime, with public safety making up over half of the variance (PDF p. 41).",end_turn,10,1263,17274,27805,0.00307,3,"[""fy2026-mid-year-budget-monitoring-report:3"", ""fy2025-mid-year-budget-monitoring-report:3"", ""fy2024-mid-year-budget-monitoring-report:16"", ""fy2026-mid-year-budget-monitoring-report:17"", ""fy2025-mid-year-budget-monitoring-report:17"", ""fy2024-mid-year-budget-monitoring-report:3"", ""fy2024-mid-year-budget-monitoring-report:41"", ""fy2024-third-quarter-budget-monitoring-report:19"", ""fy2024-mid-year-budget-monitoring-report:4"", ""fy2024-mid-year-budget-monitoring-report:17"", ""fy2024-mid-year-budget-monitoring-report:18""]",6.3
+H20,why,C3_browse,claude-haiku-5-5,"General Fund personnel expenditures were projected to exceed the current budget by $16.5 million (1.7%) at year-end, mainly because of overtime and termination pay:
+
+- **Overtime (+$15.5M overage):** Public safety accounts for about 74.4% of the total personnel overage. Fire-Rescue needed overtime to maintain constant staffing, and Police needed it for reimbursable activities such as special events and parking enforcement. Transportation (emergency response and callbacks) and Parks and Recreation (seasonal demands) also projected overtime overages. (FY2026 Third Quarter Budget Monitoring Report, PDF p. 3; PDF p. 20)
+- **Termination pay (+$2.4M overage):** Mainly from Police Department separations. (PDF p. 3; PDF p. 20)
+- **Offset:** A $852,000 historical savings adjustment reduces the net personnel overage. (PDF p. 23)
+
+Compared with the Mid-Year Report, personnel costs rose by $1.7 million, driven by $2.7 million more in overtime and $1.8 million more in termination pay. (PDF p. 20)",end_turn,6,803,32290,1566,0.004454,1,"[""fy2026-third-quarter-budget-monitoring-report:4"", ""fy2026-third-quarter-budget-monitoring-report:3"", ""fy2026-third-quarter-budget-monitoring-report:20"", ""fy2026-third-quarter-budget-monitoring-report:23"", ""fy2026-year-end-financial-performance-report:3"", ""fy2026-third-quarter-budget-monitoring-report:49"", ""fy2026-third-quarter-budget-monitoring-report:51"", ""fy2026-third-quarter-budget-monitoring-report:28""]",4.9
+H01,lookup,C4_low,claude-haiku-5-5,"The FY2027 Adopted Budget lists **545.07 budgeted FTE positions** for the Transportation Department (all funds). The department summary shows 543.18 for FY2026 and 545.07 for FY2027, a change of +1.89.
+
+Source: Fiscal Year 2027 Adopted Budget, Vol. 2, p. 567 (PDF p. 771), Transportation Department Summary.
+
+The General Fund portion is 518.44 FTE in the same department's personnel table on that page, which is not the all-funds figure you asked for.",end_turn,6,430,7505,3152,0.001185,1,"[""fy27ab_full:771"", ""fy27ab_full:778"", ""fy27ab_full:421"", ""fy27ab_full:208"", ""fy27ab_full:201"", ""fy2027-first-quarter-budget-monitoring-report:48"", ""fy27ab_full:317"", ""fy27ab_full:538""]",2.5
+H02,lookup,C4_low,claude-haiku-5-5,"The City Clerk's total department expenditure budget in the FY2027 adopted budget is **$8,098,810**.
+
+Source: Fiscal Year 2027 Adopted Budget, Vol. 2, p. 32 (PDF p. 236), City Clerk Department Summary, ""Total Department Expenditures"" FY2027 Adopted column. The same figure is the General Fund total on that page, and the department's FY2026 budget was $8,224,639.",end_turn,6,218,8739,3128,0.001233,1,"[""fy27ab_full:236"", ""fy27ab_full:238"", ""fy27ab_full:654"", ""fy27ab_full:293"", ""fy27ab_full:227"", ""fy27ab_full:278"", ""fy27ab_full:657"", ""fy27ab_full:294""]",1.6
+H03,lookup,C4_low,claude-haiku-5-5,"The FY2025 Adopted Budget included **$44.8 million** in overtime expenditures for the Fire-Rescue Department, according to the FY2025 First Quarter Budget Monitoring Report (PDF p. 14, Overtime section).
+
+For context, the same page says the department projected year-end overtime of $50.5 million, an increase of $5.7 million (12.7%) over the adopted amount.",end_turn,6,362,30006,3158,0.003964,1,"[""fy2025-first-quarter-budget-monitoring-report:14"", ""fy2027-first-quarter-budget-monitoring-report:14"", ""fy2026-first-quarter-budget-monitoring-report:13"", ""fy2025-third-quarter-budget-monitoring-report:22"", ""fy2025-mid-year-budget-monitoring-report:18"", ""fy2026-mid-year-budget-monitoring-report:18"", ""fy2025-first-quarter-budget-monitoring-report:27"", ""fy2025-third-quarter-budget-monitoring-report:38""]",2.3
+H04,lookup,C4_low,claude-haiku-5-5,"The Library Department's FY2026 General Fund unaudited actual spending was **$75,677,675**.
+
+Source: FY2026 Year-End Financial Performance Report, Attachment 2 (General Fund Expenditures Comparison), PDF p. 35.
+
+For context, the same table shows the Third Quarter projection was $77,089,738, so actuals came in $1,412,063 (1.8%) below projection.",end_turn,6,382,8709,3124,0.001311,1,"[""fy2026-year-end-financial-performance-report:3"", ""fy2026-year-end-financial-performance-report:22"", ""fy27ab_full:546"", ""fy26ab_full:609"", ""fy2026-year-end-financial-performance-report:36"", ""fy2026-year-end-financial-performance-report:35"", ""fy2026-year-end-financial-performance-report:34"", ""fy2026-year-end-financial-performance-report:11""]",2.7
+H05,yoy_change,C4_low,claude-haiku-5-5,"The Transportation Department's total department expenditures rose by **$98,448,352**, about 48.9%, from the FY2026 budget to the FY2027 adopted budget.
+
+- FY2026 budget: $201,183,348 (Fiscal Year 2027 Adopted Budget, Vol. 2, p. 567, PDF p. 771, ""FY2026 Budget"" column; the same figure appears in the FY2026 Adopted Budget, Vol. 2, p. 580, PDF p. 849)
+- FY2027 adopted: $299,631,700 (Fiscal Year 2027 Adopted Budget, Vol. 2, p. 567, PDF p. 771)
+
+I used total department expenditures (all funds), as the question did not specify General Fund.",end_turn,8,563,28305,32806,0.004148,2,"[""fy27ab_full:771"", ""fy27ab_full:778"", ""fy27ab_full:421"", ""fy27ab_full:402"", ""fy27ab_full:763"", ""fy26ab_full:849"", ""fy27ab_full:317"", ""fy27ab_full:673""]",3.3
+H06,yoy_change,C4_low,claude-haiku-5-5,"Development Services' budgeted FTE positions fell by 58, from 780.00 in the FY2025 budget to 722.00 in the FY2026 adopted budget, a decrease of about 7.4% (58 ÷ 780).
+
+Source: Fiscal Year 2026 Adopted Budget, Vol. 2, p. 168 (PDF p. 437), Development Services Department Summary.
+
+The main driver was the Building & Land Use Enforcement division. Its General Fund positions dropped from 85.00 to 73.00, a reduction of 12.00 FTE from the Zoning Enforcement Section (same source, p. 168). The FY2026 Adopted Budget Vol. 1, p. 96 (PDF p. 106) also lists this 12.00 FTE reduction. The page does not explain the other 46 positions.",end_turn,6,616,17325,3146,0.002506,1,"[""fy26ab_full:437"", ""fy26ab_full:458"", ""fy27ab_full:506"", ""fy27ab_full:370"", ""fy27ab_full:366"", ""fy27ab_full:389"", ""fy26ab_full:106"", ""fy26ab_full:566"", ""fy2026-final-proposed-budget-report:27"", ""fy2026-final-proposed-budget-report:28"", ""fy2025-mid-year-budget-monitoring-report:19"", ""fy26ab_full:272"", ""fy26ab_full:105""]",4.0
+H07,yoy_change,C4_low,claude-haiku-5-5,"From the FY2026 Year-End Financial Performance Report, Attachment 4, Schedule 2 (PDF p. 46), Transportation General Fund actuals rose from **$115,655,313 in FY2025 to $130,091,073 in FY2026**, an increase of **$14,435,761 (+12.5%)**.
+
+Caveat: the same report notes that Sustainability & Mobility was merged into Transportation in FY2026 (PDF p. 46, footnote 3). Sustainability & Mobility's FY2025 General Fund actual was $6,444,981 (PDF p. 46), so the increase is not like-for-like. The report does not show a restated FY2025 Transportation figure that includes it.
+
+Source: FY2026 Year-End Financial Performance Report, Attachment 4, Schedule 2 (PDF pp. 45–46).",end_turn,8,736,23460,25438,0.003556,2,"[""fy2026-year-end-financial-performance-report:45"", ""fy2026-year-end-financial-performance-report:46""]",4.1
+H08,yoy_change,C4_low,claude-haiku-5-5,"Police General Fund spending rose by about **$72.8 million (11.8%)** from FY2024 to FY2025 actuals.
+
+- FY2025 actual: $691,169,483
+- FY2024 actual: $618,416,591
+- Change: $72,752,891 (11.8%)
+
+Source: FY2025 Year-End Financial Performance Report, Attachment 4, Schedule 2 (General Fund Department Expenditure Status Report), PDF p. 46. The Police row is on that page, and the FY2024 comparison column is labeled ""FY24 Actuals"" on the same schedule. The report notes that tables may not foot due to rounding, so the computed difference of $72,752,892 differs by $1 from the reported change.",end_turn,8,809,23512,25460,0.003599,2,"[""fy2025-year-end-financial-performance-report:45"", ""fy2025-year-end-financial-performance-report:46""]",4.2
+H09,plan_vs_actual,C4_low,claude-haiku-5-5,"The Transportation Department spent less than its FY2025 adopted budget, by about $28.6 million (roughly 15.9%).
+
+- **FY2025 adopted total department expenditures:** $179,474,665 (FY2025 Adopted Budget, Vol. 2, p. 719, PDF p. 1023).
+- **FY2025 actual total department expenditures:** $150,853,126 (FY2027 Adopted Budget, Vol. 2, p. 567, PDF p. 771, ""Actual"" column).
+
+The difference is $179,474,665 − $150,853,126 = $28,621,539 under budget.
+
+The actual figure comes from the FY2027 budget book's ""Actual"" column rather than the FY2025 Year-End Financial Performance Report, which I did not open. This is all-funds spending, as the question asks. The General Fund portion ran the other way: actual $115,655,313 against an adopted $103,741,314, about $11.9 million over (same two sources, Schedule of General Fund department expenditures).",end_turn,10,996,37314,64046,0.005804,3,"[""fy26ab_full:849"", ""fy27ab_full:771"", ""fy25ab_full:1023"", ""fy27ab_full:778"", ""fy25ab_full:641"", ""fy25ab_full:1013"", ""fy2025-first-quarter-budget-monitoring-report:12"", ""fy2026-mid-year-budget-monitoring-report:19"", ""fy25ab_full:1472"", ""fy2025-mid-year-budget-monitoring-report:43"", ""fy25ab_full:230""]",5.6
+H10,plan_vs_actual,C4_low,claude-haiku-5-5,"Parks and Recreation spent **more** than its FY2025 adopted budget.
+
+- **All funds:** Actual FY2025 total department expenditures were $286,880,834, against an adopted budget of $257,543,161. That is $29,337,673 over (about 11.4%).
+  - Actual: FY2027 Adopted Budget, Vol. 2, Parks & Recreation Department Summary, p. 391 (PDF p. 595)
+  - Adopted: FY2025 Adopted Budget, Vol. 2, Parks and Recreation Department Summary, p. 489 (PDF p. 793)
+
+- **General Fund only:** Actual was $190,584,886, against an adopted $184,235,182. That is $6,349,704 over (about 3.4%).
+  - Actual: FY2025 Year-End Financial Performance Report, Attachment 4, Schedule 2, p. 6 (PDF p. 45), and FY2027 Adopted Budget p. 391 (PDF p. 595)
+  - Adopted: FY2025 Adopted Budget, Vol. 2, p. 489 (PDF p. 793)
+
+The question did not specify a fund, so the all-funds figure is the primary answer.",end_turn,10,1684,41783,60468,0.006671,3,"[""fy2025-year-end-financial-performance-report:45"", ""fy2025-year-end-financial-performance-report:46"", ""fy26ab_full:671"", ""fy27ab_full:608"", ""fy25ab_full:793"", ""fy27ab_full:613"", ""fy26ab_full:686"", ""fy25ab_full:143"", ""fy25ab_full:809"", ""fy2025-mid-year-budget-monitoring-report:56"", ""fy27ab_full:595"", ""fy27ab_full:757"", ""fy26ab_full:681"", ""fy27ab_full:730""]",8.1
+H11,plan_vs_actual,C4_low,claude-haiku-5-5,"In FY2026, the Transportation Department's General Fund spending was **$333,275 more** than its Third Quarter projection (about 0.3%).
+
+- Third Quarter projection: $129,757,798 (FY2026 Third Quarter Budget Monitoring Report, Attachment 2, PDF p. 56)
+- Year-end unaudited actual: $130,091,073 (FY2026 Year-End Financial Performance Report, Attachment 2, PDF p. 36)
+
+The comparison is General Fund only, because the Third Quarter projection table covers the General Fund. I did not retrieve an all-funds Transportation projection, so this does not cover non-General Fund spending. The Year-End report shows the variance as $(333,275), or -0.3%.",end_turn,8,889,37172,25433,0.005346,2,"[""fy2026-third-quarter-budget-monitoring-report:49"", ""fy2026-third-quarter-budget-monitoring-report:50"", ""fy2026-third-quarter-budget-monitoring-report:65"", ""fy2026-third-quarter-budget-monitoring-report:56"", ""fy2026-third-quarter-budget-monitoring-report:4"", ""fy2026-third-quarter-budget-monitoring-report:36"", ""fy2026-third-quarter-budget-monitoring-report:22"", ""fy2026-third-quarter-budget-monitoring-report:52"", ""fy2026-mid-year-budget-monitoring-report:51"", ""fy2026-third-quarter-budget-monitoring-report:21"", ""fy2026-year-end-financial-performance-report:36"", ""fy2026-mid-year-budget-monitoring-report:32"", ""fy2026-mid-year-budget-monitoring-report:36"", ""fy2026-third-quarter-budget-monitoring-report:43""]",6.1
+H12,plan_vs_actual,C4_low,claude-haiku-5-5,"The Stormwater Department spent less than its third-quarter projection in FY2026, by about $2.1 million.
+
+- **Actual FY2026 spending:** $62,112,005 (FY2026 Year-End Financial Performance Report, Attachment 4, Schedule 2, p. 7 printed / PDF p. 45).
+- **Third-quarter projection:** $64,212,242 (FY2026 Third Quarter Budget Monitoring Report, Attachment 2, General Fund Projected Expenditures, p. 55 printed / PDF p. 55).
+- **Difference:** $64,212,242 − $62,112,005 = $2,100,237 under projection (about 3.3% below).
+
+Both figures are General Fund amounts, which matches the question's scope. The third-quarter projection is the Attachment 2 year-end projection, not the March current budget.",end_turn,14,1589,35825,126103,0.006535,5,"[""fy2026-year-end-financial-performance-report:51"", ""fy2026-year-end-financial-performance-report:52"", ""fy2026-third-quarter-budget-monitoring-report:77"", ""fy2026-third-quarter-budget-monitoring-report:78"", ""fy2026-year-end-financial-performance-report:45"", ""fy2026-year-end-financial-performance-report:46"", ""fy2026-third-quarter-budget-monitoring-report:71"", ""fy2026-third-quarter-budget-monitoring-report:72"", ""fy2026-third-quarter-budget-monitoring-report:55"", ""fy2026-third-quarter-budget-monitoring-report:56""]",8.1
+H13,math,C4_low,claude-haiku-5-5,"Personnel is about **28.8%** of the Transportation Department's FY2027 adopted total department expenditures.
+
+- Personnel expenditures: $86,237,695
+- Total department expenditures (all funds): $299,631,700
+- Source: Fiscal Year 2027 Adopted Budget, Vol. 2, Transportation Department Summary, p. 567 (PDF p. 771).
+
+The General Fund table on the same page shows $133.8M in total, but that covers only the General Fund, so I did not use it.",end_turn,8,429,8471,12965,0.001404,2,"[""fy27ab_full:774"", ""fy27ab_full:771"", ""fy27ab_full:630"", ""fy27ab_full:331"", ""fy27ab_full:643"", ""fy27ab_full:661"", ""fy27ab_full:277"", ""fy27ab_full:754""]",2.7
+H14,math,C4_low,claude-haiku-5-5,"Parks and Recreation's FY2026 General Fund actual spending was about 2.68 times Library's.
+
+- Parks and Recreation: $202,753,308
+- Library: $75,677,675
+- Ratio: 202,753,308 ÷ 75,677,675 ≈ 2.68
+
+Source: FY2026 Year-End Financial Performance Report, Attachment 4, Schedule 2 (General Fund Department Expenditure Status Report), PDF pp. 45–46. The Library and Parks & Recreation rows are on p. 45, with the Actuals column (FY26 Actuals). The report is unaudited.",end_turn,10,635,23594,50501,0.003773,3,"[""fy2026-year-end-financial-performance-report:45"", ""fy2026-year-end-financial-performance-report:46""]",3.8
+H15,math,C4_low,claude-haiku-5-5,"The average annual growth rate of Police General Fund spending from FY2023 to FY2025 (actuals) was about **8.3% per year** (compound annual rate over two years).
+
+- **FY2023 actual:** $588,908,279. Source: Fiscal Year 2025 Adopted Budget, Schedule I – General Fund Expenditures by Department, Vol. 1, p. 167 (PDF p. 185).
+- **FY2025 actual:** $691,169,483 (unaudited). Source: FY2025 Year-End Financial Performance Report, Attachment 2 – General Fund Expenditures Comparison, PDF p. 37.
+
+Calculation: (691,169,483 / 588,908,279)^(1/2) − 1 ≈ 8.33%.
+
+Caveat: the two figures come from different documents. The FY2025 figure is unaudited, and I did not find a FY2023 actual in the year-end report itself, so I relied on the FY2025 budget book's ""Actual"" column for FY2023.",end_turn,12,1320,25074,77213,0.004568,4,"[""fy2025-year-end-financial-performance-report:36"", ""fy25ab_full:185"", ""fy2025-year-end-financial-performance-report:37""]",6.7
+H16,math,C4_low,claude-haiku-5-5,"Transportation's FY2026 General Fund actual expenditures were about **6.0%** of total General Fund expenditures.
+
+- Transportation: $130,091,073
+- Total General Fund expenditures: $2,169,395,782
+- Share: 130,091,073 ÷ 2,169,395,782 ≈ 5.997%
+
+Source: FY2026 Year-End Financial Performance Report, Attachment 4, Schedule 2 (PDF p. 45 for the department list, p. 46 for the Transportation row and the total). These are unaudited year-end actuals.",end_turn,10,666,25015,51892,0.00398,3,"[""fy2026-year-end-financial-performance-report:45"", ""fy2026-year-end-financial-performance-report:46"", ""fy2026-year-end-financial-performance-report:35""]",4.0
+H17,why,C4_low,claude-haiku-5-5,"The Fire-Rescue Department was projected to exceed its FY2025 overtime budget mainly because of emergency deployments and the backfill they required.
+
+- **Budget and projection:** The adopted overtime budget was $44.8 million, and the first-quarter projection was $50.5 million, an increase of $5.7 million (12.7%).
+- **Deployment backfill:** About $3.0 million came from deployment backfill, including strike team deployments, which mostly occurred in the first quarter.
+- **Leave backfill:** About $1.1 million came from sworn constant-staffing backfill for leave time, including FMLA, parental leave, and discretionary leave.
+- **Other factors:** Delays in Fire Captain and Engineer promotions, not implementing the relief pool, and reimbursable deployments added to the increase.
+- **Divisional overtime:** About $1.1 million was for post-dispatcher academy training and fire inspections.
+- **Offset:** An estimated $2.7 million in associated deployment revenue offsets part of this, leaving a net budget impact of $3.0 million.
+
+The report notes that deployment hours in the first quarter already exceeded all of FY2024's deployment hours.
+
+Source: FY2025 First Quarter Budget Monitoring Report, PDF pp. 14 and 27 (Table 9 on p. 13).",end_turn,6,749,10032,3146,0.001661,1,"[""fy2027-first-quarter-budget-monitoring-report:14"", ""fy2026-first-quarter-budget-monitoring-report:27"", ""fy2025-first-quarter-budget-monitoring-report:13"", ""fy2025-first-quarter-budget-monitoring-report:14"", ""fy2025-first-quarter-budget-monitoring-report:27"", ""fy2026-first-quarter-budget-monitoring-report:13"", ""fy2025-year-end-financial-performance-report:3"", ""fy2026-first-quarter-budget-monitoring-report:12""]",3.8
+H18,why,C4_low,claude-haiku-5-5,"At mid-year, FY2025 General Fund revenues were projected to end the year **$19.6 million (0.9%) under budget**. Major General Fund revenues were **$26.9 million (1.7%) under**, partly offset by a **$7.3 million** gain in departmental revenues (FY2025 Mid-Year Budget Monitoring Report, PDF p. 3).
+
+The main reasons given:
+
+- **Sales tax:** projected down $29.4 million (-7.5%).
+- **Transient occupancy tax:** projected down $2.4 million (-1.4%).
+- **Cause:** ""ongoing shifts in consumer behavior due to rising costs and fluctuating consumer confidence,"" plus broader economic uncertainty (PDF p. 3 and p. 5).
+- **Trend:** the adopted budget assumed positive but moderate growth in all major revenues. The mid-year projection reflected a decline because monthly receipts were consistently falling, especially sales tax (PDF p. 5).",end_turn,6,691,30552,3136,0.004196,1,"[""fy2025-third-quarter-budget-monitoring-report:55"", ""fy2025-third-quarter-budget-monitoring-report:4"", ""fy2025-mid-year-budget-monitoring-report:3"", ""fy2025-mid-year-budget-monitoring-report:5"", ""fy2026-mid-year-budget-monitoring-report:3"", ""fy2026-mid-year-budget-monitoring-report:5"", ""fy2025-third-quarter-budget-monitoring-report:3"", ""fy2025-third-quarter-budget-monitoring-report:31""]",3.6
+H19,why,C4_low,claude-haiku-5-5,"The FY2024 Mid-Year Budget Monitoring Report projected General Fund personnel expenditures to exceed budget by $28.5 million (3.4%), from $850.1M budget to $878.6M projected (p. 3 and p. 16).
+
+The main causes:
+
+- **Overtime was the primary driver.** It was projected at $121.7M against a $102.6M budget, a $19.1M overage (p. 16). The report says overtime remained the primary driver, and Police and Fire-Rescue made up over half the variance, due to maintaining staffing to respond to calls and emergencies (p. 41).
+- **Salaries** were projected $6.3M over budget (p. 16). The report links this to departments filling positions faster than budgeted.
+- **Six departments** accounted for $31.1M of the overage: Fire-Rescue ($10.0M), Police ($9.3M), Parks and Recreation ($3.9M), Transportation ($3.9M), Environmental Services ($2.4M), and Stormwater ($1.7M). The rest of the departments were net savings of $2.6M (p. 3).
+
+The report also noted that its projections did not yet reflect the January 2024 storm, which was expected to add costs (p. 4).",end_turn,8,805,11355,14759,0.00197,2,"[""fy2025-mid-year-budget-monitoring-report:3"", ""fy2026-mid-year-budget-monitoring-report:3"", ""fy2024-mid-year-budget-monitoring-report:16"", ""fy2024-mid-year-budget-monitoring-report:3"", ""fy2026-mid-year-budget-monitoring-report:17"", ""fy2025-mid-year-budget-monitoring-report:17"", ""fy2024-mid-year-budget-monitoring-report:41"", ""fy2024-third-quarter-budget-monitoring-report:4"", ""fy2024-mid-year-budget-monitoring-report:4""]",4.4
+H20,why,C4_low,claude-haiku-5-5,"The projected overage is **$16.5 million (1.7%)** in General Fund personnel expenditures at year-end, against a current budget of $964.9M (projection $981.4M). Per the Third Quarter report, it is mainly driven by:
+
+- **Overtime, $15.5M over budget.** Public safety accounts for about 74.4% of the personnel overage. Causes include overtime to keep Fire-Rescue staffing at constant levels, and Police overtime for reimbursable activities such as special events and parking enforcement. Transportation (emergency response and callbacks) and Parks and Recreation (seasonal demands) also project overtime increases. (FY2026 Third Quarter Budget Monitoring Report, PDF p. 3 and p. 20)
+- **Termination pay, $2.4M over budget.** This is primarily from Police Department separations. (PDF p. 3 and p. 20)
+
+A $852,000 historical savings adjustment partly offsets the overage. (PDF p. 4 and p. 23)",end_turn,6,708,30736,3132,0.004228,1,"[""fy2026-third-quarter-budget-monitoring-report:4"", ""fy2026-third-quarter-budget-monitoring-report:3"", ""fy2026-third-quarter-budget-monitoring-report:20"", ""fy2026-third-quarter-budget-monitoring-report:23"", ""fy2026-year-end-financial-performance-report:3"", ""fy2026-third-quarter-budget-monitoring-report:49"", ""fy2026-third-quarter-budget-monitoring-report:51"", ""fy2026-third-quarter-budget-monitoring-report:28""]",4.2

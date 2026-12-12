@@ -35,9 +35,12 @@ WORDS_PER_PASSAGE = 150  # the embedding model reads ~512 tokens, so long pages 
 PAGES_PER_QUESTION = 8  # pages given to Chatbot B per question (common RAG range: 5-10)
 
 
-def load_pages(processed=PROCESSED):
-    """Page text with document title and fiscal year; near-empty pages dropped."""
-    pages = pd.read_parquet(processed / "budget_pages.parquet")
+def load_pages(processed=PROCESSED, version=""):
+    """Page text with document title and fiscal year; near-empty pages dropped.
+
+    version="" is the original text (Chatbot B); version="_v2" has table pages
+    re-extracted as rows (Chatbot C, see src/page_text.py). Edited by Andrew."""
+    pages = pd.read_parquet(processed / f"budget_pages{version}.parquet")
     docs = pd.read_csv(processed / "documents.csv")[["doc_id", "title"]]
     pages = pages.merge(docs, on="doc_id", how="left")
     pages = pages[~pages["low_text"]].reset_index(drop=True)
@@ -169,13 +172,15 @@ class HybridSearch:
         return hits
 
 
-def load_search(processed=PROCESSED):
-    """The ready-to-use search, from the embeddings notebook 04 saved."""
+def load_search(processed=PROCESSED, version=""):
+    """The ready-to-use search, from the embeddings notebook 04 saved
+    (version: see load_pages)."""
     from sentence_transformers import SentenceTransformer
-    vec_path, idx_path = processed / "page_vectors.npy", processed / "page_vector_index.npy"
+    vec_path = processed / f"page_vectors{version}.npy"
+    idx_path = processed / f"page_vector_index{version}.npy"
     if not (vec_path.exists() and idx_path.exists()):
         raise FileNotFoundError("Embeddings not found: run notebook 04 first (about 3 minutes).")
-    pages = load_pages(processed)
+    pages = load_pages(processed, version)
     vectors, page_index = np.load(vec_path), np.load(idx_path)
     if page_index.max() != len(pages) - 1:
         raise ValueError("Pages changed since embedding: delete the .npy files and rerun notebook 04.")
