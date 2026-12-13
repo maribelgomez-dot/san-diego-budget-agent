@@ -21,13 +21,15 @@ buys in accuracy and what it costs:
   caching it makes later rounds cheaper. Doesn't change answers.
 - effort: Haiku 5.5's thinking effort ("low" is cheaper; default "medium").
 
-Every model stays Claude Haiku 5.5: our API budget is $10, so no Opus runs.
+Every model stays Claude Haiku 5.5: our API budget is $10, so no Opus runs
+(src/models.py enforces this: any other model raises an error before a call).
 """
 import json
 import time
 
 import pandas as pd
 
+from src.models import check_model
 from src.chatbots import AGENT_NOTE, MAX_TOKENS, RULES, TOOLS, _text, calculate, format_hits
 
 # Claude Haiku 5.5 prices, $ per million tokens (platform.claude.com pricing, Dec 2026).
@@ -159,6 +161,7 @@ def ask_agent_c(client, model, question, search, rules=False, browse=False, cach
     answer. B, C1 and C2 ran without it.
 
     Returns (result, tool_log) like ask_agent, plus cost_usd and cache token counts."""
+    check_model(model)  # Haiku 5.5 only (src/models.py)
     system = RULES + AGENT_NOTE + (EXTRA_RULES if rules else "") + (BROWSE_NOTE if browse else "")
     tools = TOOLS + (BROWSE_TOOLS if browse else [])
     extra = {}

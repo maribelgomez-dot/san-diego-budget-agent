@@ -4,7 +4,8 @@ Author: Maribel Gomez (drafted with Claude's help). Uses Andrew's HybridSearch
 from src/retrieval.py as Chatbot B's search tool.
 
 Both chatbots get the same model, the same rules and the same settings
-(the model's default sampling: Haiku 5.5 and Opus 5.5 reject temperature=0).
+(the model's default sampling: Haiku 5.5 rejects temperature=0). The model is
+always Claude Haiku 5.5: src/models.py refuses any other.
 The only difference is that Chatbot B can call two tools:
 
 - search_budget(query): returns the 8 most relevant City budget pages, each
@@ -22,6 +23,8 @@ import ast
 import json
 import operator
 import time
+
+from src.models import check_model
 
 RULES = """You answer questions about the City of San Diego's budget (fiscal years 2024-2027).
 Rules:
@@ -111,6 +114,7 @@ def _usage(response):
 
 def ask_baseline(client, model, question, max_tokens=MAX_TOKENS):
     """Chatbot A: the model alone, no documents, no tools."""
+    check_model(model)  # Haiku 5.5 only (src/models.py)
     # Edited by Andrew: removed temperature=0 (Haiku 5.5 returns an error for it)
     r = client.messages.create(model=model, max_tokens=max_tokens,
                                system=RULES, messages=[{"role": "user", "content": question}])
@@ -125,6 +129,7 @@ def ask_agent(client, model, question, search, max_rounds=6, max_tokens=MAX_TOKE
 
     Returns (result, tool_log). tool_log has one row per tool call so the
     evaluation can check which pages the agent actually saw."""
+    check_model(model)  # Haiku 5.5 only (src/models.py)
     messages = [{"role": "user", "content": question}]
     tool_log, pages_seen = [], []
     tin = tout = 0

@@ -18,6 +18,8 @@ from pathlib import Path
 
 import requests
 
+from src.models import HAIKU, check_model
+
 OUTLETS = {
     "Voice of San Diego": "voiceofsandiego.org",
     "Times of San Diego": "timesofsandiego.com",
@@ -113,8 +115,9 @@ Services. Leave a department out if it is only mentioned in passing, not in conn
 Empty list if the story isn't about the City budget."""
 
 
-def tag_story(client, title, text, model="claude-haiku-5-5"):
+def tag_story(client, title, text, model=HAIKU):
     """One story -> StoryTags (validated against the schema)."""
+    check_model(model)  # Haiku 5.5 only (src/models.py)
     r = client.messages.parse(
         model=model, max_tokens=4000, system=TAG_PROMPT,
         output_config={"effort": "low"},  # a simple classification
