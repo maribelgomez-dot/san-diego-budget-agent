@@ -25,7 +25,7 @@ The whole point is that a small model with good tools can be accurate, and our A
 | Path | What it holds |
 |---|---|
 | `notebooks/01_collect_budget_pdfs.ipynb` | Download the FY2024–FY2027 adopted budgets and monitoring reports (27 documents, 6,867 pages); extract text with PDF and printed page numbers |
-| `notebooks/02_collect_actuals.ipynb` | Placeholder, not built. Plan vs. actual comes from the budget books instead (notebook 07) |
+| `notebooks/02_sentiment_model.ipynb` | Prediction model: does news coverage or tone (VADER) in the 9 months before a proposed budget predict whether a department's adopted budget goes up, or beats the typical department? Logistic regression, leave-one-year-out test vs. baselines, permutation test, regression with year effects (FY2025–FY2027, 104 department-years) |
 | `notebooks/03_scrape_news_minutes.ipynb` | Local news about the City budget (Voice of San Diego, Times of San Diego, inewsource), 2023–2026: 2,217 stories. Council hearing records not collected |
 | `notebooks/04_build_index.ipynb` | Hybrid search index (BM25 + embeddings) and retrieval hit rate |
 | `notebooks/05_agent_vs_baseline.ipynb` | Run Chatbot A (Haiku 5.5 alone) and Chatbot B (Haiku 5.5 + budget search and calculator tools) through the Claude API |
@@ -54,9 +54,9 @@ The whole point is that a small model with good tools can be accurate, and our A
 | `data/processed/` | Page text (`budget_pages.parquet`; `_v2` = table pages re-extracted for Chatbot C), embeddings, document list, and the plan-vs-actual and attention-gap tables |
 | `docs/` | Project draft, final presentation (`BudgetBot_SD_presentation.pdf`), and figures. The presentation was made before Chatbot C, so it reports Chatbot B's results |
 
-## In progress
+## Prediction model (notebook 02)
 
-Maribel is adding a machine learning model to the project. It will be documented here once it's added. If it calls the Claude API, it uses Haiku 5.5 through `src/models.py` like the rest of the project.
+News coverage and tone do not predict next year's department budgets: on headline tone, the news models land at or below simple baselines (permutation p = 0.51 and 0.94) and tone's regression coefficient is near zero. Notebook 02 scores full article text automatically when `data/raw/news/stories.parquet` (notebook 03) is present; rerun it there for the final numbers. No Claude API calls (VADER runs locally).
 
 ## Setup
 

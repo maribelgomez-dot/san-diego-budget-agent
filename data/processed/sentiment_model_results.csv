@@ -1,0 +1,11 @@
+question,model,right,of,accuracy
+A. Up or down,Baseline: simple guess,70,104,0.673
+A. Up or down,Baseline: same as last year,68,104,0.654
+A. Up or down,Controls,68,104,0.654
+A. Up or down,News only,63,104,0.606
+A. Up or down,Controls + news,65,104,0.625
+B. Beat the typical dept,Baseline: simple guess,48,104,0.462
+B. Beat the typical dept,Baseline: same as last year,58,104,0.558
+B. Beat the typical dept,Controls,47,104,0.452
+B. Beat the typical dept,News only,45,104,0.433
+B. Beat the typical dept,Controls + news,42,104,0.404
