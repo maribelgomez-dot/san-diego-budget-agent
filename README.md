@@ -52,7 +52,8 @@ The whole point is that a small model with good tools can be accurate, and our A
 | `data/raw/city_report_links.csv` | 720 City financial report PDF links scraped from sandiego.gov |
 | `data/raw/county/` | County adopted expenditures by group, budget years 2025–2028 |
 | `data/processed/` | Page text (`budget_pages.parquet`; `_v2` = table pages re-extracted for Chatbot C), embeddings, document list, and the plan-vs-actual and attention-gap tables |
-| `docs/` | Project draft, final presentation (`BudgetBot_SD_presentation.pdf`), and figures. The presentation was made before Chatbot C, so it reports Chatbot B's results |
+| `Presentation Slides/BudgetBot_SD_presentation.pptx` | Final presentation, including Chatbot C's results (slides 11–12) |
+| `docs/` | Project draft and figures. `BudgetBot_SD_presentation.pdf` is an earlier version of the presentation, made before Chatbot C, so it reports only Chatbot B's results |
 
 ## Prediction model (notebook 02)
 
